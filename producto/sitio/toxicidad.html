@@ -28,7 +28,7 @@
       </article>
       <article class="tarjeta" data-modulo="tox">
         <h3>Potencia ecotoxicológica</h3>
-        <p>Estima la potencia de una composición en organismos acuáticos. El contraste fuerte del piloto es <em>Daphnia magna</em> a 48 h.</p>
+        <p>Estima la potencia de una composición en organismos acuáticos. El piloto de descriptores (análisis anterior) se centró en <em>Daphnia magna</em> a 48 h, sin una mejora demostrada frente a la referencia vigente.</p>
       </article>
       <article class="tarjeta" data-modulo="tox">
         <h3>Dosis D70 con censura</h3>
@@ -85,6 +85,11 @@
     <h2>Potencia ecotoxicológica: Daphnia magna a 48 h</h2>
     <p>El contexto global incluye <span data-cifra="tox_ecotox_potencias"></span> potencias (<span data-contexto-de="tox_ecotox_potencias"></span>). El contraste estricto de inmovilización de <em>Daphnia magna</em> a 48 h usa <span data-cifra="tox_daphnia_potencias"></span> potencias (<span data-contexto-de="tox_daphnia_potencias"></span>).</p>
 
+    <div class="aviso info" data-modulo="tox">
+      <strong>Piloto de descriptores (análisis anterior)</strong>
+      <p>Estas cifras son contrastes del cierre de toxicidad del 25 de noviembre de 2026 (tabla de decisión v3), no el error del predictor publicado. Se miden como MAE por curva con el mismo peso para cada publicación, sobre <em>Daphnia magna</em> 48 h (239 potencias, 66 artículos, 17 composiciones). La fuente indica que se usaron los folds archivados del arnés; si esa partición era por composición o por publicación, y cuál fue el modelo base, no está verificado. El error del predictor publicado, con su propia partición por artículo, está en el <a href="predictor.html">predictor</a>.</p>
+    </div>
+
     <div class="cifras-fila">
       <p class="cifra-grande" data-modulo="tox">
         <span class="valor"><span data-cifra="tox_daphnia_delta"></span></span>
@@ -93,7 +98,7 @@
       </p>
     </div>
 
-    <p>El MAE pasó de <span data-cifra="tox_daphnia_oxidacion"></span> con oxidación a <span data-cifra="tox_daphnia_oxidacion_formula"></span> con oxidación más fórmula, en log₁₀ mg/L. El intervalo incluye cero: no hay mejora demostrada. Añadir la química del agua tampoco redujo el error: Δ <span data-cifra="tox_daphnia_agua_delta"></span> log₁₀ mg/L, con un intervalo que incluye cero.</p>
+    <p>El MAE pasó de <span data-cifra="tox_daphnia_oxidacion"></span> con oxidación a <span data-cifra="tox_daphnia_oxidacion_formula"></span> con oxidación más fórmula, en log₁₀ mg/L. El intervalo incluye cero: no hay mejora demostrada. Añadir la química del agua tampoco redujo el error: Δ <span data-cifra="tox_daphnia_agua_delta"></span> log₁₀ mg/L, con un intervalo que incluye cero. En el gráfico de contrastes aparece además la comparación frente a «oxidación local», cuyo intervalo no incluye cero; como los dos brazos se entrenaron con los mismos casos, queda solo como candidata para réplica.</p>
 
     <figure class="figura">
       <figure class="figura"><picture><source srcset="assets/img/tox/tox_ecotox_resultados_06-800.webp 800w, assets/img/tox/tox_ecotox_resultados_06-1600.webp 1600w" sizes="(max-width: 60rem) 100vw, 60rem" type="image/webp"><img width="1600" height="710" src="assets/img/tox/tox_ecotox_resultados_06.png" alt="MAE y R² fuera de muestra con intervalos para mediana, SVR y RF en LC50, EC50 e IC50." loading="lazy"></picture><figcaption>Ecotoxicidad: resultados fuera de muestra con IC (log10 mg/L), partición por publicación. <span class="credito">Nano2Predict</span></figcaption></figure>
@@ -138,8 +143,8 @@
   <!-- 5. GENOTOXICIDAD -->
   <section class="seccion" id="genotox">
     <h2>Genotoxicidad: el RF no supera a la mediana</h2>
-    <p>En el cometa clásico de TiO₂, al reservar publicaciones, el RF (bosque aleatorio) da <span data-cifra="tox_genotox_rf" data-con-unidad></span>. La mediana de referencia da <span data-cifra="tox_genotox_mediana" data-con-unidad></span>. El RF no supera a la mediana.</p>
-    <p>En la prueba de protocolo cotejado, con tres artículos, la mediana da <span data-cifra="tox_genotox_protocolo_mediana" data-con-unidad></span> y el candidato <span data-cifra="tox_genotox_protocolo_candidato" data-con-unidad></span>. Se conserva la mediana.</p>
+    <p><strong>Piloto anterior, no el predictor publicado.</strong> En el estudio SVM/RF previo (corrida histórica: 513 observaciones de 36 publicaciones, un solo Random Forest con publicaciones reservadas; la ponderación del MAE no está verificada), en el cometa clásico de TiO₂ el RF (bosque aleatorio) da <span data-cifra="tox_genotox_rf" data-con-unidad></span>. La mediana de referencia da <span data-cifra="tox_genotox_mediana" data-con-unidad></span>. El RF no supera a la mediana. El predictor publicado tampoco la supera; su error, con otra cohorte y otra partición, está en el <a href="predictor.html">predictor</a>.</p>
+    <p>Es un contraste distinto: en la prueba de protocolo cotejado (64 registros de tres artículos, MAE por curva con el mismo peso por publicación), la mediana da <span data-cifra="tox_genotox_protocolo_mediana" data-con-unidad></span> y el candidato <span data-cifra="tox_genotox_protocolo_candidato" data-con-unidad></span>. Se conserva la mediana.</p>
     <p><strong>La partición cambia el resultado.</strong> En una reconstrucción aproximada de Furxhi, el valor pasó de <span data-cifra="tesis_furxhi_filas"></span> con división por filas (optimista) a <span data-cifra="tesis_furxhi_publicacion"></span> con división por publicación (realista), en puntos de ADN en cola.</p>
   </section>
 

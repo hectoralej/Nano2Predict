@@ -85,6 +85,8 @@ La conclusión que se repite en los dos lados: **la partición realista cambia l
 | Tier de D70, κ ordinal | 0,39 | −0,30 | ≈ 0 |
 | Cometa en TiO₂, MAE en % de ADN en cola | 7,65 | 6,93 | no se puede estimar |
 
+> **De dónde salen estas cifras.** Son las del predictor publicado (`producto/sitio/datos/predictor/metricas.json`): media de Extra Trees, Random Forest y kNN, evaluada con GroupKFold por artículo. La página de toxicidad del sitio muestra además contrastes de pilotos anteriores (por ejemplo, *Daphnia* 0,962 → 0,909 y cometa 7,97 frente a 7,18), con otras cohortes, particiones y ponderaciones: no son comparables directamente con esta tabla.
+
 - En cometa el modelo **no supera** a predecir la mediana.
 - La fiabilidad depende del material: la página muestra el error de cada uno y se abstiene si no hay datos.
 - Prueba externa de viabilidad: con los 2 artículos CC BY (32 dosis), MAE 10,8 frente a 12,9 de la mediana. Son muy pocos artículos.

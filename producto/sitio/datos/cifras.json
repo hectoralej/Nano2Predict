@@ -836,56 +836,56 @@
     "valor": "239",
     "num": 239.0,
     "unidad": "potencias",
-    "contexto": "Daphnia magna 48 h: 66 grupos y 17 composiciones",
+    "contexto": "Daphnia magna 48 h, piloto de descriptores (análisis anterior): 66 grupos y 17 composiciones",
     "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
   },
   "tox_daphnia_oxidacion": {
     "valor": "0,962",
     "num": 0.962,
     "unidad": "log₁₀ mg/L",
-    "contexto": "Daphnia magna 48 h: oxidación",
+    "contexto": "Daphnia magna 48 h, piloto de descriptores (análisis anterior): oxidación; MAE por curva con peso igual por publicación; no es el error del predictor publicado",
     "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
   },
   "tox_daphnia_oxidacion_formula": {
     "valor": "0,909",
     "num": 0.909,
     "unidad": "log₁₀ mg/L",
-    "contexto": "Daphnia magna 48 h: oxidación + fórmula",
+    "contexto": "Daphnia magna 48 h, piloto de descriptores (análisis anterior): oxidación + fórmula; MAE por curva con peso igual por publicación; no es el error del predictor publicado",
     "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
   },
   "tox_daphnia_delta": {
     "valor": "−0,053",
     "num": -0.053,
     "unidad": "log₁₀ mg/L",
-    "contexto": "Daphnia magna 48 h: oxidación → oxidación + fórmula; IC 95 % [−0,150; +0,047]",
+    "contexto": "Daphnia magna 48 h, piloto de descriptores (análisis anterior): oxidación → oxidación + fórmula; IC 95 % [−0,150; +0,047]; frente a la referencia vigente, sin mejora demostrada",
     "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
   },
   "tox_genotox_rf": {
     "valor": "7,97",
     "num": 7.97,
     "unidad": "puntos",
-    "contexto": "Cometa en TiO₂: RF (publicaciones reservadas) frente a mediana 7,18",
+    "contexto": "Cometa en TiO₂, piloto anterior (estudio SVM/RF, 513 observaciones, 36 publicaciones): RF con publicaciones reservadas frente a mediana 7,18; no es el predictor publicado",
     "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
   },
   "tox_genotox_mediana": {
     "valor": "7,18",
     "num": 7.18,
     "unidad": "puntos",
-    "contexto": "Cometa en TiO₂: mediana de referencia (publicaciones reservadas)",
+    "contexto": "Cometa en TiO₂, piloto anterior (estudio SVM/RF): mediana de referencia con publicaciones reservadas",
     "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
   },
   "tox_genotox_protocolo_mediana": {
     "valor": "9,74",
     "num": 9.74,
     "unidad": "puntos",
-    "contexto": "Cometa en TiO₂, protocolo cotejado: mediana del modelo",
+    "contexto": "Cometa en TiO₂, protocolo cotejado (contraste distinto: 64 registros, 3 artículos): mediana",
     "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
   },
   "tox_genotox_protocolo_candidato": {
     "valor": "12,46",
     "num": 12.46,
     "unidad": "puntos",
-    "contexto": "Cometa en TiO₂, protocolo cotejado: candidato",
+    "contexto": "Cometa en TiO₂, protocolo cotejado (contraste distinto: 64 registros, 3 artículos): candidato",
     "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
   },
   "tox_gap_volumen_delta": {
@@ -941,7 +941,7 @@
     "valor": "+0,032",
     "num": 0.032,
     "unidad": "log₁₀ mg/L",
-    "contexto": "Daphnia magna 48 h: añadir química del agua; IC 95 % [−0,055; +0,117]",
+    "contexto": "Daphnia magna 48 h, piloto de descriptores (análisis anterior): añadir química del agua; IC 95 % [−0,055; +0,117]",
     "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
   },
   "base_np_articulos_alcance": {

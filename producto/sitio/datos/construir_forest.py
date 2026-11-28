@@ -70,7 +70,7 @@ for ref, idd, ctr, dec in (('vigente', 'daphnia_formula_vigente', 'Oxidación + 
         verifica(d, lo, hi, 3)
     filas.append(dict(id=idd, tarea='Ecotox Daphnia', contraste=ctr, delta=round(d, 4), ic_inf=round(lo, 4), ic_sup=round(hi, 4),
                       unidad='log10 mg/L (MAE)', n='%d potencias, %d grupos, %d composiciones' % (int(float(r['n_puntos'])), int(float(r['n_articulos'])), int(float(r['n_composiciones']))),
-                      particion='validación por composición (Daphnia magna 48 h)', comparador=('referencia vigente' if ref == 'vigente' else 'oxidación local'),
+                      particion='folds archivados del arnés, piloto de descriptores (tipo de partición no verificado en la fuente)', comparador=('referencia vigente' if ref == 'vigente' else 'oxidación local'),
                       favorece='menor es mejor', fuente='cierre_tox_TABLA_DECISION.csv', medida=r['medida'], decision=dec))
 
 kb = {r['contraste']: r for r in rd('kabre_resultados_contrastes.csv')}
