@@ -8,6 +8,13 @@
 
 Curso de Quimioinformática, Universidad Nacional, Costa Rica. Héctor Rojas, Carlos Abarca y Bryan Rodríguez. Investigador principal: Prof. William Zamora. Cómputo en el clúster Kabré (CeNAT).
 
+**Sitio:** <https://hectoralej.github.io/Nano2Predict/> · predictor de toxicidad y clasificador de micrografías que corren en el navegador.
+
+<p align="center">
+  <img src="producto/sitio/assets/img/general/portada.png" alt="Micrografías TEM con las instancias que separa el segmentador SAM, cada una en un color." width="720">
+  <br><sub>Micrografías TEM con las instancias que separa el segmentador SAM. Recortes de Nour et al. 2023 (PMC10545585), Martinez de la Torre et al. 2023 (PMC10233837), Vilamová et al. 2019 (PMC6820770) y Hudecki et al. 2017 (PMC5738967), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; superposición de máscaras: Nano2Predict.</sub>
+</p>
+
 ## La idea
 
 Un modelo de nanotoxicidad entrenado con varias filas del mismo estudio puede parecer bueno solo porque reconoce las condiciones de ese laboratorio. Un modelo de visión entrenado con micrografías SEM anotadas por especialistas puede fallar en TEM, o en una morfología con pocos ejemplos. Son dos problemas de **generalización**, y en la literatura de nanomateriales suelen tratarse en trabajos distintos.
@@ -57,7 +64,7 @@ Una capa intermedia, la **base de materiales** (694 entradas material × polimor
 | **Predictor de toxicidad** | Ensemble (Extra Trees, Random Forest y vecinos) en el navegador, con tiers, error y fiabilidad por material y ensayo | `producto/sitio/predictor.html`, `producto/sitio/modelos/toxicidad/` |
 | **Ficha de muestra** | Une la clase morfológica, la segmentación y una predicción guardada, con su procedencia | `producto/sitio/ficha.html` |
 | **Física y descriptores** | Superficies de Cu con ORB y MACE; visor 3D y videos | `producto/sitio/mlip.html` |
-| **Análisis inicial** | Co-ocurrencia de técnicas de caracterización | `src/`, `data/`, `figures/`, `README_ANALISIS_ORIGINAL.md` |
+| **Análisis inicial** | Co-ocurrencia de técnicas de caracterización | `src/`, `data/`, `figuras_coocurrencia_tecnicas/`, `README_ANALISIS_ORIGINAL.md` |
 | **Atlas anterior (exploratorio, secundario)** | Explorador anterior de artículos, figuras y paneles. Funcionan la portada, figuras, construcción y modelos; la galería va sin miniaturas y la demo anterior sin su modelo | `producto/exploratorio/atlas_anterior/` |
 
 ## Verlo en tu computadora
@@ -117,6 +124,45 @@ Con Quantum ESPRESSO en Kabré, ninguna fracción HSE evaluada pasó la prueba c
 - La base de toxicidad es una **copia de trabajo**.
 - No hay todavía una muestra que enlace micrografía, nanoforma y ensayo.
 - Las etiquetas de entrenamiento del clasificador fueron en su mayoría asistidas por modelos de lenguaje.
+
+## Galería
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="producto/sitio/assets/img/base/base_sankey_articulo_recorte.png" alt="Diagrama de flujo desde 5.539 figuras clasificadas hasta 4.670 recortes que entran al modelo." width="100%">
+      <br><b>Del artículo al recorte.</b> Curación del conjunto de visión: de 5.539 figuras clasificadas a 4.670 recortes con clase.
+    </td>
+    <td width="50%" valign="top">
+      <img src="producto/sitio/assets/img/tox/tox_lomo_por_material.png" alt="Cambio en la pérdida por material al dejar cada material fuera; Au y Se empeoran." width="100%">
+      <br><b>Error por material nuevo (ecotoxicidad).</b> Cambio en la pérdida al añadir el estado de oxidación, dejando fuera cada material (12 con más series). Casi todos mejoran; Au (+0,66) y Se (+0,42) empeoran: el oro es inerte y hace falta un descriptor de disolución.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="producto/sitio/assets/img/vision/vision_f1_macro_tecnica_brazo.png" alt="F1 macro por técnica (TEM, SEM, HRTEM, TEM negstain y todas) para cuatro brazos de entrenamiento." width="100%">
+      <br><b>Clasificador morfológico por técnica.</b> F1 macro con artículos reservados: ajustar con recortes propios mejora, pero TEM sigue siendo modesto.
+    </td>
+    <td width="50%" valign="top">
+      <img src="producto/sitio/assets/img/segmentacion/segmentacion_fibra_tem_sam_id3.png" alt="Fibra TEM: micrografía original, propuestas automáticas de SAM y la instancia seleccionada." width="100%">
+      <br><b>Segmentación con SAM.</b> De la micrografía TEM a la instancia de la fibra. Micrografía de Vilamová et al. 2019 (PMC6820770), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="producto/sitio/assets/img/mlip/mlip_cu111_3d_mace.png" alt="Losa de Cu(111) de 144 átomos con un átomo adsorbido, relajada con MACE." width="100%">
+      <br><b>Superficie de Cu(111) relajada con MACE.</b> Potenciales interatómicos universales (ORB y MACE) para energías superficiales, calculados en Kabré.
+    </td>
+    <td width="50%" valign="top">
+      <b>Más figuras</b>
+      <ul>
+        <li>Co-ocurrencia de técnicas: <a href="figuras_coocurrencia_tecnicas/"><code>figuras_coocurrencia_tecnicas/</code></a></li>
+        <li>Flujo de curación y modelos: <a href="figuras_curacion_y_modelos/"><code>figuras_curacion_y_modelos/</code></a></li>
+        <li>Todas las del sitio, con sus datos y créditos: <a href="https://hectoralej.github.io/Nano2Predict/">el sitio del proyecto</a></li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ## Reproducir
 

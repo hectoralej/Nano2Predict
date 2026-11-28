@@ -114,7 +114,7 @@ FILES = [
     ("entrega/diagrama_procedimiento.svg", "el diagrama de 7 pasos"),
     ("entrega/decision_*.png", "las figuras de decisión"),
     ("REPORT.md", "informe completo: método, 10 hipótesis, limitaciones"),
-    ("figures/", "las 7 figuras completas; 1, 2, 5 y 6 son interactivas (.html)"),
+    ("figuras_coocurrencia_tecnicas/", "las 7 figuras completas; 1, 2, 5 y 6 son interactivas (.html)"),
     ("data/pairs.csv, data/articles.csv", "todos los números y los artículos clasificados"),
 ]
 FIGS = [
@@ -214,7 +214,7 @@ def write_html(f):
 
 
 def main():
-    shutil.copyfile(ROOT / "figures" / "fig3_red_de_tecnicas.png", OUT / "decision_5_que_se_correlaciona.png")
+    shutil.copyfile(ROOT / "figuras_coocurrencia_tecnicas" / "fig3_red_de_tecnicas.png", OUT / "decision_5_que_se_correlaciona.png")
     f = facts()
     write_md(f)
     write_html(f)

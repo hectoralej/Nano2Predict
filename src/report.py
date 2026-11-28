@@ -197,7 +197,7 @@ def build() -> str:
     w("")
     w("### 3.3 Matriz de P(B | A)")
     w("")
-    w("Figura 1 (`figures/fig1_matriz_P_B_dado_A.*`): una subtrama por familia más la agregada, filas = A con n(A), ordenadas por agrupamiento sobre 1 − phi; celdas con n(A) < 20 en gris con hachurado y celdas con IC ancho pálidas. Valores completos: `data/pairs.csv`. Algunas celdas clave (P(B|A) [IC95 %] (n(A∧B)/n(A))):")
+    w("Figura 1 (`figuras_coocurrencia_tecnicas/fig1_matriz_P_B_dado_A.*`): una subtrama por familia más la agregada, filas = A con n(A), ordenadas por agrupamiento sobre 1 − phi; celdas con n(A) < 20 en gris con hachurado y celdas con IC ancho pálidas. Valores completos: `data/pairs.csv`. Algunas celdas clave (P(B|A) [IC95 %] (n(A∧B)/n(A))):")
     w("")
     keys = [("TEM", "DLS"), ("SEM", "DLS"), ("DLS", "zeta"), ("zeta", "DLS"), ("TEM", "zeta"), ("cryoEM", "DLS"), ("cryoEM", "SAXS"), ("TEM", "SAXS"), ("TEM", "UVVis"), ("TEM", "XRD"), ("SEM", "EDS"), ("TEM", "EDS"), ("TEM", "FTIR"), ("SEM", "FTIR")]
     rows = [{"A → B": f"{a} → {b}", **{FAM[s]: cell(s, a, b) for s in ["ALL", "LNP", "liposome", "SLN_NLC", "PLN", "polymeric", "inorganic"]}} for a, b in keys]
@@ -316,7 +316,7 @@ def build() -> str:
     w("## 6. Reproducibilidad")
     w("")
     w("`make all` (Linux/macOS) o `.\\run_all.ps1` (Windows). Semilla fija en `config/sampling.yaml`; consultas y descargas con fecha en `logs/queries.jsonl`; listas de PMCID por celda en `data/cell_pmcids/`; evidencia por detección (≤ 25 palabras) en `data/evidence.csv`. "
-      "Si no se vuelve a descargar, la caché de XML (no redistribuible) reproduce todo. Archivos principales: `data/articles.csv`, `data/pairs.csv`, `data/pairs_sensitivity.csv`, `data/gold_set.csv`, `data/gold_metrics.csv`, `figures/`.")
+      "Si no se vuelve a descargar, la caché de XML (no redistribuible) reproduce todo. Archivos principales: `data/articles.csv`, `data/pairs.csv`, `data/pairs_sensitivity.csv`, `data/gold_set.csv`, `data/gold_metrics.csv`, `figuras_coocurrencia_tecnicas/`.")
     return "\n".join(L) + "\n"
 
 

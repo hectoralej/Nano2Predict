@@ -1,7 +1,7 @@
 """Tres figuras de los modelos de Nano2Predict, de los primeros modelos al último experimento (español e inglés; PNG 300 ppp, SVG y PDF).
 Todas las cifras salen de los informes del repositorio (rutas en el pie de cada figura). Gráficos de puntos con intervalos (forest plots): una sola escala por panel,
 línea de referencia visible, paleta Okabe-Ito (segura para daltonismo), IC 95 % por bootstrap de artículos.
-Uso: python figuras/generar_figuras_modelos.py   ->  figuras/modelos/fig_modelos_{1,2,3}_{es,en}.{png,svg,pdf}
+Uso: python figuras_curacion_y_modelos/generar_figuras_modelos.py   ->  figuras_curacion_y_modelos/modelos/fig_modelos_{1,2,3}_{es,en}.{png,svg,pdf}
 """
 from pathlib import Path
 

@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
-OUT=ROOT/'figuras'/'figuras_para_el_video'
+OUT=ROOT/'figuras_curacion_y_modelos'/'figuras_para_el_video'
 os.environ.setdefault('MPLCONFIGDIR',str(OUT/'.mplconfig'))
 import matplotlib
 matplotlib.use('Agg')

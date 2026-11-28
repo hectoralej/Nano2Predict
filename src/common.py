@@ -18,7 +18,7 @@ if sys.platform == "win32" and len(str(ROOT)) > 200 and not str(ROOT).startswith
 CONFIG = ROOT / "config"
 DATA = ROOT / "data"
 CACHE = DATA / "cache"
-FIGS = ROOT / "figures"
+FIGS = ROOT / "figuras_coocurrencia_tecnicas"
 LOGS = ROOT / "logs"
 
 EPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest"

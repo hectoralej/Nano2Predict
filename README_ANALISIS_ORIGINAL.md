@@ -20,7 +20,7 @@ construida con datos medidos de Europe PMC. Proyecto del curso de Quimioinformá
 | `src/` | `search`, `fulltext`, `detect`, `sample`, `extract`, `gold`, `stats`, `analyze`, `hypotheses`, `plots`, `report` |
 | `tests/` | pruebas del detector (frases con las trampas del brief) y de la estadística (datos sintéticos de probabilidades conocidas) |
 | `data/` | `articles.csv`, `pairs.csv`, `pairs_sensitivity.csv`, `evidence.csv`, `prevalence.csv`, `hypotheses.csv`, `gold_*.csv`, `ids/`, `cell_pmcids/` |
-| `figures/` | figuras 1–7 en PNG y SVG; HTML interactivo (con modo claro/oscuro) para 1, 2, 5 y 6 |
+| `figuras_coocurrencia_tecnicas/` | figuras 1–7 en PNG y SVG; HTML interactivo (con modo claro/oscuro) para 1, 2, 5 y 6 |
 | `logs/queries.jsonl` | cada consulta y descarga con fecha (no se versiona en este repositorio) |
 
 ## Reproducir

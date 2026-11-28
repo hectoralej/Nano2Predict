@@ -1,5 +1,5 @@
 """Diagrama del flujo de control de calidad de figuras (estilo artículo, como la Fig. 1 de EXSCLAIM!).
-Genera figuras/flujo_calidad_figuras_{es,en}.{png,svg,pdf}. Uso: python figuras/generar_flujo_calidad.py
+Genera figuras_curacion_y_modelos/flujo_calidad_figuras_{es,en}.{png,svg,pdf}. Uso: python figuras_curacion_y_modelos/generar_flujo_calidad.py
 """
 from pathlib import Path
 

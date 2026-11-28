@@ -1,4 +1,4 @@
-# Figuras
+# figuras_curacion_y_modelos
 
 Figuras del proyecto Nano2Predict.
 

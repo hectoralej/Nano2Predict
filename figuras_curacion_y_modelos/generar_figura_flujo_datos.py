@@ -1,6 +1,6 @@
 """Figura estética (diagrama de flujo tipo Sankey) del recorrido de los datos: de las figuras de los artículos a los recortes que entran al modelo y a su clase de portador.
 Lee los conteos reales de modelos/flujo_figuras/figuras_vision.csv y segmentacion/cajas/indice_recortes.csv (no hay cifras escritas a mano salvo el F1 de referencia).
-Salida: figuras/modelos/fig_hero_flujo_{es,en}.{png,svg}.  Uso: python figuras/generar_figura_flujo_datos.py
+Salida: figuras_curacion_y_modelos/modelos/fig_hero_flujo_{es,en}.{png,svg}.  Uso: python figuras_curacion_y_modelos/generar_figura_flujo_datos.py
 """
 from pathlib import Path
 

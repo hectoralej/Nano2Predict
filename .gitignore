@@ -25,7 +25,7 @@ curation/work/ext/screen.csv
 producto/imagenes/*
 !producto/imagenes/descargas.csv
 entrega/*.zip
-figuras/figuras_para_el_video/.mplconfig/
+figuras_curacion_y_modelos/figuras_para_el_video/.mplconfig/
 producto/imagenes_v02/
 producto/imagenes_recortes/
 **/.mplconfig/
