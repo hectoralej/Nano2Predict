@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es-CR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Predictor de toxicidad · Nano2Predict</title>
+  <meta name="description" content="Predicción exploratoria de toxicidad de nanomateriales inorgánicos, con tiers, MAE, R² y fiabilidad por material y ensayo.">
+  <link rel="stylesheet" href="assets/css/sistema.css">
+  <link rel="stylesheet" href="componentes/predictor_tox.css">
+</head>
+<body>
+<main class="pagina" id="contenido">
+  <header class="cabecera-pagina" data-modulo="tox">
+    <p class="etiqueta-modulo" data-modulo="tox">Predictor de toxicidad</p>
+    <h1>¿Qué tan tóxico podría ser?</h1>
+    <p class="resumen">Escribe un material y obtén lo que el modelo puede estimar para él: viabilidad y citotoxicidad in vitro, tier de potencia, ecotoxicidad o cometa. Cada resultado trae su error y dice cuánto se puede confiar en él.</p>
+  </header>
+
+  <p class="aviso"><strong>Herramienta académica y exploratoria.</strong> No sustituye ensayos ni una evaluación regulatoria. Se entrenó con una copia de trabajo de la base, usando solo filas de depósitos con licencia CC BY 4.0 (en algunos casos el artículo original tiene cláusula no comercial; ver Créditos y el inventario del repositorio). Todo se calcula en tu navegador.</p>
+
+  <section class="seccion" id="predictor" data-modulo="tox">
+    <h2>Material y condiciones</h2>
+    <div id="pt-app"><p class="cargando" role="status">Cargando materiales y modelos…</p></div>
+    <noscript><p>Activa JavaScript para usar el predictor.</p></noscript>
+  </section>
+
+  <section class="seccion" id="tiers">
+    <h2>Cómo leer los resultados</h2>
+    <p>Los cuatro tiers usan las fronteras de potencia de 1, 10 y 100 mg/L del trabajo de toxicidad del proyecto: el tier 1 es el más potente. Son tiers provisionales, no una clasificación regulatoria. Se aplican a D70 y a EC50. Una viabilidad a una sola dosis no es una potencia, así que ahí solo se indica si queda por debajo de 70 %.</p>
+    <p>El modelo promedia Extra Trees, Random Forest y vecinos más cercanos. El error se mide reservando artículos completos y, aparte, materiales completos. <a href="toxicidad.html">Resultados del proyecto</a> · <a href="metodos.html">Métodos</a></p>
+  </section>
+</main>
+<script type="module" src="assets/js/nucleo.js"></script>
+<script type="module">
+  import { montarPredictor } from './componentes/predictor_tox.js';
+  montarPredictor(document.getElementById('pt-app'));
+</script>
+</body>
+</html>

@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="es-CR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Métodos y datos · Nano2Predict</title>
+  <meta name="description" content="Curación de la base, particiones, modelos de visión, MLIP y toxicidad, cómputo, artefactos y uso de IA en Nano2Predict.">
+  <link rel="stylesheet" href="assets/css/sistema.css">
+</head>
+<body>
+
+<main class="pagina" id="contenido">
+
+  <header class="cabecera-pagina" data-modulo="base">
+    <p class="etiqueta-modulo" data-modulo="base">Métodos</p>
+    <h1>Métodos y datos</h1>
+    <p class="resumen">Cómo se curó la base, cómo se partieron los datos, qué modelos se usaron y en qué entorno corrieron. Cada cifra muestra en su tooltip la tarea, el n, la partición y el comparador.</p>
+  </header>
+
+  <nav class="indice-pagina seccion" aria-label="Contenido de la página">
+    <h2>Contenido</h2>
+    <ol>
+      <li><a href="#curacion">Curación del corpus y de la base</a></li>
+      <li><a href="#particiones">Particiones y estadística</a></li>
+      <li><a href="#clasificador">Clasificador 07</a></li>
+      <li><a href="#segmentador">Segmentador SAM</a></li>
+      <li><a href="#mlip">Potenciales interatómicos y descriptores</a></li>
+      <li><a href="#toxicidad">Modelos de toxicidad</a></li>
+      <li><a href="#computo">Cómputo y reproducibilidad</a></li>
+      <li><a href="#artefactos">Artefactos y repositorio</a></li>
+      <li><a href="#ia">Uso de IA generativa</a></li>
+    </ol>
+  </nav>
+
+  <div class="acciones" data-modulo="base">
+    <button class="boton secundario" type="button" id="abrir-todo">Abrir todos los apartados</button>
+    <button class="boton secundario" type="button" id="cerrar-todo">Cerrar todos los apartados</button>
+  </div>
+
+  <!-- 1. CURACIÓN -->
+  <section class="seccion" id="curacion" data-modulo="base">
+    <h2>1. Curación del corpus y de la base</h2>
+    <p>La base tiene tres capas: un corpus de literatura, una base de materiales y una base integrada de toxicidad. Cada fila conserva su procedencia (artículo, figura o fuente) y su licencia.</p>
+
+    <details class="metodo" id="corpus-tecnicas" open>
+      <summary>Corpus de técnicas</summary>
+      <p>Se extrajeron artículos inorgánicos de Europe PMC en acceso abierto, con texto completo en XML y consultas del 9 de octubre de 2026. El mapa de co-ocurrencia cubre <span data-cifra="base_corpus_articulos"></span> artículos y <span data-cifra="base_corpus_tecnicas"></span> técnicas. Las técnicas se detectan con diccionarios por sección. El detector se validó con 56 artículos y un solo anotador. Las técnicas STEM y SAXS no quedaron validadas.</p>
+    </details>
+
+    <details class="metodo" id="base-materiales">
+      <summary>Base de materiales</summary>
+      <ul>
+        <li>Entradas material × polimorfo: <span data-cifra="base_materiales_piloto_v1"></span> en la versión piloto. Tras la adjudicación O3 quedan <span data-cifra="base_materiales_entradas"></span>, porque se eliminaron <span data-cifra="base_materiales_eliminadas"></span> fases no (meta)estables.</li>
+        <li>Trazabilidad: <span data-cifra="base_materiales_columnas_trazadas"></span> columnas trazadas, de <span data-cifra="base_materiales_fuentes"></span> fuentes de descriptores.</li>
+        <li>Descriptores de bulk: JARVIS-DFT (gap OptB88vdW y TBmBJ, densidad, grupo espacial, estado de oxidación, energía sobre convex hull), Materials Project (7 entradas con cálculo base), Kim et al. 2020 (gap HSE06), Alexandria (valores de gap con corrección lineal, indicados como modificados) y mendeleev (propiedades atómicas).</li>
+        <li>Estabilidad acuosa: PHREEQC con la base <code>llnl.dat</code>, para diagramas de Pourbaix.</li>
+        <li>Corrida MLIP 03: <span data-cifra="base_mlip_entradas_tabla"></span> entradas llegaron a la tabla, con <span data-cifra="base_mlip_gaps_calculados"></span> gaps calculados y <span data-cifra="base_mlip_gaps_estimados"></span> estimados. La puerta de calidad G1 falló: <span data-cifra="base_mlip_g1_coincidencias"></span> coincidencias frente a <span data-cifra="base_mlip_g1_requeridas"></span> requeridas. Por eso esa corrida no se usa como cifra de cierre.</li>
+      </ul>
+    </details>
+
+    <details class="metodo" id="base-toxicidad">
+      <summary>Base integrada de toxicidad</summary>
+      <p>Reúne registros de viabilidad, ecotoxicidad, genotoxicidad y otros ensayos, extraídos de artículos y de repositorios abiertos (eNanoMapper, Zenodo y Figshare, entre otros). La copia v3 tiene <span data-cifra="base_tox_filas"></span> filas en formato largo. Todas tienen el estado <code>simulacion_sin_aprobacion</code>, por lo que se llama «copia de trabajo». Pasan el filtro base <span data-cifra="base_tox_elegibles"></span> filas.</p>
+      <div class="tabla-contenedor">
+        <table class="tabla">
+          <caption>Filas por dominio y filas elegibles por el filtro base</caption>
+          <thead>
+            <tr><th scope="col">Dominio</th><th scope="col" class="num">Filas</th><th scope="col" class="num">Elegibles</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Viabilidad in vitro</th><td class="num"><span data-cifra="base_tox_viabilidad_filas"></span></td><td class="num"><span data-cifra="base_tox_viabilidad_elegibles"></span></td></tr>
+            <tr><th scope="row">Ecotoxicidad aguda</th><td class="num"><span data-cifra="base_tox_ecotox_filas"></span></td><td class="num"><span data-cifra="base_tox_ecotox_elegibles"></span></td></tr>
+            <tr><th scope="row">Genotoxicidad</th><td class="num"><span data-cifra="base_tox_genotox_filas"></span></td><td class="num"><span data-cifra="base_tox_genotox_elegibles"></span></td></tr>
+            <tr><th scope="row">Otros</th><td class="num"><span data-cifra="base_tox_otros_filas"></span></td><td class="num"><span data-cifra="base_tox_otros_elegibles"></span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul>
+        <li>Claves de procedencia: <span data-cifra="base_tox_claves_procedencia"></span>. No equivalen a ese número de artículos independientes.</li>
+        <li>Contexto de ensayo escaso: <span data-cifra="base_tox_contexto_mtt_completo"></span> filas tienen medio, suero y control MTT completos. Solo <span data-cifra="base_tox_contexto_toc"></span> tienen base de dosis y TOC en Ecotox.</li>
+        <li>La copia de trabajo contiene <span data-cifra="base_tox_nc_filas"></span> filas con cláusula no comercial y <span data-cifra="base_tox_nc_elegibles"></span> pasan el filtro base, así que ese filtro no es un filtro de licencia. La copia completa no se distribuye en este sitio.</li>
+        <li>La cohorte histórica de ecotoxicidad incluyó <span data-cifra="tox_nc_series_ecotox"></span> series con licencia CC BY-NC-SA. Los resultados calculados con ella quedan pendientes de recalcular sin esas series.</li>
+      </ul>
+    </details>
+
+    <details class="metodo" id="licencias">
+      <summary>Licencias y estado de la lectura</summary>
+      <p>La licencia de cada fuente se leyó en la página oficial cuando fue posible. Donde no se pudo verificar, se indica.</p>
+      <div class="tabla-contenedor">
+        <table class="tabla">
+          <caption>Fuentes, licencia declarada y estado de la lectura</caption>
+          <thead>
+            <tr><th scope="col">Fuente</th><th scope="col">Licencia declarada</th><th scope="col">Estado de la lectura</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Europe PMC (artículos de acceso abierto)</th><td>CC BY en la mayoría de la población elegible</td><td>Leído. Uso con crédito.</td></tr>
+            <tr><th scope="row">JARVIS-DFT</th><td>CC BY 4.0 (<a href="https://doi.org/10.6084/m9.figshare.6815699">conjunto jdft_3d en Figshare</a>)</td><td>Metadatos del DOI leídos en DataCite el 25-11-2026. La página de bases de JARVIS en NIST no declara licencia.</td></tr>
+            <tr><th scope="row">Materials Project</th><td>CC BY 4.0</td><td>El 25-11-2026 la página oficial de términos rechazó la lectura automática; solo se vieron extractos en un buscador. La redistribución de la tabla de materiales queda pendiente de que una persona lea los términos.</td></tr>
+            <tr><th scope="row">Kim et al. 2020 (Figshare)</th><td>CC BY 4.0</td><td>Leído.</td></tr>
+            <tr><th scope="row">Alexandria</th><td>CC BY 4.0</td><td>Versión no declarada. Los valores corregidos linealmente se indican como modificados.</td></tr>
+            <tr><th scope="row">mendeleev</th><td>MIT (software y datos)</td><td>Leído. Se cita cada fuente original.</td></tr>
+            <tr><th scope="row">PHREEQC con <code>llnl.dat</code></th><td><a href="https://water.usgs.gov/water-resources/software/PHREEQC/Phreeqc_UserRightsNotice.txt">Aviso de derechos del USGS</a> (software, datos y documentación relacionados). No se encontraron términos propios de los datos de LLNL.</td><td>El archivo no se distribuye aquí. Redistribuirlo queda pendiente de revisión.</td></tr>
+            <tr><th scope="row">Valores de artículos individuales</th><td>No revisada en cada artículo</td><td>No verificado. Cada valor conserva su fuente.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="aviso">
+        <strong>Qué no está resuelto</strong>
+        <p>Esta tabla es una lectura técnica y no es asesoría legal. Quedan pendientes los términos de los datos de LLNL y la lectura directa de los términos de Materials Project antes de redistribuir el conjunto.</p>
+      </div>
+    </details>
+
+    <details class="metodo" id="auditorias">
+      <summary>Auditorías</summary>
+      <ul>
+        <li>Base integrada: <span data-cifra="base_tox_filas"></span> filas y identificadores de fila sin repetir.</li>
+        <li>Expansión NanoTox: <span data-cifra="base_auditoria_entradas"></span> entradas y <span data-cifra="base_auditoria_campos"></span> campos cotejados contra la fuente.</li>
+        <li>Tabla de tamaño (ronda 2): <span data-cifra="base_tabular_filas"></span> filas de <span data-cifra="base_tabular_articulos"></span> artículos.</li>
+        <li>Clasificación de figuras: <span data-cifra="base_figuras_clasificadas"></span> de <span data-cifra="base_figuras_documentadas"></span> figuras documentadas.</li>
+        <li>Lecturas de CeO₂ en ppm: 34 puntos de cuatro curvas se apartaron de los brazos de sensibilidad, porque no tienen grupo medio. Sus identificadores y unidades se conservaron.</li>
+      </ul>
+    </details>
+  </section>
+
+  <!-- 2. PARTICIONES -->
+  <section class="seccion" id="particiones" data-modulo="base">
+    <h2>2. Particiones y estadística</h2>
+    <p>Un registro se evalúa solo cuando su grupo queda fuera del ajuste. La partición elegida determina qué tan lejos llega la transferencia.</p>
+
+    <details class="metodo" id="reservas" open>
+      <summary>Tipos de reserva</summary>
+      <ul>
+        <li><strong>Por artículo:</strong> todas las filas de una publicación quedan del mismo lado de la división. Mide transferencia a artículos nuevos.</li>
+        <li><strong>Por composición:</strong> se reservan composiciones químicas que no aparecen en el ajuste. Mide transferencia a materiales nuevos.</li>
+        <li><strong>Doble:</strong> se reservan artículos y composiciones a la vez.</li>
+        <li><strong>Pliegues por artículo 5 × 3</strong> en el clasificador de imágenes: ningún artículo aparece a la vez en entrenamiento y prueba.</li>
+      </ul>
+      <p>La división aleatoria por fila es optimista. En el piloto de ecotoxicidad, el R² baja de <span data-cifra="tesis_rf_aleatoria"></span> con división aleatoria a <span data-cifra="tesis_rf_articulo"></span> con artículos reservados. En la reconstrucción de Furxhi para cometa, el error sube de <span data-cifra="tesis_furxhi_filas"></span> a <span data-cifra="tesis_furxhi_publicacion"></span> al cambiar a división por publicación.</p>
+    </details>
+
+    <details class="metodo" id="pesos">
+      <summary>Pesos e intervalos de confianza</summary>
+      <ul>
+        <li><strong>Peso igual por composición</strong> en ecotoxicidad: un material con muchas series no domina el promedio.</li>
+        <li><strong>Peso igual en protocolo MTT:</strong> cada dosis pesa igual dentro de su curva, cada curva dentro de su artículo, y cada artículo en el total.</li>
+        <li><strong>Intervalos de confianza 95 %</strong> por remuestreo de artículos (2.000 remuestreos por grupo), con percentiles. El intervalo de cada cifra aparece en su tooltip.</li>
+        <li><strong>Contrastes pareados:</strong> la diferencia entre un candidato y su referencia se calcula sobre el mismo conjunto de prueba. Un intervalo que incluye cero no se interpreta como mejora.</li>
+        <li><strong>Ajuste por múltiples contrastes:</strong> los intervalos primarios se ajustan por cuatro contrastes por dominio, régimen y algoritmo.</li>
+      </ul>
+    </details>
+
+    <details class="metodo" id="metricas">
+      <summary>Métricas</summary>
+      <ul>
+        <li><strong>MAE</strong> en puntos de viabilidad (MTT) o en log₁₀ mg/L (Ecotox).</li>
+        <li><strong>R²</strong> en regresión tabular.</li>
+        <li><strong>F1 macro</strong>: promedio de la F1 por clase. Las clases sin soporte en la prueba no entran.</li>
+        <li><strong>AUC</strong> (área bajo la curva ROC) para D70 mayor que 100 mg/L, y PR-AUC y Brier en la clasificación de viabilidad menor que 70 %.</li>
+        <li><strong>Nats</strong>: log-verosimilitud por observación. Las diferencias en nats se reportan con IC 95 %.</li>
+      </ul>
+    </details>
+  </section>
+
+  <!-- 3. CLASIFICADOR 07 -->
+  <section class="seccion" id="clasificador" data-modulo="vision">
+    <h2>3. Clasificador 07 (morfología)</h2>
+    <p>El clasificador asigna una de siete clases de morfología y dimensionalidad a cada micrografía. Las clases siguen el esquema NFFA-EUROPE.</p>
+
+    <details class="metodo" id="c07-modelo" open>
+      <summary>Modelo</summary>
+      <ul>
+        <li><strong>Encoder:</strong> DINOv2 ViT-B/14 con pesos LVD-142M, vía <code>timm</code> (<code>vit_base_patch14_dinov2.lvd142m</code>). Congelado: no se entrena.</li>
+        <li><strong>Rasgo por imagen:</strong> concatenación del token CLS y la media de los parches, con <span data-cifra="c07_dimensiones_rasgo"></span> dimensiones.</li>
+        <li><strong>Cabeza entrenada:</strong> normalización estándar, seguida de regresión logística multinomial con clases balanceadas y C = 1,0. Tiene <span data-cifra="c07_cabeza_parametros"></span> parámetros.</li>
+        <li><strong>Clases:</strong> Biological, Fibres, Films_Coated_Surface, Nanowires, Particles, Porous_Sponge y Powder.</li>
+      </ul>
+    </details>
+
+    <details class="metodo" id="c07-preprocesado">
+      <summary>Preprocesado</summary>
+      <ol>
+        <li>Si hay transparencia, la imagen se compone sobre fondo blanco.</li>
+        <li>Conversión a RGB.</li>
+        <li>Lienzo cuadrado en blanco, con la imagen centrada.</li>
+        <li>Redimensionado a 224 × 224 px con interpolación bicúbica.</li>
+        <li>División entre 255, resta de la media y división entre la desviación estándar por canal (ImageNet). Salida en float32.</li>
+      </ol>
+      <p>La huella del preprocesado es <code>0a4e94dd</code>. La especificación completa está en <code>modelos/clasificador07/preprocesado.json</code>.</p>
+    </details>
+
+    <details class="metodo" id="c07-datos">
+      <summary>Datos</summary>
+      <ul>
+        <li><strong>NFFA-EUROPE SEM (CC BY):</strong> prueba de <span data-cifra="c07_nffa_imagenes"></span> imágenes en 10 clases, con etiquetas humanas publicadas.</li>
+        <li><strong>Recortes propios:</strong> corte 81 con <span data-cifra="c07_corte81_paneles"></span> paneles de <span data-cifra="c07_corte81_articulos"></span> artículos.</li>
+        <li><strong>Entrenamiento del brazo final (b):</strong> <span data-cifra="c07_entreno_paneles"></span> paneles de <span data-cifra="c07_entreno_articulos"></span> artículos, sin NFFA.</li>
+        <li><strong>Brazos comparados:</strong> a (NFFA solo), b (recortes propios), c (NFFA más recortes propios) y e (encoder NFFA-DI más recortes propios).</li>
+      </ul>
+    </details>
+
+    <details class="metodo" id="c07-regla">
+      <summary>Evaluación y regla de selección</summary>
+      <p>Los resultados se evalúan con pliegues 5 × 3 por artículo, con intervalos de confianza 95 % por remuestreo de artículos. La regla de selección se fijó antes de ver los resultados finales. El brazo b se elige sobre el brazo a si la diferencia en TEM excluye cero y es de al menos 0,03 de F1 macro. El brazo c no se elige si no mejora a b.</p>
+      <div class="tabla-contenedor">
+        <table class="tabla">
+          <caption>F1 macro del clasificador 07 por técnica y brazo</caption>
+          <thead>
+            <tr><th scope="col">Medida</th><th scope="col" class="num">Valor</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Prueba NFFA-SEM, 10 clases, n = 4.227 (etiquetas humanas)</th><td class="num"><span data-cifra="c07_nffa_f1"></span></td></tr>
+            <tr><th scope="row">Brazo b en TEM (519 paneles, 223 artículos)</th><td class="num"><span data-cifra="c07_f1_tem"></span></td></tr>
+            <tr><th scope="row">Brazo b en SEM (419 paneles, 156 artículos)</th><td class="num"><span data-cifra="c07_f1_sem"></span></td></tr>
+            <tr><th scope="row">Brazo b, todas las modalidades (1.058 paneles, 351 artículos)</th><td class="num"><span data-cifra="c07_f1_todas"></span></td></tr>
+            <tr><th scope="row">Diferencia b − a en TEM (propios frente a NFFA solo)</th><td class="num"><span data-cifra="c07_dif_b_a_tem"></span></td></tr>
+            <tr><th scope="row">Diferencia c − b en TEM (añadir NFFA)</th><td class="num"><span data-cifra="c07_dif_c_b_tem"></span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="aviso">
+        <strong>Qué no demuestra este resultado</strong>
+        <p>El <span data-cifra="c07_una_lectura_ia"></span> de las etiquetas propias tiene una sola lectura de modelo de lenguaje. Las métricas sobre recortes propios son exploratorias hasta compararlas con la referencia humana: un control de 60 paneles y una reserva de 250.</p>
+      </div>
+      <p>Evaluación externa con datos internos, no publicada.</p>
+    </details>
+  </section>
+
+  <!-- 4. SEGMENTADOR -->
+  <section class="seccion" id="segmentador" data-modulo="vision">
+    <h2>4. Segmentador (SAM vía micro-SAM)</h2>
+    <p>El segmentador propone máscaras por partícula o fibra. Las máscaras se revisan a mano antes de usarse como referencia.</p>
+
+    <details class="metodo" id="sam-modelo" open>
+      <summary>Modelo y pesos</summary>
+      <ul>
+        <li><strong>Modelo:</strong> Segment Anything Model v1, arquitectura ViT-B, con inferencia vía micro-SAM.</li>
+        <li><strong>Pesos:</strong> <code>sam_vit_b_01ec64.pth</code>, de <span data-cifra="sam_checkpoint_bytes"></span> bytes, son los pesos originales. No se ha hecho ajuste fino.</li>
+        <li><strong>SHA-256 del checkpoint:</strong> <code>ec2df62732614e57411cdcf32a23ffdf28910380d03139ee0f4fcbe91eb8c912</code>.</li>
+        <li><strong>Pesos no incluidos:</strong> el instalador de micro-SAM descarga el checkpoint y verifica su huella.</li>
+      </ul>
+    </details>
+
+    <details class="metodo" id="sam-emparejamiento">
+      <summary>Emparejamiento y F1 por instancia</summary>
+      <p>Cada máscara predicha se empareja con una referencia cuando el IoU es de al menos 0,50. Con los verdaderos positivos (TP), falsos positivos (FP) y falsos negativos (FN) se calcula F1 = 2TP / (2TP + FP + FN).</p>
+    </details>
+
+    <details class="metodo" id="sam-resultados">
+      <summary>Resultados exploratorios</summary>
+      <ul>
+        <li>Piloto de partículas: <span data-cifra="sam_piloto_paneles"></span> paneles. Los cinco primeros tienen sesión y máscaras de un anotador, pero ninguno tiene confirmación humana final.</li>
+        <li>Fibras: <span data-cifra="sam_fibra_paneles"></span> paneles de <span data-cifra="sam_fibra_articulos"></span> artículos, divididos 16/4/4 por artículo. Hay <span data-cifra="sam_fibra_mascaras_provisionales"></span> máscaras provisionales y <span data-cifra="sam_fibra_mascaras_pendientes"></span> pendientes.</li>
+        <li>Fibra aislada (TEM, referencia provisional): mejor IoU de <span data-cifra="sam_fibra_iou"></span>, conteo <span data-cifra="sam_fibra_conteo"></span>, F1 de <span data-cifra="sam_fibra_f1"></span>.</li>
+        <li>Cuatro nanocables en contacto (TEM, referencia provisional): conteo <span data-cifra="sam_nanocables_conteo"></span>, F1 de <span data-cifra="sam_nanocables_f1"></span>. El fallo observado es la omisión.</li>
+      </ul>
+      <div class="aviso">
+        <strong>Qué no demuestra este resultado</strong>
+        <p>El benchmark tiene dos paneles y referencias provisionales. No sirve para estimar la exactitud del segmentador. La escala de una de las micrografías no se resolvió, por lo que los anchos se reportan en píxeles.</p>
+      </div>
+    </details>
+
+    <details class="metodo" id="sam-preflight">
+      <summary>Prueba técnica en Kabré</summary>
+      <p>En el preflight, los píxeles ignorados tienen gradiente cero, es decir, quedan fuera de la pérdida. En la prueba con micro-SAM los pesos no se actualizaron, así que la prueba es técnica y no mide calidad. Falta un recibo de inferencia que vincule los TIFF con la corrida de ViT-B.</p>
+    </details>
+  </section>
+
+  <!-- 5. MLIP -->
+  <section class="seccion" id="mlip" data-modulo="mlip">
+    <h2>5. Potenciales interatómicos y descriptores de materiales</h2>
+    <p>Los potenciales preentrenados estiman energías de superficie y estructuras relajadas. Los gaps vienen de otra fuente.</p>
+
+    <details class="metodo" id="mlip-potenciales" open>
+      <summary>Potenciales y relajación</summary>
+      <ul>
+        <li><strong>ORB</strong> (paquete <code>orb-models</code>) y <strong>MACE-MPA-0 medium</strong>. Ambos preentrenados y sin ajuste.</li>
+        <li>Losa de Cu(111) de 144 átomos (145 con adátomo). La relajación para cuando las fuerzas quedan por debajo de 0,025 eV/Å. Las fuerzas finales fueron <span data-cifra="mlip_fuerza_final_a"></span> y <span data-cifra="mlip_fuerza_final_b"></span> eV/Å.</li>
+        <li>Dinámica Langevin de 2,5 ps a 300 K: temperatura media observada de <span data-cifra="mlip_langevin_media_k"></span> K.</li>
+      </ul>
+    </details>
+
+    <details class="metodo" id="mlip-superficies">
+      <summary>Energía superficial y construcción de Wulff</summary>
+      <p>Se calculó la energía superficial γ de las caras (111), (100) y (110) del cobre, en J/m². En el piloto convergieron <span data-cifra="mlip_convergencia_piloto"></span> caras. Con esos valores se construyeron formas de Wulff.</p>
+      <div class="tabla-contenedor">
+        <table class="tabla">
+          <caption>Energía superficial del Cu en J/m²</caption>
+          <thead>
+            <tr><th scope="col">Potencial</th><th scope="col" class="num">(111)</th><th scope="col" class="num">(100)</th><th scope="col" class="num">(110)</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">ORB</th><td class="num"><span data-cifra="mlip_cu111_orb"></span></td><td class="num"><span data-cifra="mlip_cu100_orb"></span></td><td class="num"><span data-cifra="mlip_cu110_orb"></span></td></tr>
+            <tr><th scope="row">MACE</th><td class="num"><span data-cifra="mlip_cu111_mace"></span></td><td class="num"><span data-cifra="mlip_cu100_mace"></span></td><td class="num"><span data-cifra="mlip_cu110_mace"></span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Ambos potenciales ordenan las caras como (111) &lt; (100) &lt; (110). Se construyeron <span data-cifra="mlip_prioritarias_wulff"></span> formas de Wulff con ambos potenciales.</p>
+    </details>
+
+    <details class="metodo" id="mlip-gaps">
+      <summary>Gaps electrónicos</summary>
+      <ul>
+        <li>Fuente: valores TBmBJ de JARVIS cuando existen, o estimaciones con ALIGNN. El gap no sale de los potenciales.</li>
+        <li>ALIGNN frente a HSE06: <span data-cifra="tox_alignn_hse_n"></span> muestras y RMSE de <span data-cifra="tox_alignn_hse_rmse"></span> eV.</li>
+        <li>ALIGNN falla en óxidos de transición. ORB y MACE discrepan en <span data-cifra="mlip_discrepancias_orb_mace"></span>.</li>
+      </ul>
+    </details>
+
+    <details class="metodo" id="mlip-pourbaix">
+      <summary>Pourbaix y estabilidad acuosa</summary>
+      <p>Los diagramas de Pourbaix se calcularon con PHREEQC y la base <code>llnl.dat</code>. Hay referencia calculada para <span data-cifra="tox_pourbaix_referencia"></span> entradas. Una estabilidad calculada no equivale a una disolución medida.</p>
+    </details>
+
+    <div class="aviso">
+      <strong>Qué no demuestra este resultado</strong>
+      <p>Los descriptores MLIP son exploratorios. Au queda <span data-cifra="mlip_au_vs_tran"></span> por debajo de la referencia de Tran, y ORB y MACE no coinciden en varios materiales.</p>
+    </div>
+  </section>
+
+  <!-- 6. TOXICIDAD -->
+  <section class="seccion" id="toxicidad" data-modulo="tox">
+    <h2>6. Modelos de toxicidad</h2>
+    <p>Los modelos comparan una referencia simple con candidatos que usan composición, oxidación, gap, volumen y energía superficial. Ninguno se promueve sin pasar la reserva.</p>
+
+    <details class="metodo" id="tox-algoritmos" open>
+      <summary>Algoritmos y referencias</summary>
+      <ul>
+        <li><strong>Referencia:</strong> la mediana del conjunto de ajuste.</li>
+        <li><strong>Ridge:</strong> α entre 1, 8, 32 y 128, elegido dentro de los grupos de ajuste. En doble reserva se usó α = 32.</li>
+        <li><strong>Extra Trees:</strong> 160 árboles, hojas de al menos 5 observaciones y semilla fija.</li>
+        <li><strong>Random Forest</strong> y <strong>SVR</strong> se usaron como comparadores en genotoxicidad.</li>
+        <li>Las variables de composición se toman de la base de materiales. Si un dato falta, no se completa con un valor inventado.</li>
+      </ul>
+    </details>
+
+    <details class="metodo" id="tox-mtt">
+      <summary>MTT a 24 h</summary>
+      <p>La reserva incluye tres artículos inéditos (seis curvas y 47 dosis). Las curvas se extrajeron de figuras, con una tolerancia de lectura de ±3 puntos. Las cifras de este apartado vienen del mismo conjunto de prueba.</p>
+      <ul>
+        <li>En los tres artículos inéditos, MAE de Extra Trees con fórmula: <span data-cifra="tesis_mtt_formula_articulos"></span>. Con identidad de composición: <span data-cifra="tox_mtt_extra_identidad"></span>. Con la mediana: <span data-cifra="tox_mtt_mediana"></span>.</li>
+        <li>La fórmula mejora sobre la identidad en esta reserva pequeña. El intervalo de esa diferencia aparece en el tooltip de la cifra.</li>
+        <li>Composiciones reservadas en el histórico: identidad <span data-cifra="tesis_mtt_identidad_composiciones"></span> y fórmula <span data-cifra="tesis_mtt_formula_composiciones"></span>. Aquí la fórmula empeora.</li>
+        <li>Protocolo verificado: el MAE pasa de <span data-cifra="tox_mtt_base_mae"></span> a <span data-cifra="tox_mtt_protocolo_mae"></span> al añadir medio, suero e interferencia. Ese brazo usa otro ajuste, así que no se compara con el de <span data-cifra="tesis_mtt_formula_articulos"></span>.</li>
+      </ul>
+      <div class="aviso">
+        <strong>Qué no demuestra este resultado</strong>
+        <p>La reserva tiene tres artículos. La mejora de la fórmula es una señal por artículo, no una validación general. Dos artículos de la compilación se excluyeron por incidencias de método o base.</p>
+      </div>
+    </details>
+
+    <details class="metodo" id="tox-d70">
+      <summary>Censura en D70</summary>
+      <p>D70 es la dosis a la que la viabilidad baja al 70 % del control. Son <span data-cifra="tox_d70_series"></span> series, con valores puntuales, límites inferiores y límites superiores. Las referencias censuradas se conservan. Se probó un objetivo censurado tipo Tobit para viabilidad.</p>
+      <p>La evaluación usa AUC para D70 mayor que 100 mg/L (<span data-cifra="tox_d70_auc"></span>). En Kabré, <span data-cifra="tox_d70_sin_fase_admisible"></span> series tienen fase admisible, por lo que no se pudo evaluar.</p>
+    </details>
+
+    <details class="metodo" id="tox-ecotox">
+      <summary>Ecotoxicidad y genotoxicidad</summary>
+      <ul>
+        <li><strong>Ecotox global:</strong> <span data-cifra="tox_ecotox_potencias"></span> potencias de 51 composiciones.</li>
+        <li><strong>Daphnia magna 48 h:</strong> <span data-cifra="tox_daphnia_potencias"></span> potencias. Oxidación frente a oxidación más fórmula: <span data-cifra="tox_daphnia_oxidacion"></span> frente a <span data-cifra="tox_daphnia_oxidacion_formula"></span> log₁₀ mg/L.</li>
+        <li><strong>Gap y volumen</strong> frente a oxidación: <span data-cifra="tox_gap_volumen_delta"></span> nats. <strong>γ Wulff:</strong> <span data-cifra="tox_gamma_wulff_delta"></span> nats, que cambia de signo al retirar Al₂O₃.</li>
+        <li><strong>Cometa en TiO₂:</strong> RF de <span data-cifra="tox_genotox_rf"></span> frente a una mediana de <span data-cifra="tox_genotox_mediana"></span> con publicaciones reservadas.</li>
+      </ul>
+      <p>Ninguno de estos descriptores se promueve en el cierre. Las diferencias se reportan con su intervalo de confianza.</p>
+    </details>
+
+    <div class="aviso">
+      <strong>Qué no demuestra este resultado</strong>
+      <p>La base de toxicidad es una copia de trabajo, marcada <code>simulacion_sin_aprobacion</code>. Las cifras de toxicidad no son una validación externa ni una prueba de extremo a extremo entre micrografía, nanoforma y ensayo.</p>
+    </div>
+  </section>
+
+  <!-- 7. CÓMPUTO -->
+  <section class="seccion" id="computo" data-modulo="base">
+    <h2>7. Cómputo y reproducibilidad</h2>
+    <p>Los cálculos se corrieron en el clúster Kabré, del CeNAT.</p>
+
+    <details class="metodo" id="computo-nodos" open>
+      <summary>Nodos y entorno</summary>
+      <ul>
+        <li><strong>Nodos GPU:</strong> L40S para la extracción de rasgos del clasificador y para los cálculos MLIP; V100 para pruebas de HPC.</li>
+        <li>Versiones de la comprobación en Kabré: Python 3.12, NumPy 2.5 y PyTorch 2.14.</li>
+      </ul>
+    </details>
+
+    <details class="metodo" id="computo-openblas">
+      <summary>Incidente de OpenBLAS</summary>
+      <p>OpenBLAS 0.3.20 multiplicaba matrices mal en el nodo GPU, que tiene CPU con AMX. La exactitud bajó a <span data-cifra="c07_openblas_mal"></span> frente a <span data-cifra="c07_openblas_ok"></span> esperado. Se corrige fijando <code>OPENBLAS_CORETYPE=Haswell</code> antes de importar numpy, y comprobando las celdas de prueba.</p>
+      <p>La misma causa dejó sin aprender a la regresión logística de scikit-learn. La cabeza se reajustó con L-BFGS en torch, con la misma función objetivo.</p>
+      <p><strong>Lección:</strong> antes de confiar en una corrida, compare los productos de matrices contra una referencia independiente.</p>
+    </details>
+  </section>
+
+  <!-- 8. ARTEFACTOS -->
+  <section class="seccion" id="artefactos" data-modulo="base">
+    <h2>8. Artefactos y repositorio</h2>
+    <p>La tabla lista los archivos que sostienen las cifras. Donde no se registró una huella, la celda lo indica.</p>
+
+    <div class="tabla-contenedor">
+      <table class="tabla">
+        <caption>Artefactos, descripción, ubicación y huella SHA-256 cuando se conoce</caption>
+        <thead>
+          <tr><th scope="col">Artefacto</th><th scope="col">Qué es</th><th scope="col">Dónde</th><th scope="col">SHA-256</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row"><code>cabeza_final.joblib</code></th>
+            <td>Cabeza logística del clasificador 07, brazo b</td>
+            <td>Paquete del clasificador 07 (fuera de este sitio)</td>
+            <td><code>7217b6689e4fe307a45e3ca69ce02365a85dc5429b9799c3a6977243b2a3606c</code></td>
+          </tr>
+          <tr>
+            <th scope="row"><code>config_final.json</code></th>
+            <td>Configuración del modelo final: clases, semilla y motivo de la elección</td>
+            <td>Paquete del clasificador 07</td>
+            <td>No registrado</td>
+          </tr>
+          <tr>
+            <th scope="row"><code>clasificador07_web.onnx</code></th>
+            <td>Exportación ONNX cuantizada a 4 bits para la demo; derivada de DINOv2 (<a href="modelos/clasificador07/LICENSE-DINOv2.txt">Apache 2.0</a>)</td>
+            <td><code>modelos/clasificador07/</code></td>
+            <td>No registrado</td>
+          </tr>
+          <tr>
+            <th scope="row"><code>preprocesado.json</code></th>
+            <td>Especificación del preprocesado y de las clases</td>
+            <td><code>modelos/clasificador07/</code></td>
+            <td>No registrado</td>
+          </tr>
+          <tr>
+            <th scope="row"><code>sam_vit_b_01ec64.pth</code></th>
+            <td>Pesos originales del segmentador SAM ViT-B. No se distribuyen aquí.</td>
+            <td>Descarga de micro-SAM, con verificación de huella</td>
+            <td><code>ec2df62732614e57411cdcf32a23ffdf28910380d03139ee0f4fcbe91eb8c912</code></td>
+          </tr>
+          <tr>
+            <th scope="row"><code>metricas_exp3.csv</code></th>
+            <td>Métricas del experimento 3 por brazo</td>
+            <td>Repositorio del proyecto (no se distribuye en este sitio)</td>
+            <td>No registrado</td>
+          </tr>
+          <tr>
+            <th scope="row"><code>base_BASE_INTEGRADA_COPIA_V3.csv</code></th>
+            <td>Base integrada de toxicidad, copia v3</td>
+            <td>Repositorio del proyecto (no se distribuye en este sitio)</td>
+            <td>No registrado</td>
+          </tr>
+          <tr>
+            <th scope="row"><code>cierre_tox_predicciones_mtt_protocolo.csv</code></th>
+            <td>Predicciones pareadas del protocolo MTT</td>
+            <td>Repositorio del proyecto (no se distribuye en este sitio)</td>
+            <td>No registrado</td>
+          </tr>
+          <tr>
+            <th scope="row"><code>expo_cobre_losas_caras.csv</code></th>
+            <td>Energías superficiales por cara de Cu, con ORB y MACE</td>
+            <td>Repositorio del proyecto (no se distribuye en este sitio)</td>
+            <td>No registrado</td>
+          </tr>
+          <tr>
+            <th scope="row"><code>CIFRAS_CLAVE_VERIFICADAS.md</code></th>
+            <td>Tabla maestra de cifras, con tarea, partición y comparador</td>
+            <td>Repositorio del proyecto (no se distribuye en este sitio)</td>
+            <td>No registrado</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>Repositorio del proyecto, con el código de curación, los cuadernos y los informes: <a href="https://github.com/hectoralej/nanotech-technique-cooccurrence">github.com/hectoralej/nanotech-technique-cooccurrence</a>.</p>
+  </section>
+
+  <!-- 9. IA -->
+  <section class="seccion" id="ia" data-modulo="base">
+    <h2>9. Uso de IA generativa en el proyecto</h2>
+    <p>Modelos de lenguaje participaron en varias etapas. Ninguna de esas salidas se usa sin revisión o sin comprobación contra la fuente.</p>
+
+    <details class="metodo" id="ia-anotacion" open>
+      <summary>Anotación de imágenes</summary>
+      <p>Las etiquetas de los recortes propios las produjeron modelos de lenguaje: una lectura de un modelo, una segunda lectura y el arbitraje de otro modelo. El equipo las revisó por lotes. Como <span data-cifra="c07_una_lectura_ia"></span> de los recortes tiene una sola lectura, la referencia humana sigue pendiente.</p>
+    </details>
+
+    <details class="metodo" id="ia-curacion">
+      <summary>Curación de la base</summary>
+      <p>Parte de la extracción de campos desde artículos se hizo con modelos de lenguaje. Las auditorías de la sección 1 cotejaron una parte de esos campos con la fuente.</p>
+    </details>
+
+    <details class="metodo" id="ia-codigo">
+      <summary>Código y redacción</summary>
+      <p>Claude y Codex escribieron y revisaron parte del código de cuadernos, generadores de tablas y figuras. Claude también ayudó a redactar informes, y esta página. Las cifras se toman de <code>datos/cifras.json</code>, que a su vez se generó desde la tabla maestra. Las decisiones de diseño experimental y las reglas de selección las fijó el equipo.</p>
+    </details>
+
+    <div class="aviso">
+      <strong>Limitaciones</strong>
+      <p>Los modelos de lenguaje pueden leer mal una figura o un campo. Por eso se usan auditorías, reservas por artículo y el control humano. Ese control todavía no se completó.</p>
+    </div>
+  </section>
+
+</main>
+
+<script type="module" src="assets/js/nucleo.js"></script>
+<script type="module" src="assets/js/metodos.js"></script>
+</body>
+</html>

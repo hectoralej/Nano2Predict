@@ -1,0 +1,998 @@
+[
+  {
+    "id": "PMC10545585-1a",
+    "archivo": null,
+    "autores": "Eman M. Nour; Salma E. El-Habashy; Michael G. Shehat; Marwa M. Essawy; Riham M. El-Moslemany; Nawal M. Khalafallah",
+    "anio": 2023,
+    "titulo_articulo": null,
+    "pmcid": "PMC10545585",
+    "doi": "10.1007/s13346-023-01353-4",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10545585/",
+    "licencia": "CC BY 4.0",
+    "modificacion": "recorte del panel (fig. 1a)",
+    "uso": "micrografía de ejemplo de fibras/nanocables (uso en el sitio)",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10545585/fullTextXML",
+      "fecha": "2026-11-25",
+      "campo": "front/article-meta/permissions/license",
+      "cita": "licensed under a Creative Commons Attribution 4.0 International License"
+    }
+  },
+  {
+    "id": "PMC7279150-2a",
+    "archivo": null,
+    "autores": "Claudia Carbone; Carla Caddeo; Maria Aurora Grimaudo; Daniela Erminia Manno; Antonio Serra; Teresa Musumeci",
+    "anio": 2020,
+    "titulo_articulo": null,
+    "pmcid": "PMC7279150",
+    "doi": "10.3390/nano10050898",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7279150/",
+    "licencia": "CC BY 4.0",
+    "modificacion": "recorte del panel (fig. 2a)",
+    "uso": "micrografía de ejemplo de fibras/nanocables (uso en el sitio)",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7279150/fullTextXML",
+      "fecha": "2026-11-25",
+      "campo": "front/article-meta/permissions/license",
+      "cita": "creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "PMC6820770-7a",
+    "archivo": null,
+    "autores": "Zuzana Vilamová; Zuzana Konvičková; Petr Mikeš; Veronika Holišová; Pavel Mančík; Edmund Dobročka; Gabriela Kratošová; Jana Seidlerová",
+    "anio": 2019,
+    "titulo_articulo": null,
+    "pmcid": "PMC6820770",
+    "doi": "10.1038/s41598-019-51642-7",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6820770/",
+    "licencia": "CC BY 4.0",
+    "modificacion": "recorte del panel (fig. 7a)",
+    "uso": "micrografía de ejemplo de fibras/nanocables (uso en el sitio)",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6820770/fullTextXML",
+      "fecha": "2026-11-25",
+      "campo": "front/article-meta/permissions/license",
+      "cita": "licensed under a Creative Commons Attribution 4.0 International License"
+    }
+  },
+  {
+    "id": "PMC10233837-3d",
+    "archivo": null,
+    "autores": "Celia Martinez de la Torre; Kasey A. Freshwater; Mara A. Looney-Sanders; Qiang Wang; Margaret F. Bennewitz",
+    "anio": 2023,
+    "titulo_articulo": null,
+    "pmcid": "PMC10233837",
+    "doi": "10.1021/acsomega.3c00892",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10233837/",
+    "licencia": "CC BY 4.0",
+    "modificacion": "recorte del panel (fig. 3d)",
+    "uso": "micrografía de ejemplo de fibras/nanocables (uso en el sitio)",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10233837/fullTextXML",
+      "fecha": "2026-11-25",
+      "campo": "front/article-meta/permissions/license",
+      "cita": "creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "NFFA-EUROPE-SEM",
+    "archivo": null,
+    "autores": "Aversa, R.; Modarres, M. H.; Cozzini, S.; Ciancio, R.",
+    "anio": 2018,
+    "titulo_articulo": null,
+    "pmcid": null,
+    "doi": "10.23728/b2share.80df8606fcdb4b2bae1656f0dc6db8ba",
+    "url": "https://doi.org/10.23728/b2share.80df8606fcdb4b2bae1656f0dc6db8ba",
+    "licencia": "CC BY (el registro del conjunto no indica la versión)",
+    "modificacion": null,
+    "uso": "entrenamiento y prueba del clasificador 07 (cita del conjunto de datos)",
+    "evidencia": {
+      "url": "https://api.datacite.org/dois/10.23728/b2share.80df8606fcdb4b2bae1656f0dc6db8ba",
+      "fecha": "2026-11-25",
+      "cita": "Creative Commons Attribution (CC-BY)"
+    }
+  },
+  {
+    "id": "ARQUITECTURA-07",
+    "archivo": "assets/img/vision/vision_arquitectura_clasificador_07.png",
+    "autores": "Md. Amdadul Huq; Azmat Ali Khan; Jamilah M. Alshehri; Md. Shahedur Rahman; Sri Renukadevi Balusamy; Shahina Akter",
+    "anio": 2023,
+    "titulo_articulo": "Bacterial mediated green synthesis of silver nanoparticles and their antibacterial and antifungal activities (micrografía de la figura de arquitectura del clasificador 07)",
+    "pmcid": "PMC10598446",
+    "doi": "10.1098/rsos.230796",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10598446/",
+    "licencia": "CC BY 4.0",
+    "modificacion": "recorte del panel (fig. 3, panel 4), rejilla y recuadro superpuestos",
+    "uso": "figura de arquitectura en clasificador.html",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10598446/fullTextXML",
+      "fecha": "2026-11-25",
+      "campo": "front/article-meta/permissions/license",
+      "cita": "under the terms of the Creative Commons Attribution License"
+    }
+  },
+  {
+    "id": "ATLAS-ejemplo_simple_1.jpg",
+    "archivo": "ejemplo_simple_1.jpg",
+    "autores": "Salman AS, Alkhatib SN, Ahmed FM, Hamouda RA",
+    "anio": 2023,
+    "titulo_articulo": "Chitosan Nanoparticles Loaded with *Capparis cartilaginea* Decne Extract: Insights into Characterization and Antigenotoxicity In Vivo.",
+    "pmcid": "PMC10675202",
+    "doi": "10.3390/pharmaceutics15112551",
+    "url": "https://doi.org/10.3390/pharmaceutics15112551",
+    "licencia": "CC BY (versión no verificada)",
+    "modificacion": "recorte de figura (1 paneles)",
+    "uso": "ejemplo de tipología de figura (simple); fig. Figure 7",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC10675202&resultType=core&format=json",
+      "fecha": "2026-11-25",
+      "cita": "license: cc by"
+    }
+  },
+  {
+    "id": "ATLAS-ejemplo_simple_2.jpg",
+    "archivo": "ejemplo_simple_2.jpg",
+    "autores": "Shahabadi N, Shalmashi K, Shokraei S, Soltani L",
+    "anio": 2026,
+    "titulo_articulo": "Plant-Mediated Fabrication of Silver Nanoparticles Using *Elaeagnus angustifolia* Flowers: In Vitro Evaluation of Antibacterial, Antifungal, Antioxidant, and Toxic Effects and Biomolecular Interactions With ct-DNA and HSA.",
+    "pmcid": "PMC13266089",
+    "doi": "10.1155/bca/9779231",
+    "url": "https://doi.org/10.1155/bca/9779231",
+    "licencia": "CC BY (versión no verificada)",
+    "modificacion": "recorte de figura (1 paneles)",
+    "uso": "ejemplo de tipología de figura (simple); fig. FIGURE 9",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC13266089&resultType=core&format=json",
+      "fecha": "2026-11-25",
+      "cita": "license: cc by"
+    }
+  },
+  {
+    "id": "ATLAS-ejemplo_pareja_1.jpg",
+    "archivo": "ejemplo_pareja_1.jpg",
+    "autores": "Santonocito D, Raciti G, Campisi A, Sposito G, Panico A, Siciliano EA, Sarpietro MG, Damiani E, Puglia C",
+    "anio": 2021,
+    "titulo_articulo": "Astaxanthin-Loaded Stealth Lipid Nanoparticles (AST-SSLN) as Potential Carriers for the Treatment of Alzheimer's Disease: Formulation Development and Optimization.",
+    "pmcid": "PMC7913486",
+    "doi": "10.3390/nano11020391",
+    "url": "https://doi.org/10.3390/nano11020391",
+    "licencia": "CC BY (versión no verificada)",
+    "modificacion": "recorte de figura (2 paneles)",
+    "uso": "ejemplo de tipología de figura (pareja); fig. Figure 3",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC7913486&resultType=core&format=json",
+      "fecha": "2026-11-25",
+      "cita": "license: cc by"
+    }
+  },
+  {
+    "id": "ATLAS-ejemplo_pareja_2.jpg",
+    "archivo": "ejemplo_pareja_2.jpg",
+    "autores": "Ahsan A, Farooq MA, Ahsan Bajwa A, Parveen A",
+    "anio": 2020,
+    "titulo_articulo": "Green Synthesis of Silver Nanoparticles Using Parthenium Hysterophorus: Optimization, Characterization and In Vitro Therapeutic Evaluation.",
+    "pmcid": "PMC7435648",
+    "doi": "10.3390/molecules25153324",
+    "url": "https://doi.org/10.3390/molecules25153324",
+    "licencia": "CC BY (versión no verificada)",
+    "modificacion": "recorte de figura (2 paneles)",
+    "uso": "ejemplo de tipología de figura (pareja); fig. Figure 5",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC7435648&resultType=core&format=json",
+      "fecha": "2026-11-25",
+      "cita": "license: cc by"
+    }
+  },
+  {
+    "id": "ATLAS-ejemplo_compuesta_1.jpg",
+    "archivo": "ejemplo_compuesta_1.jpg",
+    "autores": "Ediyilyam S, George B, Shankar SS, Dennis TT, Wacławek S, Černík M, Padil VVT",
+    "anio": 2021,
+    "titulo_articulo": "Chitosan/Gelatin/Silver Nanoparticles Composites Films for Biodegradable Food Packaging Applications.",
+    "pmcid": "PMC8196760",
+    "doi": "10.3390/polym13111680",
+    "url": "https://doi.org/10.3390/polym13111680",
+    "licencia": "CC BY (versión no verificada)",
+    "modificacion": "recorte de figura (9 paneles)",
+    "uso": "ejemplo de tipología de figura (compuesta); fig. Figure 7",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC8196760&resultType=core&format=json",
+      "fecha": "2026-11-25",
+      "cita": "license: cc by"
+    }
+  },
+  {
+    "id": "ATLAS-ejemplo_compuesta_2.jpg",
+    "archivo": "ejemplo_compuesta_2.jpg",
+    "autores": "Heidari Y, Noroozian E, Maghsoudi S",
+    "anio": 2023,
+    "titulo_articulo": "Electrospun nanofibers of cellulose acetate/metal organic framework-third generation PAMAM dendrimer for the removal of methylene blue from aqueous media.",
+    "pmcid": "PMC10039946",
+    "doi": "10.1038/s41598-023-32097-3",
+    "url": "https://doi.org/10.1038/s41598-023-32097-3",
+    "licencia": "CC BY (versión no verificada)",
+    "modificacion": "recorte de figura (5 paneles)",
+    "uso": "ejemplo de tipología de figura (compuesta); fig. Figure 5",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC10039946&resultType=core&format=json",
+      "fecha": "2026-11-25",
+      "cita": "license: cc by"
+    }
+  },
+  {
+    "id": "ATLAS-ejemplo_superpuesto_1.jpg",
+    "archivo": "ejemplo_superpuesto_1.jpg",
+    "autores": "Mhlongo K, Mangoato I, Matsabisa M",
+    "anio": 2025,
+    "titulo_articulo": "Biosynthesis of Silver Nanoparticles Using Phytochemicals Extracted from Aqueous *Clerodendrum glabrum* for Anti-Diabetes and Anti-Inflammatory Activity: An In Vitro Study.",
+    "pmcid": "PMC12567029",
+    "doi": "10.3390/nano15201560",
+    "url": "https://doi.org/10.3390/nano15201560",
+    "licencia": "CC BY (versión no verificada)",
+    "modificacion": "recorte de figura (1 paneles)",
+    "uso": "ejemplo de tipología de figura (superpuesto); fig. Figure 4",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC12567029&resultType=core&format=json",
+      "fecha": "2026-11-25",
+      "cita": "license: cc by"
+    }
+  },
+  {
+    "id": "ATLAS-ejemplo_superpuesto_2.jpg",
+    "archivo": "ejemplo_superpuesto_2.jpg",
+    "autores": "Said DA, Ali AM, Khayyat MM, Boustimi M, Loulou M, Seoudi R",
+    "anio": 2019,
+    "titulo_articulo": "A study of the influence of plasmonic resonance of gold nanoparticle doped PEDOT: PSS on the performance of organic solar cells based on CuPc/C60.",
+    "pmcid": "PMC6893062",
+    "doi": "10.1016/j.heliyon.2019.e02675",
+    "url": "https://doi.org/10.1016/j.heliyon.2019.e02675",
+    "licencia": "CC BY (versión no verificada)",
+    "modificacion": "recorte de figura (1 paneles)",
+    "uso": "ejemplo de tipología de figura (superpuesto); fig. Fig. 4",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC6893062&resultType=core&format=json",
+      "fecha": "2026-11-25",
+      "cita": "license: cc by"
+    }
+  },
+  {
+    "id": "ATLAS-ejemplo_excluir_1.jpg",
+    "archivo": "ejemplo_excluir_1.jpg",
+    "autores": "Najm A, Bîrcă AC, Niculescu AG, Alberts A, Grumezescu AM, Gălățeanu B, Vasile BȘ, Beuran M, Gaspar BS, Turculeț CȘ, Hudiță A",
+    "anio": 2025,
+    "titulo_articulo": "DMPC-Based Liposomal Vesicles for Encapsulation and Controlled Release of NMN and Matrigel in Sarcopenia Therapy.",
+    "pmcid": "PMC12192994",
+    "doi": "10.3390/ijms26125594",
+    "url": "https://doi.org/10.3390/ijms26125594",
+    "licencia": "CC BY (versión no verificada)",
+    "modificacion": "recorte de figura (6 paneles)",
+    "uso": "ejemplo de tipología de figura (excluir); fig. Figure 16",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC12192994&resultType=core&format=json",
+      "fecha": "2026-11-25",
+      "cita": "license: cc by"
+    }
+  },
+  {
+    "id": "ATLAS-ejemplo_excluir_2.jpg",
+    "archivo": "ejemplo_excluir_2.jpg",
+    "autores": "Martinez de la Torre C, Freshwater KA, Looney-Sanders MA, Wang Q, Bennewitz MF",
+    "anio": 2023,
+    "titulo_articulo": "Caveat Emptor: Commercialized Manganese Oxide Nanoparticles Exhibit Unintended Properties.",
+    "pmcid": "PMC10233837",
+    "doi": "10.1021/acsomega.3c00892",
+    "url": "https://doi.org/10.1021/acsomega.3c00892",
+    "licencia": "CC BY (versión no verificada)",
+    "modificacion": "recorte de figura (8 paneles)",
+    "uso": "ejemplo de tipología de figura (excluir); fig. Figure 4",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC10233837&resultType=core&format=json",
+      "fecha": "2026-11-25",
+      "cita": "license: cc by"
+    }
+  },
+  {
+    "id": "ATLAS-recortes_por_clase.jpg",
+    "archivo": "recortes_por_clase.jpg",
+    "autores": "Marcelo G, Ariana-Machado J, Enea M, Carmo H, Rodríguez-González B, Luis Capelo J, Lodeiro C, Oliveira E",
+    "anio": 2018,
+    "titulo_articulo": "Toxicological Evaluation of Luminescent Silica Nanoparticles as New Drug Nanocarriers in Different Cancer Cell Lines.",
+    "pmcid": "PMC6117648",
+    "doi": "10.3390/ma11081310",
+    "url": "https://doi.org/10.3390/ma11081310",
+    "licencia": "CC BY (versión no verificada)",
+    "modificacion": "recorte de figura (4 paneles)",
+    "uso": "ejemplo de tipología de figura (recorte:inorganico); fig. Figure 3",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC6117648&resultType=core&format=json",
+      "fecha": "2026-11-25",
+      "cita": "license: cc by"
+    }
+  },
+  {
+    "id": "ATLAS-recortes_por_clase.jpg",
+    "archivo": "recortes_por_clase.jpg",
+    "autores": "Prieto-Montero R, Prieto-Castañeda A, Katsumiti A, Cajaraville MP, Agarrabeitia AR, Ortiz MJ, Martínez-Martínez V",
+    "anio": 2021,
+    "titulo_articulo": "Functionalization of Photosensitized Silica Nanoparticles for Advanced Photodynamic Therapy of Cancer.",
+    "pmcid": "PMC8234454",
+    "doi": "10.3390/ijms22126618",
+    "url": "https://doi.org/10.3390/ijms22126618",
+    "licencia": "CC BY (versión no verificada)",
+    "modificacion": "recorte de figura (1 paneles)",
+    "uso": "ejemplo de tipología de figura (recorte:inorganico); fig. Figure 2",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC8234454&resultType=core&format=json",
+      "fecha": "2026-11-25",
+      "cita": "license: cc by"
+    }
+  },
+  {
+    "id": "ATLAS-recortes_por_clase.jpg",
+    "archivo": "recortes_por_clase.jpg",
+    "autores": "Beagan A, Lahmadi S, Alghamdi A, Halwani M, Almeataq M, Alhazaa A, Alotaibi K, Alswieleh A",
+    "anio": 2020,
+    "titulo_articulo": "Glucosamine Modified the Surface of pH-Responsive Poly(2-(diethylamino)ethyl Methacrylate) Brushes Grafted on Hollow Mesoporous Silica Nanoparticles as Smart Nanocarrier.",
+    "pmcid": "PMC7699838",
+    "doi": "10.3390/polym12112749",
+    "url": "https://doi.org/10.3390/polym12112749",
+    "licencia": "CC BY (versión no verificada)",
+    "modificacion": "recorte de figura (2 paneles)",
+    "uso": "ejemplo de tipología de figura (recorte:inorganico); fig. Figure 1",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC7699838&resultType=core&format=json",
+      "fecha": "2026-11-25",
+      "cita": "license: cc by"
+    }
+  },
+  {
+    "id": "ATLAS-recortes_por_clase.jpg",
+    "archivo": "recortes_por_clase.jpg",
+    "autores": "Ashfaq R, Tóth N, Kovács A, Berkó S, Katona G, Ambrus R, Polgár TF, Szécsényi M, Burián K, Budai-Szűcs M",
+    "anio": 2025,
+    "titulo_articulo": "Hydrogel-Nanolipid Formulations for the Complex Anti-Inflammatory and Antimicrobial Therapy of Periodontitis.",
+    "pmcid": "PMC12114638",
+    "doi": "10.3390/pharmaceutics17050620",
+    "url": "https://doi.org/10.3390/pharmaceutics17050620",
+    "licencia": "CC BY (versión no verificada)",
+    "modificacion": "recorte de figura (8 paneles)",
+    "uso": "ejemplo de tipología de figura (recorte:lipidico); fig. Figure 3",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC12114638&resultType=core&format=json",
+      "fecha": "2026-11-25",
+      "cita": "license: cc by"
+    }
+  },
+  {
+    "id": "ATLAS-recortes_por_clase.jpg",
+    "archivo": "recortes_por_clase.jpg",
+    "autores": "Gao S, Yi X, Gao X, Long Z, Guo J, Xia G, Shen X",
+    "anio": 2025,
+    "titulo_articulo": "Stabilization of β-Carotene Liposomes with Chitosan-Lactoferrin Coating System: Vesicle Properties and Anti-Inflammatory In Vitro Studies.",
+    "pmcid": "PMC11941038",
+    "doi": "10.3390/foods14060968",
+    "url": "https://doi.org/10.3390/foods14060968",
+    "licencia": "CC BY (versión no verificada)",
+    "modificacion": "recorte de figura (3 paneles)",
+    "uso": "ejemplo de tipología de figura (recorte:lipidico); fig. Figure 1",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC11941038&resultType=core&format=json",
+      "fecha": "2026-11-25",
+      "cita": "license: cc by"
+    }
+  },
+  {
+    "id": "ATLAS-recortes_por_clase.jpg",
+    "archivo": "recortes_por_clase.jpg",
+    "autores": "Samee A, Usman F, Wani TA, Farooq M, Shah HS, Javed I, Ahmad H, Khan R, Zargar S, Kausar S",
+    "anio": 2023,
+    "titulo_articulo": "Sulconazole-Loaded Solid Lipid Nanoparticles for Enhanced Antifungal Activity: In Vitro and In Vivo Approach.",
+    "pmcid": "PMC10672792",
+    "doi": "10.3390/molecules28227508",
+    "url": "https://doi.org/10.3390/molecules28227508",
+    "licencia": "CC BY (versión no verificada)",
+    "modificacion": "recorte de figura (1 paneles)",
+    "uso": "ejemplo de tipología de figura (recorte:lipidico); fig. Figure 2",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC10672792&resultType=core&format=json",
+      "fecha": "2026-11-25",
+      "cita": "license: cc by"
+    }
+  },
+  {
+    "id": "ATLAS-recortes_por_clase.jpg",
+    "archivo": "recortes_por_clase.jpg",
+    "autores": "Epanchintseva AV, Gorbunova EA, Nekrasov MD, Poletaeva JE, Pyshnaya IA",
+    "anio": 2024,
+    "titulo_articulo": "An Approach to Identifying Single-Nucleotide Mutations Using Noncovalent Associates of Gold Nanoparticles with Fluorescently Labeled Oligonucleotides.",
+    "pmcid": "PMC11675405",
+    "doi": "10.3390/ijms252413230",
+    "url": "https://doi.org/10.3390/ijms252413230",
+    "licencia": "CC BY (versión no verificada)",
+    "modificacion": "recorte de figura (3 paneles)",
+    "uso": "ejemplo de tipología de figura (recorte:nanomaterial); fig. Figure 7",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC11675405&resultType=core&format=json",
+      "fecha": "2026-11-25",
+      "cita": "license: cc by"
+    }
+  },
+  {
+    "id": "ATLAS-recortes_por_clase.jpg",
+    "archivo": "recortes_por_clase.jpg",
+    "autores": "Faheem GG, El Deeb BA, Ismeal M, Bakhit MS",
+    "anio": 2026,
+    "titulo_articulo": "Biomolecular strategy for designing antibiotic-silver nanoparticles conjugate via nitrate reductase mediated β-lactamase inhibition with molecular docking insights.",
+    "pmcid": "PMC12775131",
+    "doi": "10.1038/s41598-025-30539-8",
+    "url": "https://doi.org/10.1038/s41598-025-30539-8",
+    "licencia": "CC BY (versión no verificada)",
+    "modificacion": "recorte de figura (5 paneles)",
+    "uso": "ejemplo de tipología de figura (recorte:nanomaterial); fig. Fig. 3",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC12775131&resultType=core&format=json",
+      "fecha": "2026-11-25",
+      "cita": "license: cc by"
+    }
+  },
+  {
+    "id": "ATLAS-recortes_por_clase.jpg",
+    "archivo": "recortes_por_clase.jpg",
+    "autores": "Zienkiewicz-Strzałka M, Deryło-Marczewska A",
+    "anio": 2020,
+    "titulo_articulo": "Small AgNP in the Biopolymer Nanocomposite System.",
+    "pmcid": "PMC7763337",
+    "doi": "10.3390/ijms21249388",
+    "url": "https://doi.org/10.3390/ijms21249388",
+    "licencia": "CC BY (versión no verificada)",
+    "modificacion": "recorte de figura (2 paneles)",
+    "uso": "ejemplo de tipología de figura (recorte:nanomaterial); fig. Figure 10",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC7763337&resultType=core&format=json",
+      "fecha": "2026-11-25",
+      "cita": "license: cc by"
+    }
+  },
+  {
+    "id": "ATLAS-recortes_por_clase.jpg",
+    "archivo": "recortes_por_clase.jpg",
+    "autores": "Ahmad N, Khan MR, Palanisamy S, Mohandoss S",
+    "anio": 2023,
+    "titulo_articulo": "Anticancer Drug-Loaded Chitosan Nanoparticles for In Vitro Release, Promoting Antibacterial and Anticancer Activities.",
+    "pmcid": "PMC10575434",
+    "doi": "10.3390/polym15193925",
+    "url": "https://doi.org/10.3390/polym15193925",
+    "licencia": "CC BY (versión no verificada)",
+    "modificacion": "recorte de figura (6 paneles)",
+    "uso": "ejemplo de tipología de figura (recorte:polimerico); fig. Figure 3",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC10575434&resultType=core&format=json",
+      "fecha": "2026-11-25",
+      "cita": "license: cc by"
+    }
+  },
+  {
+    "id": "ATLAS-recortes_por_clase.jpg",
+    "archivo": "recortes_por_clase.jpg",
+    "autores": "Khan F, Yu H, Kim YM",
+    "anio": 2020,
+    "titulo_articulo": "Bactericidal Activity of Usnic Acid-Chitosan Nanoparticles against Persister Cells of Biofilm-Forming Pathogenic Bacteria.",
+    "pmcid": "PMC7281555",
+    "doi": "10.3390/md18050270",
+    "url": "https://doi.org/10.3390/md18050270",
+    "licencia": "CC BY (versión no verificada)",
+    "modificacion": "recorte de figura (4 paneles)",
+    "uso": "ejemplo de tipología de figura (recorte:polimerico); fig. Figure 4",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC7281555&resultType=core&format=json",
+      "fecha": "2026-11-25",
+      "cita": "license: cc by"
+    }
+  },
+  {
+    "id": "ATLAS-recortes_por_clase.jpg",
+    "archivo": "recortes_por_clase.jpg",
+    "autores": "İnce İ, Yıldırım Y, Emingil G, Gümüştaş B, Yakar N, Özdemir G, Kantarcı A",
+    "anio": 2026,
+    "titulo_articulo": "Preparation and In Vitro Characterization of Quercetin and Chlorhexidine-loaded PLGA Nanoparticles for Oral Biofilm-Associated Pathologies.",
+    "pmcid": "PMC13309419",
+    "doi": "10.1007/s00784-026-06954-0",
+    "url": "https://doi.org/10.1007/s00784-026-06954-0",
+    "licencia": "CC BY (versión no verificada)",
+    "modificacion": "recorte de figura (18 paneles)",
+    "uso": "ejemplo de tipología de figura (recorte:polimerico); fig. Fig. 1",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC13309419&resultType=core&format=json",
+      "fecha": "2026-11-25",
+      "cita": "license: cc by"
+    }
+  },
+  {
+    "id": "EJEMPLO-ej01",
+    "archivo": "modelos/clasificador07/ejemplos/ej01_particles_tem.jpg",
+    "titulo_articulo": "A Novel Approach towards Synthesis and Characterization of Non-Cytotoxic Gold Nanoparticles Using Taurine as Capping Agent",
+    "pmcid": "PMC7023053",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7023053/",
+    "modificacion": "Figure 5, panel 3: recorte del panel y reducción a ≤800 px",
+    "uso": "ejemplo de la demo del clasificador 07",
+    "autores": "Akash Kumar; Nabojit Das; Neeraj Kumar Satija; Kapil Mandrah; Somendu Kumar Roy; Raja Gopal Rayavarapu",
+    "anio": 2019,
+    "doi": "10.3390/nano10010045",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7023053/fullTextXML",
+      "fecha": "2026-11-25",
+      "campo": "front/article-meta/permissions/license",
+      "cita": "creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "EJEMPLO-ej02",
+    "archivo": "modelos/clasificador07/ejemplos/ej02_particles_sem.jpg",
+    "titulo_articulo": "Cannabidiol-Loaded Mucoadhesive PLGA Nanosphere-Chitosan Hydrogel Patch for Oral Therapeutic Applications",
+    "pmcid": "PMC12842336",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12842336/",
+    "modificacion": "Figure 2, panel 2: recorte del panel y reducción a ≤800 px",
+    "uso": "ejemplo de la demo del clasificador 07",
+    "autores": "Badmaarag-Altai Chuluunbaatar; Jisu Park; Junyoung Song; Subin Mun; Ji-Hyun Kang; Kyung Hyun Min",
+    "anio": 2026,
+    "doi": "10.3390/ijms27021127",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12842336/fullTextXML",
+      "fecha": "2026-11-25",
+      "campo": "front/article-meta/permissions/license",
+      "cita": "creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "EJEMPLO-ej03",
+    "archivo": "modelos/clasificador07/ejemplos/ej03_particles_tem.jpg",
+    "titulo_articulo": "Harnessing Potential of ω-3 Polyunsaturated Fatty Acid with Nanotechnology for Enhanced Breast Cancer Therapy: A Comprehensive Investigation into ALA-Based Liposomal PTX Delivery",
+    "pmcid": "PMC11279858",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11279858/",
+    "modificacion": "Figure 3, panel 3: recorte del panel y reducción a ≤800 px",
+    "uso": "ejemplo de la demo del clasificador 07",
+    "autores": "Rohit Kumar; Anurag Kumar; Dharmendra Kumar; Sneha Yadav; Neeraj Kumar Shrivastava; Jyoti Singh; Archana Bharti Sonkar; Pratibha Verma; Dilip Kumar Arya; Gaurav Kaithwas; Ashish Kumar Agrawal; Sanjay Singh",
+    "anio": 2024,
+    "doi": "10.3390/pharmaceutics16070913",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11279858/fullTextXML",
+      "fecha": "2026-11-25",
+      "campo": "front/article-meta/permissions/license",
+      "cita": "creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "EJEMPLO-ej04",
+    "archivo": "modelos/clasificador07/ejemplos/ej04_particles_tem.jpg",
+    "titulo_articulo": "Collagenase Activity of Bromelain Immobilized at Gold Nanoparticle Interfaces for Therapeutic Applications",
+    "pmcid": "PMC8401344",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8401344/",
+    "modificacion": "Figure 2, panel 2: recorte del panel y reducción a ≤800 px",
+    "uso": "ejemplo de la demo del clasificador 07",
+    "autores": "Adrianne M. M. Brito; Vitor Oliveira; Marcelo Y. Icimoto; Iseli L. Nantes-Cardoso",
+    "anio": 2021,
+    "doi": "10.3390/pharmaceutics13081143",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8401344/fullTextXML",
+      "fecha": "2026-11-25",
+      "campo": "front/article-meta/permissions/license",
+      "cita": "creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "EJEMPLO-ej05",
+    "archivo": "modelos/clasificador07/ejemplos/ej05_particles_sem.jpg",
+    "titulo_articulo": "Biosynthesis of silver nanoparticles with antibacterial, antioxidant, anti-inflammatory properties and their burn wound healing efficacy",
+    "pmcid": "PMC9441807",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9441807/",
+    "modificacion": "FIGURE 6, panel 3: recorte del panel y reducción a ≤800 px",
+    "uso": "ejemplo de la demo del clasificador 07",
+    "autores": "Bum-Erdene Bold; Enerelt Urnukhsaikhan; Tsogbadrakh Mishig-Ochir",
+    "anio": 2022,
+    "doi": "10.3389/fchem.2022.972534",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9441807/fullTextXML",
+      "fecha": "2026-11-25",
+      "campo": "front/article-meta/permissions/license",
+      "cita": "distributed under the terms of the Creative Commons Attribution License (CC BY)",
+      "complemento": "https://www.frontiersin.org/journals/chemistry/articles/10.3389/fchem.2022.972534/full",
+      "nota": "El XML dice CC BY sin versión; la página de la editorial enlaza licenses/by/4.0/."
+    }
+  },
+  {
+    "id": "EJEMPLO-ej06",
+    "archivo": "modelos/clasificador07/ejemplos/ej06_powder_sem.jpg",
+    "titulo_articulo": "Nanotechnology-Driven Delivery of Caffeine Using Ultradeformable Liposomes-Coated Hollow Mesoporous Silica Nanoparticles for Enhanced Follicular Delivery and Treatment of Androgenetic Alopecia",
+    "pmcid": "PMC11595114",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11595114/",
+    "modificacion": "Figure 3, panel 6: recorte del panel y reducción a ≤800 px",
+    "uso": "ejemplo de la demo del clasificador 07",
+    "autores": "Nattanida Thepphankulngarm; Suwisit Manmuan; Namon Hirun; Pakorn Kraisit",
+    "anio": 2024,
+    "doi": "10.3390/ijms252212170",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11595114/fullTextXML",
+      "fecha": "2026-11-25",
+      "campo": "front/article-meta/permissions/license",
+      "cita": "creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "EJEMPLO-ej07",
+    "archivo": "modelos/clasificador07/ejemplos/ej07_powder_sem.jpg",
+    "titulo_articulo": "Eco-friendly synthesis of silver nanoparticles from peel and juice C. limon and their antiviral efficacy against HSV-1 and SARS-CoV-2",
+    "pmcid": "PMC11387364",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11387364/",
+    "modificacion": "Fig. 4, panel 3: recorte del panel y reducción a ≤800 px",
+    "uso": "ejemplo de la demo del clasificador 07",
+    "autores": "Federica Dell'Annunziata; Ekaterine Mosidze; Veronica Folliero; Erwin P. Lamparelli; Valentina Lopardo; Pasquale Pagliano; Giovanna Della Porta; Massimiliano Galdiero; Aliosha Dzh Bakuridze; Gianluigi Franci",
+    "anio": 2024,
+    "doi": "10.1016/j.virusres.2024.199455",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11387364/fullTextXML",
+      "fecha": "2026-11-25",
+      "campo": "front/article-meta/permissions/license",
+      "cita": "This is an open access article under the CC BY license"
+    }
+  },
+  {
+    "id": "EJEMPLO-ej08",
+    "archivo": "modelos/clasificador07/ejemplos/ej08_powder_sem.jpg",
+    "titulo_articulo": "Chitosan nano-formulation enhances stability and bactericidal activity of the lytic phage HK6",
+    "pmcid": "PMC11705691",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11705691/",
+    "modificacion": "Fig. 3, panel 1: recorte del panel y reducción a ≤800 px",
+    "uso": "ejemplo de la demo del clasificador 07",
+    "autores": "Hasnaa R Temsaah; Karim Abdelkader; Amr E Ahmed; Nada Elgiddawy; Zienab E Eldin; Hend Ali Elshebrawy; Nahed Gomaa Kasem; Fatma A El-Gohary; Ahmed F Azmy",
+    "anio": 2025,
+    "doi": "10.1186/s12896-024-00934-6",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11705691/fullTextXML",
+      "fecha": "2026-11-25",
+      "campo": "front/article-meta/permissions/license",
+      "cita": "licensed under a Creative Commons Attribution 4.0 International License"
+    }
+  },
+  {
+    "id": "EJEMPLO-ej09",
+    "archivo": "modelos/clasificador07/ejemplos/ej09_fibres_tem.jpg",
+    "titulo_articulo": "Fabricating Antibacterial and Antioxidant Electrospun Hydrophilic Polyacrylonitrile Nanofibers Loaded with AgNPs by Lignin-Induced In-Situ Method",
+    "pmcid": "PMC7957607",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7957607/",
+    "modificacion": "Figure 2, panel 9: recorte del panel y reducción a ≤800 px",
+    "uso": "ejemplo de la demo del clasificador 07",
+    "autores": "Md. Kaiser Haider; Azeem Ullah; Muhammad Nauman Sarwar; Takumi Yamaguchi; Qianyu Wang; Sana Ullah; Soyoung Park; Ick Soo Kim",
+    "anio": 2021,
+    "doi": "10.3390/polym13050748",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7957607/fullTextXML",
+      "fecha": "2026-11-25",
+      "campo": "front/article-meta/permissions/license",
+      "cita": "creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "EJEMPLO-ej10",
+    "archivo": "modelos/clasificador07/ejemplos/ej10_fibres_sem.jpg",
+    "titulo_articulo": "Bromelain- and Silver Nanoparticle-Loaded Polycaprolactone/Chitosan Nanofibrous Dressings for Skin Wound Healing",
+    "pmcid": "PMC10454236",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10454236/",
+    "modificacion": "Figure 2, panel 9: recorte del panel y reducción a ≤800 px",
+    "uso": "ejemplo de la demo del clasificador 07",
+    "autores": "Yasaman Saghafi; Hadi Baharifar; Najmeh Najmoddin; Azadeh Asefnejad; Hassan Maleki; Sayed Mahmoud Sajjadi-Jazi; Alireza Bonkdar; Forough Shams; Kamyar Khoshnevisan",
+    "anio": 2023,
+    "doi": "10.3390/gels9080672",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10454236/fullTextXML",
+      "fecha": "2026-11-25",
+      "campo": "front/article-meta/permissions/license",
+      "cita": "creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "EJEMPLO-ej11",
+    "archivo": "modelos/clasificador07/ejemplos/ej11_fibres_tem.jpg",
+    "titulo_articulo": "Biopolymer-coated gold nanoparticles inhibit human insulin amyloid fibrillation",
+    "pmcid": "PMC7217893",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7217893/",
+    "modificacion": "Figure 8, panel 4: recorte del panel y reducción a ≤800 px",
+    "uso": "ejemplo de la demo del clasificador 07",
+    "autores": "Brahmaiah Meesaragandla; Sanjai Karanth; Una Janke; Mihaela Delcea",
+    "anio": 2020,
+    "doi": "10.1038/s41598-020-64010-7",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7217893/fullTextXML",
+      "fecha": "2026-11-25",
+      "campo": "front/article-meta/permissions/license",
+      "cita": "licensed under a Creative Commons Attribution 4.0 International License"
+    }
+  },
+  {
+    "id": "EJEMPLO-ej12",
+    "archivo": "modelos/clasificador07/ejemplos/ej12_fibres_tem.jpg",
+    "titulo_articulo": "Ag-AgCl Nanoparticles Fixation on Electrospun PVA Fibres: Technological Concept and Progress",
+    "pmcid": "PMC6820770",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6820770/",
+    "modificacion": "Figure 7, panel 1: recorte del panel y reducción a ≤800 px",
+    "uso": "ejemplo de la demo del clasificador 07",
+    "autores": "Zuzana Vilamová; Zuzana Konvičková; Petr Mikeš; Veronika Holišová; Pavel Mančík; Edmund Dobročka; Gabriela Kratošová; Jana Seidlerová",
+    "anio": 2019,
+    "doi": "10.1038/s41598-019-51642-7",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6820770/fullTextXML",
+      "fecha": "2026-11-25",
+      "campo": "front/article-meta/permissions/license",
+      "cita": "licensed under a Creative Commons Attribution 4.0 International License"
+    }
+  },
+  {
+    "id": "EJEMPLO-ej13",
+    "archivo": "modelos/clasificador07/ejemplos/ej13_nanowires_tem.jpg",
+    "titulo_articulo": "Bacteriostatic and Cytotoxic Properties of Composite Material Based on ZnO Nanoparticles in PLGA Obtained by Low Temperature Method",
+    "pmcid": "PMC8747160",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8747160/",
+    "modificacion": "Figure 1, panel 4: recorte del panel y reducción a ≤800 px",
+    "uso": "ejemplo de la demo del clasificador 07",
+    "autores": "Dmitriy E. Burmistrov; Alexander V. Simakin; Veronika V. Smirnova; Oleg V. Uvarov; Petr I. Ivashkin; Roman N. Kucherov; Vladimir E. Ivanov; Vadim I. Bruskov; Mihail A. Sevostyanov; Alexander S. Baikin; Valery A. Kozlov; Maksim B. Rebezov; Anastasia A. Semenova; Andrey B. Lisitsyn; Maria V. Vedunova; Sergey V. Gudkov",
+    "anio": 2021,
+    "doi": "10.3390/polym14010049",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8747160/fullTextXML",
+      "fecha": "2026-11-25",
+      "campo": "front/article-meta/permissions/license",
+      "cita": "creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "EJEMPLO-ej14",
+    "archivo": "modelos/clasificador07/ejemplos/ej14_nanowires_tem.jpg",
+    "titulo_articulo": "Caveat Emptor: Commercialized Manganese Oxide Nanoparticles Exhibit Unintended Properties",
+    "pmcid": "PMC10233837",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10233837/",
+    "modificacion": "Figure 3, panel 6: recorte del panel y reducción a ≤800 px",
+    "uso": "ejemplo de la demo del clasificador 07",
+    "autores": "Celia Martinez de la Torre; Kasey A. Freshwater; Mara A. Looney-Sanders; Qiang Wang; Margaret F. Bennewitz",
+    "anio": 2023,
+    "doi": "10.1021/acsomega.3c00892",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10233837/fullTextXML",
+      "fecha": "2026-11-25",
+      "campo": "front/article-meta/permissions/license",
+      "cita": "creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "EJEMPLO-ej15",
+    "archivo": "modelos/clasificador07/ejemplos/ej15_nanowires_tem.jpg",
+    "titulo_articulo": "Photothermal Heating and Real-Time In Situ Luminescent Thermometry with Iron Oxide Core-Silica Shell Nano-Objects",
+    "pmcid": "PMC12696789",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12696789/",
+    "modificacion": "Figure 1, panel 2: recorte del panel y reducción a ≤800 px",
+    "uso": "ejemplo de la demo del clasificador 07",
+    "autores": "Farah Abdel Sater; Gautier Félix; Saad Sene; Udara Bimendra Gunatilake; Basile Bouvet; Tristan Pelluau; Erwan Oliviero; Albano Neto Carneiro Neto; Luís Dias Carlos; Belén Albela; Laurent Bonneviot; Yannick Guari; Joulia Larionova",
+    "anio": 2025,
+    "doi": "10.1002/smll.202508497",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12696789/fullTextXML",
+      "fecha": "2026-11-25",
+      "campo": "front/article-meta/permissions/license",
+      "cita": "creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "EJEMPLO-ej16",
+    "archivo": "modelos/clasificador07/ejemplos/ej16_porous_sponge_sem.jpg",
+    "titulo_articulo": "Elaboration of Nanostructured Levan-Based Colloid System as a Biological Alternative with Antimicrobial Activity for Applications in the Management of Pathogenic Microorganisms",
+    "pmcid": "PMC10674346",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10674346/",
+    "modificacion": "Figure 4, panel 5: recorte del panel y reducción a ≤800 px",
+    "uso": "ejemplo de la demo del clasificador 07",
+    "autores": "Vitalijs Radenkovs; Anda Valdovska; Daiga Galina; Stefan Cairns; Dmitrijs Jakovlevs; Sergejs Gaidukovs; Ingmars Cinkmanis; Karina Juhnevica-Radenkova",
+    "anio": 2023,
+    "doi": "10.3390/nano13222969",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10674346/fullTextXML",
+      "fecha": "2026-11-25",
+      "campo": "front/article-meta/permissions/license",
+      "cita": "creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "EJEMPLO-ej17",
+    "archivo": "modelos/clasificador07/ejemplos/ej17_porous_sponge_sem.jpg",
+    "titulo_articulo": "Neurospecific fabrication and toxicity assessment of a PNIPAM nanogel encapsulated with <i>trans</i>-tephrostachin for blood-brain-barrier permeability in zebrafish model",
+    "pmcid": "PMC9420489",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9420489/",
+    "modificacion": "Figure 1, panel 1: recorte del panel y reducción a ≤800 px",
+    "uso": "ejemplo de la demo del clasificador 07",
+    "autores": "Pitchai Arjun; Jennifer L. Freeman; Rajaretinam Rajesh Kannan",
+    "anio": 2022,
+    "doi": "10.1016/j.heliyon.2022.e10237",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9420489/fullTextXML",
+      "fecha": "2026-11-25",
+      "campo": "front/article-meta/permissions/license",
+      "cita": "This is an open access article under the CC BY license"
+    }
+  },
+  {
+    "id": "EJEMPLO-ej18",
+    "archivo": "modelos/clasificador07/ejemplos/ej18_porous_sponge_sem.jpg",
+    "titulo_articulo": "A Microfluidic Approach for Synthesis of Silver Nanoparticles as a Potential Antimicrobial Agent in Alginate-Hyaluronic Acid-Based Wound Dressings",
+    "pmcid": "PMC10380883",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10380883/",
+    "modificacion": "Figure 7, panel 1: recorte del panel y reducción a ≤800 px",
+    "uso": "ejemplo de la demo del clasificador 07",
+    "autores": "Alexandra Cătălina Bîrcă; Oana Gherasim; Adelina-Gabriela Niculescu; Alexandru Mihai Grumezescu; Ionela Andreea Neacșu; Cristina Chircov; Bogdan Ștefan Vasile; Ovidiu Cristian Oprea; Ecaterina Andronescu; Miruna Silvia Stan; Carmen Curuțiu; Lia Mara Dițu; Alina Maria Holban",
+    "anio": 2023,
+    "doi": "10.3390/ijms241411466",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10380883/fullTextXML",
+      "fecha": "2026-11-25",
+      "campo": "front/article-meta/permissions/license",
+      "cita": "creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "EJEMPLO-ej19",
+    "archivo": "modelos/clasificador07/ejemplos/ej19_films_coated_surface_sem.jpg",
+    "titulo_articulo": "Atorvastatin liposomes in a 3D-printed polymer film: a repurposing approach for local treatment of oral candidiasis",
+    "pmcid": "PMC10545585",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10545585/",
+    "modificacion": "Fig. 4, panel 6: recorte del panel y reducción a ≤800 px",
+    "uso": "ejemplo de la demo del clasificador 07",
+    "autores": "Eman M. Nour; Salma E. El-Habashy; Michael G. Shehat; Marwa M. Essawy; Riham M. El-Moslemany; Nawal M. Khalafallah",
+    "anio": 2023,
+    "doi": "10.1007/s13346-023-01353-4",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10545585/fullTextXML",
+      "fecha": "2026-11-25",
+      "campo": "front/article-meta/permissions/license",
+      "cita": "licensed under a Creative Commons Attribution 4.0 International License"
+    }
+  },
+  {
+    "id": "EJEMPLO-ej20",
+    "archivo": "modelos/clasificador07/ejemplos/ej20_films_coated_surface_sem.jpg",
+    "titulo_articulo": "Antibiofilm Coatings Based on PLGA and Nanostructured Cefepime-Functionalized Magnetite",
+    "pmcid": "PMC6165491",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6165491/",
+    "modificacion": "Figure 7, panel 2: recorte del panel y reducción a ≤800 px",
+    "uso": "ejemplo de la demo del clasificador 07",
+    "autores": "Denisa Ficai; Valentina Grumezescu; Oana Mariana Fufă; Roxana Cristina Popescu; Alina Maria Holban; Anton Ficai; Alexandru Mihai Grumezescu; Laurentiu Mogoanta; George Dan Mogosanu; Ecaterina Andronescu",
+    "anio": 2018,
+    "doi": "10.3390/nano8090633",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6165491/fullTextXML",
+      "fecha": "2026-11-25",
+      "campo": "front/article-meta/permissions/license",
+      "cita": "creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "EJEMPLO-ej21",
+    "archivo": "modelos/clasificador07/ejemplos/ej21_films_coated_surface_sem.jpg",
+    "titulo_articulo": "Antimicrobial Antioxidant Polymer Films with Green Silver Nanoparticles from <i>Symphyti radix</i>",
+    "pmcid": "PMC10857429",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10857429/",
+    "modificacion": "Figure 6, panel 1: recorte del panel y reducción a ≤800 px",
+    "uso": "ejemplo de la demo del clasificador 07",
+    "autores": "Aiste Balciunaitiene; Viktorija Januskevice; Sandra Saunoriute; Urte Raubyte; Jonas Viskelis; Patrick B. Memvanga; Pranas Viskelis",
+    "anio": 2024,
+    "doi": "10.3390/polym16030317",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10857429/fullTextXML",
+      "fecha": "2026-11-25",
+      "campo": "front/article-meta/permissions/license",
+      "cita": "creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "EJEMPLO-ej22",
+    "archivo": "modelos/clasificador07/ejemplos/ej22_biological_tem.jpg",
+    "titulo_articulo": "Influence of the Hydrophobicity of Pluronic Micelles Encapsulating Curcumin on the Membrane Permeability and Enhancement of Photoinduced Antibacterial Activity",
+    "pmcid": "PMC9608470",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9608470/",
+    "modificacion": "Figure 2, panel 1: recorte del panel y reducción a ≤800 px",
+    "uso": "ejemplo de la demo del clasificador 07",
+    "autores": "Maria Antonia Tănase; Andreia Cristina Soare; Lia Mara Diţu; Cristina Lavinia Nistor; Catalin Ionut Mihaescu; Ioana Catalina Gifu; Cristian Petcu; Ludmila Otilia Cinteza",
+    "anio": 2022,
+    "doi": "10.3390/pharmaceutics14102137",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9608470/fullTextXML",
+      "fecha": "2026-11-25",
+      "campo": "front/article-meta/permissions/license",
+      "cita": "creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "EJEMPLO-ej23",
+    "archivo": "modelos/clasificador07/ejemplos/ej23_biological_tem.jpg",
+    "titulo_articulo": "Nano-chitosan-coated, green-synthesized selenium nanoparticles as a novel antifungal agent against Sclerotinia sclerotiorum: in vitro study",
+    "pmcid": "PMC11704303",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11704303/",
+    "modificacion": "Fig. 10, panel 5: recorte del panel y reducción a ≤800 px",
+    "uso": "ejemplo de la demo del clasificador 07",
+    "autores": "Mohamed M. Desouky; Radwa H. Abou-Saleh; Tarek A. A. Moussa; Heba M. Fahmy",
+    "anio": 2025,
+    "doi": "10.1038/s41598-024-79574-x",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11704303/fullTextXML",
+      "fecha": "2026-11-25",
+      "campo": "front/article-meta/permissions/license",
+      "cita": "licensed under a Creative Commons Attribution 4.0 International License"
+    }
+  },
+  {
+    "id": "EJEMPLO-ej24",
+    "archivo": "modelos/clasificador07/ejemplos/ej24_biological_sem.jpg",
+    "titulo_articulo": "Green Fabrication of Silver Nanoparticles, Statistical Process Optimization, Characterization, and Molecular Docking Analysis of Their Antimicrobial Activities onto Cotton Fabrics",
+    "pmcid": "PMC11728425",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11728425/",
+    "modificacion": "Figure 1, panel 4: recorte del panel y reducción a ≤800 px",
+    "uso": "ejemplo de la demo del clasificador 07",
+    "autores": "Nada S. Shweqa; Noura El-Ahmady El-Naggar; Hala M. Abdelmigid; Amal A. Alyamani; Naglaa Elshafey; Hadeel El-Shall; Yasmin M. Heikal; Hoda M. Soliman",
+    "anio": 2024,
+    "doi": "10.3390/jfb15120354",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidencia": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11728425/fullTextXML",
+      "fecha": "2026-11-25",
+      "campo": "front/article-meta/permissions/license",
+      "cita": "creativecommons.org/licenses/by/4.0/"
+    }
+  }
+]

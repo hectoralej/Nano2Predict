@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="es-CR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Las bases de datos · Nano2Predict</title>
+  <meta name="description" content="La base de toxicidad de Nano2Predict, el conjunto de imágenes con el que se probó un clasificador (después orientado al esquema NFFA) y la capa de materiales que las conecta, con sus fuentes, licencias y trazabilidad.">
+  <link rel="stylesheet" href="assets/css/sistema.css">
+</head>
+<body>
+<!-- nucleo.js inserta la navegación y el pie. -->
+
+<main class="pagina" id="contenido">
+
+  <header class="cabecera-pagina" data-modulo="base">
+    <p class="etiqueta-modulo" data-modulo="base">Bases de datos</p>
+    <h1>Las bases de datos</h1>
+    <p class="resumen">La base de toxicidad es la base de datos del proyecto. La parte de microscopía es el conjunto de imágenes con el que se probó un clasificador, que después se orientó al esquema NFFA. Una capa de materiales permite cruzarlas. Cada valor debe poder rastrearse hasta su fuente y su licencia.</p>
+  </header>
+
+  <!-- 1. QUÉ ES Y POR QUÉ -->
+  <section class="seccion" id="que-es">
+    <h2>Qué es y por qué</h2>
+    <p>Nano2Predict busca unir dos cosas que suelen estudiarse por separado: lo que se ve en una micrografía y lo que se predice sobre la toxicidad. Para eso reúne dos bases de datos, cada una útil por sí sola, y una capa de materiales que permite cruzarlas.</p>
+    <p>¿Por qué construirlas así? Los modelos de visión y los de nanotoxicidad tienen límites de generalización distintos, y medirlos exige datos con procedencia: saber de qué artículo viene cada fila, con qué licencia y con qué cita. Un dato sin procedencia no sirve para modelar ni para auditar. Por eso cada valor guarda su fuente, su licencia y, cuando aplica, la cita textual que lo respalda.</p>
+    <p>Ninguna de las dos es un conjunto aprobado. La base de toxicidad es hoy una copia de trabajo (<code>simulacion_sin_aprobacion</code>), y ninguna cifra del sitio viene de una muestra enlazada de extremo a extremo.</p>
+    <div class="aviso info">
+      <strong>La parte de microscopía no es «la base de datos»</strong>
+      <p>Son las imágenes de artículos de acceso abierto que se reunieron para probar un clasificador morfológico. Después el proyecto tomó como referencia el conjunto SEM de NFFA-EUROPE, anotado por especialistas, y estas imágenes se reetiquetaron con su esquema de clases. Se pueden reutilizar, pero hay que leerlas como el conjunto de visión del proyecto con otras anotaciones, no como una base de microscopía completa ni validada.</p>
+    </div>
+  </section>
+
+  <!-- 2. CIFRAS GRANDES -->
+  <section class="seccion" id="cifras">
+    <h2>Cifras de las bases</h2>
+    <div class="cifras-fila">
+      <p class="cifra-grande" data-modulo="base">
+        <span class="valor"><span data-cifra="base_np_articulos_leidos"></span></span>
+        <span class="etiqueta">Artículos leídos</span>
+        <span class="contexto">Base de microscopía (nanoportadores, v0.1): <span data-cifra="base_np_articulos_alcance"></span> en alcance y <span data-cifra="base_np_articulos_evidencia"></span> con evidencia citada.</span>
+      </p>
+      <p class="cifra-grande" data-modulo="base">
+        <span class="valor"><span data-cifra="base_micro_recortes_clase"></span></span>
+        <span class="etiqueta">Micrografías con clase</span>
+        <span class="contexto">Recortes de <span data-cifra="base_micro_paneles"></span> paneles, con clase de nanomaterial.</span>
+      </p>
+      <p class="cifra-grande" data-modulo="base">
+        <span class="valor"><span data-cifra="base_materiales_entradas"></span></span>
+        <span class="etiqueta">Entradas de materiales</span>
+        <span class="contexto">Material × polimorfo, tras la auditoría de exclusiones. Es el puente entre las dos bases.</span>
+      </p>
+      <p class="cifra-grande" data-modulo="base">
+        <span class="valor"><span data-cifra="base_tox_filas"></span></span>
+        <span class="etiqueta">Filas de toxicidad</span>
+        <span class="contexto">Formato largo, copia de trabajo, de <span data-cifra="base_fuentes_tox"></span> fuentes. Elegibles por el filtro base: <span data-cifra="base_tox_elegibles"></span>.</span>
+      </p>
+    </div>
+    <p>Las cifras de artículos no son equivalentes: cada una cuenta un corte distinto. El mapa de co-ocurrencia de técnicas usa otro corpus, el inorgánico, de <span data-cifra="base_corpus_articulos"></span> artículos y <span data-cifra="base_corpus_tecnicas"></span> técnicas. El embudo de la siguiente sección muestra la base de literatura por etapas.</p>
+  </section>
+
+  <!-- 3. EMBUDO DE CURACIÓN (renderizado por base.js desde datos/base.json) -->
+  <section class="seccion" id="embudo" data-modulo="base">
+    <h2>Embudo de curación</h2>
+    <p>El embudo muestra cuántos artículos y figuras quedan en cada etapa de la base de microscopía. Los números vienen de <code>datos/base.json</code>. Las barras son HTML y CSS, y cada número va escrito junto a su barra.</p>
+
+    <h3>Artículos</h3>
+    <div class="cargando" id="zona-embudo-articulos" role="status">Cargando embudo de artículos</div>
+    <p class="pequeno">Escala lineal: el ancho de cada barra es n dividido por el máximo de este embudo. Los valores negativos son exclusiones y van con barra tenue y signo menos. La última fila, la base ampliada v0.1, es otra base de lectura y no una etapa sucesiva.</p>
+
+    <h3>Figuras</h3>
+    <div class="cargando" id="zona-embudo-figuras" role="status">Cargando embudo de figuras</div>
+    <p class="pequeno">Escala lineal, con máximo propio de este embudo. Las etapas mezclan figuras, paneles y micrografías: sus barras no se suman entre sí.</p>
+  </section>
+
+  <!-- 4. DOS BASES Y UN PUENTE -->
+  <section class="seccion" id="capas">
+    <h2>Dos bases y un puente</h2>
+    <div class="rejilla-3">
+      <article class="tarjeta enlazada" data-modulo="base">
+        <p class="etiqueta-modulo" data-modulo="base">Base 1</p>
+        <h3>Microscopía</h3>
+        <p>Imágenes de artículos de acceso abierto, con espectros y descriptores de morfología, reunidas para probar un clasificador y reetiquetadas con el esquema NFFA. Es el conjunto de visión del proyecto, no una base de microscopía completa.</p>
+        <a class="enlace-modulo" href="#capa-corpus">Ver el detalle</a>
+      </article>
+      <article class="tarjeta enlazada" data-modulo="base">
+        <p class="etiqueta-modulo" data-modulo="base">Puente</p>
+        <h3>Base de materiales</h3>
+        <p>Material × polimorfo, con descriptores calculados y trazados por columna. Junto con las claves de artículo, permite cruzar las dos bases.</p>
+        <a class="enlace-modulo" href="#capa-materiales">Ver el detalle</a>
+      </article>
+      <article class="tarjeta enlazada" data-modulo="base">
+        <p class="etiqueta-modulo" data-modulo="base">Base 2</p>
+        <h3>Toxicidad</h3>
+        <p>Mediciones en formato largo, por dominio, con licencia por fila. Sirve por sí sola para modelos de nanotoxicidad y para medir cuánto generalizan.</p>
+        <a class="enlace-modulo" href="#capa-toxicidad">Ver el detalle</a>
+      </article>
+    </div>
+
+    <h3 id="capa-corpus">Base 1 · Las imágenes usadas para probar un clasificador</h3>
+    <p>Este conjunto nació para probar un clasificador de morfología. Al avanzar el proyecto, la referencia pasó a ser el esquema de clases de NFFA-EUROPE SEM, y las imágenes se reetiquetaron con él. La mayoría de esas etiquetas tuvo una sola lectura asistida por modelos de lenguaje y falta la referencia humana. Las imágenes se pueden usar, con su crédito y su licencia por panel, pero la anotación es la nuestra y no es un estándar.</p>
+    <p>El corpus sale de artículos de acceso abierto con texto completo: <span data-cifra="base_np_articulos_leidos"></span> leídos, <span data-cifra="base_micro_figuras"></span> figuras clasificadas, <span data-cifra="base_micro_paneles"></span> paneles recortados y <span data-cifra="base_micro_recortes_clase"></span> micrografías con clase de nanomaterial. De cada artículo se extraen además <span data-cifra="base_micro_descriptores"></span> filas de descriptores (tamaño, índice de polidispersidad y potencial zeta) y <span data-cifra="base_micro_espectros"></span> de espectros.</p>
+    <p>De los recortes, <span data-cifra="base_micro_pares_fuertes"></span> tienen un par imagen–espectro fuerte. Esa etiqueta acredita una relación documental entre la imagen y el espectro; no acredita que sean de la misma preparación. Un panel no es una figura: una figura puede tener varios paneles, y el embudo cuenta cada cosa por separado.</p>
+    <figure class="figura">
+      <picture>
+        <source srcset="assets/img/base/base_tarjetas_kpi_base-800.webp 800w, assets/img/base/base_tarjetas_kpi_base-1600.webp 1600w" type="image/webp">
+        <img src="assets/img/base/base_tarjetas_kpi_base.png" width="1920" height="1080" loading="lazy"
+             alt="Tarjetas con las cifras de la base v0.1: artículos, artículos con evidencia, paneles, descriptores y espectros.">
+      </picture>
+      <figcaption><strong>Figura 1.</strong> Cifras de cobertura de la base v0.1: artículos, paneles, descriptores y espectros.
+        <span class="credito">Nano2Predict, 2026. Propia del equipo. Sin modificación.</span></figcaption>
+    </figure>
+
+    <h3 id="capa-materiales">Puente · Base de materiales</h3>
+    <p>Cada entrada es un material en un polimorfo. La base tiene <span data-cifra="base_materiales_entradas"></span> entradas tras la auditoría de exclusiones. La versión piloto tenía <span data-cifra="base_materiales_piloto_v1"></span>. Las <span data-cifra="base_materiales_eliminadas"></span> eliminadas eran fases no (meta)estables, y quedaron guardadas aparte.</p>
+    <p>Cada descriptor lleva su fuente. Hay <span data-cifra="base_materiales_columnas_trazadas"></span> columnas trazadas, de <span data-cifra="base_materiales_fuentes"></span> fuentes. Entre ellas: JARVIS-DFT 3D, Materials Project, mendeleev, PHREEQC con la base llnl y Kim 2020 para HSE06. Es la capa que lleva las propiedades del material a las filas de toxicidad; la sección «Cómo se conectan las dos bases» explica el cruce.</p>
+
+    <h3 id="capa-toxicidad">Base 2 · Toxicidad</h3>
+    <p>Es la capa con más filas, pero la de menor contexto. Está en formato largo: una fila es una medición con su material, su sistema biológico, su ensayo, su resultado y su calidad. Las hojas son viabilidad in vitro, ecotoxicidad aguda, genotoxicidad y otros.</p>
+    <p>La base tiene <span data-cifra="base_tox_filas"></span> filas, de las cuales <span data-cifra="base_tox_elegibles"></span> son elegibles por el filtro base. Vienen de <span data-cifra="base_fuentes_tox"></span> fuentes, y las tablas reparten las filas por dominio y por origen.</p>
+    <div class="cargando" id="zona-tabla-dominios" role="status">Cargando tabla por dominio</div>
+    <div class="cargando" id="zona-tabla-fuentes" role="status">Cargando tabla de fuentes</div>
+
+    <figure class="figura">
+      <picture>
+        <source srcset="assets/img/base/base_panorama_datos_toxicidad-800.webp 800w, assets/img/base/base_panorama_datos_toxicidad-1600.webp 1600w" type="image/webp">
+        <img src="assets/img/base/base_panorama_datos_toxicidad.png" width="2720" height="1632" loading="lazy"
+             alt="Panorama de datos públicos de toxicidad de nanomateriales inorgánicos, por endpoint y familia.">
+      </picture>
+      <figcaption><strong>Figura 2.</strong> Datos públicos de toxicidad disponibles por tipo de ensayo y familia de materiales.
+        <span class="credito">Nano2Predict, 2026. Propia del equipo. Sin modificación.</span></figcaption>
+    </figure>
+
+    <h4>Licencias</h4>
+    <p>Las licencias se leen fila por fila. La regla del proyecto es redistribuir solo filas de datos e imágenes con licencia CC0 o CC BY. La tabla cuenta las filas de la copia de trabajo por la licencia registrada para cada una.</p>
+    <div class="cargando" id="zona-tabla-licencias" role="status">Cargando tabla de licencias</div>
+
+    <div class="aviso">
+      <strong>Copia de trabajo: simulacion_sin_aprobacion</strong>
+      <p>Todas las filas de la base de toxicidad están en ese estado. Son datos de trabajo, no aprobados ni publicados, y no deben leerse como validación de la base.</p>
+    </div>
+    <div class="aviso">
+      <strong>Contexto de ensayo escaso</strong>
+      <p>Solo <span data-cifra="base_tox_contexto_mtt_completo"></span> filas tienen medio, suero y control de MTT completos. Solo <span data-cifra="base_tox_contexto_toc"></span> filas de Ecotox tienen base de dosis y carbono orgánico total. Con tan pocas filas, el efecto del contexto de ensayo no puede separarse con confianza.</p>
+    </div>
+  </section>
+
+  <!-- 4b. CÓMO SE CONECTAN -->
+  <section class="seccion" id="conexion">
+    <h2>Cómo se conectan las dos bases</h2>
+    <p>Las dos bases se cruzan por dos vías, y ninguna de las dos llega todavía a la muestra individual.</p>
+    <div class="rejilla-2">
+      <article class="tarjeta" data-modulo="base">
+        <h3>Por artículo</h3>
+        <p>La clave <code>pmcid</code>, el DOI y el <code>grupo_publicacion</code> identifican de qué estudio viene cada dato. Sirven para auditar el origen y para armar particiones por artículo. No se interpretan como estudios independientes: las <span data-cifra="base_tox_claves_procedencia"></span> claves de procedencia mezclan DOI, equivalentes adjudicados y proxies.</p>
+      </article>
+      <article class="tarjeta" data-modulo="base">
+        <h3>Por material</h3>
+        <p>La fórmula normalizada más la fase unen cada fila de toxicidad con una entrada de la base de materiales (<code>id_entrada</code>). Unir por fórmula sola puede traer una propiedad de fase equivocada o duplicar la medición, así que las relaciones ambiguas se conservan para auditoría y quedan fuera del enlace estricto.</p>
+      </article>
+    </div>
+    <p>En el cruce actual, <span data-cifra="base_enlace_filas_descriptor"></span> de las <span data-cifra="base_tox_filas"></span> filas de toxicidad tienen algún descriptor, pero detrás de ellas hay solo <span data-cifra="base_enlace_vectores"></span> vectores distintos, y <span data-cifra="base_enlace_categoria_a"></span> filas tienen enlace de categoría A, de confianza alta. Repetir un descriptor por cada dosis aumenta el número de filas, no la variedad física.</p>
+    <div class="aviso">
+      <strong>Lo que falta</strong>
+      <p>Una muestra con micrografía, fase o recubrimiento y ensayo de la misma preparación. Sin ella, la cadena completa, de la micrografía a la predicción de toxicidad, no se ha validado en ningún caso. Las dos bases son útiles por separado, pero su unión sigue siendo una propuesta.</p>
+    </div>
+  </section>
+
+  <!-- 5. FIGURAS -->
+  <section class="seccion" id="figuras">
+    <h2>Figuras de la base</h2>
+    <p>Las figuras muestran cómo se relacionan las técnicas, cómo se pasa del artículo al recorte y cómo se cura cada figura. Cada una trae su pie con la lectura.</p>
+
+    <h3>Co-ocurrencia de técnicas</h3>
+    <p>La matriz muestra la probabilidad de una técnica dada otra. La red resume las asociaciones fuertes. Son asociaciones de co-ocurrencia: no dicen que una técnica cause la otra ni que una mida lo que mide la otra.</p>
+    <div class="rejilla-2">
+      <figure class="figura">
+        <picture>
+          <source srcset="assets/img/base/base_cooc_fig1_matriz_p_b_dado_a-800.webp 800w, assets/img/base/base_cooc_fig1_matriz_p_b_dado_a-1600.webp 1600w" type="image/webp">
+          <img src="assets/img/base/base_cooc_fig1_matriz_p_b_dado_a.png" width="5576" height="3252" loading="lazy"
+               alt="Matriz de probabilidad P(B|A) de co-ocurrencia entre técnicas de caracterización, por familia de nanomateriales.">
+        </picture>
+        <figcaption><strong>Figura 3.</strong> Probabilidad condicional de cada técnica dado otra, por familia. Las celdas con pocos artículos están hachuradas.
+          <span class="credito">Nano2Predict, 2026. Propia del equipo. Sin modificación.</span></figcaption>
+      </figure>
+      <figure class="figura">
+        <picture>
+          <source srcset="assets/img/base/base_cooc_fig2_divergente_lift_logor-800.webp 800w, assets/img/base/base_cooc_fig2_divergente_lift_logor-1600.webp 1600w" type="image/webp">
+          <img src="assets/img/base/base_cooc_fig2_divergente_lift_logor.png" width="5566" height="3220" loading="lazy"
+               alt="Gráfico divergente de lift y log OR de Mantel-Haenszel para pares de técnicas, con corrección FDR.">
+        </picture>
+        <figcaption><strong>Figura 4.</strong> Asociaciones entre pares de técnicas: lift y odds ratio de Mantel-Haenszel, con FDR.
+          <span class="credito">Nano2Predict, 2026. Propia del equipo. Sin modificación.</span></figcaption>
+      </figure>
+      <figure class="figura">
+        <picture>
+          <source srcset="assets/img/base/base_cooc_fig3_red_tecnicas-800.webp 800w, assets/img/base/base_cooc_fig3_red_tecnicas-1600.webp 1600w" type="image/webp">
+          <img src="assets/img/base/base_cooc_fig3_red_tecnicas.png" width="2000" height="1683" loading="lazy"
+               alt="Red de técnicas de caracterización con aristas según la asociación phi entre ellas.">
+        </picture>
+        <figcaption><strong>Figura 5.</strong> Red de co-ocurrencia de técnicas, con aristas por coeficiente phi.
+          <span class="credito">Nano2Predict, 2026. Propia del equipo. Sin modificación.</span></figcaption>
+      </figure>
+      <figure class="figura">
+        <picture>
+          <source srcset="assets/img/base/base_cooc_fig6_fila_em-800.webp 800w, assets/img/base/base_cooc_fig6_fila_em-1600.webp 1600w" type="image/webp">
+          <img src="assets/img/base/base_cooc_fig6_fila_em.png" width="2774" height="1860" loading="lazy"
+               alt="Técnicas que acompañan a la micrografía electrónica en el corpus, con prevalencias por familia.">
+        </picture>
+        <figcaption><strong>Figura 6.</strong> Qué técnicas acompañan a la micrografía electrónica: criterio para la fila EM de la base.
+          <span class="credito">Nano2Predict, 2026. Propia del equipo. Sin modificación.</span></figcaption>
+      </figure>
+    </div>
+
+    <h3>Del artículo al recorte</h3>
+    <figure class="figura">
+      <picture>
+        <source srcset="assets/img/base/base_sankey_articulo_recorte-800.webp 800w, assets/img/base/base_sankey_articulo_recorte-1600.webp 1600w" type="image/webp">
+        <img src="assets/img/base/base_sankey_articulo_recorte.png" width="3520" height="1980" loading="lazy"
+             alt="Diagrama Sankey del paso de artículo a figura y de figura a recorte de micrografía, con cifras clave.">
+      </picture>
+      <figcaption><strong>Figura 7.</strong> Del artículo al recorte: el flujo de la base v0.1 con sus cifras principales.
+        <span class="credito">Nano2Predict, 2026. Propia del equipo. Sin modificación.</span></figcaption>
+    </figure>
+
+    <h3>Flujo de curación de figuras</h3>
+    <figure class="figura">
+      <picture>
+        <source srcset="assets/img/base/base_flujo_curacion_figuras_es-800.webp 800w, assets/img/base/base_flujo_curacion_figuras_es-1600.webp 1600w" type="image/webp">
+        <img src="assets/img/base/base_flujo_curacion_figuras_es.png" width="3454" height="1875" loading="lazy"
+             alt="Diagrama del flujo de curación de figuras, desde la clasificación hasta el recorte de paneles.">
+      </picture>
+      <figcaption><strong>Figura 8.</strong> Flujo de calidad de figuras: clasificación, verificación y recorte de paneles.
+        <span class="credito">Nano2Predict, 2026. Propia del equipo. Sin modificación.</span></figcaption>
+    </figure>
+  </section>
+
+  <!-- 6. TRAZABILIDAD Y LICENCIAS -->
+  <section class="seccion" id="trazabilidad">
+    <h2>Trazabilidad y licencias</h2>
+    <p>Cada valor se guarda con su cita textual, la frase o la celda de origen que lo respalda, para revisarlo sin volver a buscarlo. La regla del proyecto es redistribuir solo filas de datos e imágenes con licencia CC0 o CC BY. La regla se aplica a lo que se redistribuye: hay artículos con cláusula no comercial cuyos datos entran por un depósito CC BY 4.0, y de esos no se redistribuye texto ni figuras.</p>
+
+    <h3>Auditoría de fuentes (27 de noviembre de 2026)</h3>
+    <p>Se comprobaron las <span data-cifra="base_fuentes_tox"></span> fuentes de toxicidad contra Crossref, DataCite, OpenAlex, Zenodo y Europe PMC. Ninguna tiene acceso cerrado. La licencia declarada se confirmó en un registro externo en <span data-cifra="base_aud_confirmadas"></span>. Quedan <span data-cifra="base_aud_sin_confirmar"></span> sin confirmación externa: tres volúmenes de eNanoMapper y el catálogo JRC. Una fuente tiene licencia doble: el depósito Z10528308 es CC BY 4.0, pero su artículo asociado es CC BY-NC 3.0.</p>
+
+    <h3>Publicaciones del predictor</h3>
+    <p>El predictor de toxicidad se ajustó con <span data-cifra="base_pred_publicaciones"></span> claves de publicación; <span data-cifra="base_pred_con_doi"></span> tienen DOI identificado. La licencia de sus artículos es CC BY en <span data-cifra="base_pred_cc_by"></span>, con cláusula NC en <span data-cifra="base_pred_nc"></span> (<span data-cifra="base_pred_bync"></span> CC BY-NC, <span data-cifra="base_pred_bync_sa"></span> CC BY-NC-SA y <span data-cifra="base_pred_bync_nd"></span> CC BY-NC-ND), otra licencia abierta por revisar en <span data-cifra="base_pred_revisar"></span> y no determinada con los registros consultados en <span data-cifra="base_pred_no_det"></span>. Los datos de todas vienen de depósitos CC BY 4.0, y no se redistribuye texto ni figuras de los artículos NC.</p>
+
+    <h3>Corpus curado de nanoportadores</h3>
+    <p>Las mediciones curadas vienen de <span data-cifra="base_cur_articulos"></span> artículos: <span data-cifra="base_cur_by_articulos"></span> CC BY (<span data-cifra="base_cur_by_filas"></span> mediciones), <span data-cifra="base_cur_bync_articulos"></span> CC BY-NC (<span data-cifra="base_cur_bync_filas"></span>) y <span data-cifra="base_cur_bynd_articulos"></span> CC BY-NC-ND (<span data-cifra="base_cur_bynd_filas"></span>). La licencia de cada artículo se consultó en Europe PMC, y de los artículos con cláusula NC se retiró la cita textual; se conservan los valores y las condiciones.</p>
+
+    <div class="aviso info">
+      <p>La copia de trabajo de toxicidad tiene <span data-cifra="base_tox_nc_filas"></span> filas con cláusula no comercial y <span data-cifra="base_tox_nc_elegibles"></span> de ellas pasan el filtro base, así que la regla todavía no se cumple en todo: la cohorte histórica de ecotoxicidad incluyó <span data-cifra="tox_nc_series_ecotox"></span> series CC BY-NC-SA y sus resultados quedan pendientes de recalcular. Los conteos de esta página son un inventario; el sitio no distribuye esas filas.</p>
+    </div>
+    <p class="pequeno">El detalle por fuente, artículo y medición está en <code>docs/ATRIBUCION_Y_LICENCIAS.xlsx</code> y <code>docs/ATRIBUCION_ENTRENAMIENTO.csv</code> del repositorio.</p>
+    <div class="acciones" data-modulo="base">
+      <a class="boton" href="https://hectoralej.github.io/nanotech-technique-cooccurrence/web/index.html">Explorar artículos, figuras y paneles en el Atlas</a>
+    </div>
+  </section>
+
+  <!-- 7. LIMITACIONES -->
+  <section class="seccion" id="avisos">
+    <h2>Limitaciones</h2>
+    <div class="aviso">
+      <strong>Qué no demuestran estas bases</strong>
+      <p>Una base de datos no demuestra por sí sola que los modelos funcionen. La base de toxicidad es una copia de trabajo, y no hay una muestra enlazada de extremo a extremo: las dos bases comparten claves de artículo y de material, no una preparación.</p>
+    </div>
+    <div class="aviso">
+      <strong>Las licencias son un inventario técnico</strong>
+      <p>Las licencias de los artículos se tomaron de registros públicos y <span data-cifra="base_pred_no_det"></span> de las publicaciones del predictor quedaron sin licencia de artículo determinada. Esto no es asesoría legal.</p>
+    </div>
+  </section>
+
+</main>
+
+<script type="module" src="assets/js/nucleo.js"></script>
+<script type="module" src="assets/js/base.js"></script>
+</body>
+</html>

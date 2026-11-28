@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es-CR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Segmentación · Nano2Predict</title>
+  <meta name="description" content="SAM v1 ViT-B, vía micro-SAM, separa partículas y fibras en micrografías TEM. Máscaras precalculadas, visor clicable y limitaciones.">
+  <link rel="stylesheet" href="assets/css/sistema.css">
+</head>
+<body>
+
+<main class="pagina" id="contenido">
+
+  <header class="cabecera-pagina" data-modulo="vision">
+    <p class="etiqueta-modulo" data-modulo="vision">Visión · Segmentación</p>
+    <h1>Segmentador SAM</h1>
+    <p class="resumen">SAM v1 ViT-B, usado vía micro-SAM, separa instancias de partículas y fibras en micrografías para medir su tamaño y su forma. Usa los pesos originales de Meta (<span data-cifra="sam_checkpoint_bytes"></span> bytes, sin ajuste fino).</p>
+  </header>
+
+  <!-- 2. VISOR. Componente S2: visor_mascaras.js. La ruta de casos se resuelve respecto a esta página. -->
+  <section class="seccion" id="visor" data-modulo="vision">
+    <h2>Explora las máscaras</h2>
+    <p>Haz clic en una instancia para ver sus medidas. Mayús + clic (o «Selección múltiple») agrupa varias instancias y muestra la distribución de su diámetro equivalente. Con «Exportar CSV» llevas el caso a una hoja de cálculo.</p>
+    <div id="visor-mascaras"></div>
+  </section>
+
+  <!-- 3. QUÉ ENCONTRAMOS. -->
+  <section class="seccion" id="resultados" data-modulo="vision">
+    <h2>Qué encontramos</h2>
+    <p>Probamos SAM en dos micrografías TEM con referencias provisionales hechas con Codex. Cada referencia es una instancia, una fibra o un nanocable. Una propuesta cuenta como acierto (TP) si su <strong>IoU</strong> con una referencia es de al menos 0,50. El IoU (intersección sobre unión) mide cuánto se solapan dos máscaras: 1 es coincidencia exacta. La <strong>F1</strong> por instancia es 2TP / (2TP + FP + FN): 1 es acuerdo perfecto y 0 es ningún acierto.</p>
+
+    <div class="tabla-contenedor">
+      <table class="tabla">
+        <caption>Dos paneles TEM con referencias provisionales (IoU ≥ 0,50 por instancia)</caption>
+        <thead>
+          <tr><th scope="col">Panel</th><th scope="col">TP / FP / FN</th><th scope="col" class="num">F1</th><th scope="col" class="num">Mejor IoU</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Fibra aislada (PMC6820770)</th><td><span data-cifra="sam_fibra_conteo"></span></td><td class="num"><span data-cifra="sam_fibra_f1"></span></td><td class="num"><span data-cifra="sam_fibra_iou"></span></td></tr>
+          <tr><th scope="row">Cuatro nanocables en contacto (PMC10233837)</th><td><span data-cifra="sam_nanocables_conteo"></span></td><td class="num"><span data-cifra="sam_nanocables_f1"></span></td><td class="num">—</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p><strong>Fibra aislada.</strong> SAM recupera el contorno de la fibra con un IoU de <span data-cifra="sam_fibra_iou"></span>. Pero propone además dos regiones que no corresponden a ninguna referencia (falsos positivos), y por eso la F1 queda en <span data-cifra="sam_fibra_f1"></span>. La fibra atraviesa el borde de la imagen, así que su longitud completa no se puede determinar.</p>
+
+    <p><strong>Cuatro nanocables en contacto.</strong> Ninguna de las cuatro referencias recibe una propuesta con IoU de al menos 0,50, y la F1 es <span data-cifra="sam_nanocables_f1"></span>. El fallo observable es de omisión: las propuestas caen fuera de las referencias y no recuperan los nanocables que se tocan. Esta prueba no permite decir si SAM mantiene la identidad de las fibras que se cruzan.</p>
+
+    <figure class="figura">
+      <picture>
+        <source srcset="assets/img/segmentacion/segmentacion_fibras_tem_preflight_sam-800.webp 800w, assets/img/segmentacion/segmentacion_fibras_tem_preflight_sam-1600.webp 1600w" type="image/webp">
+        <img src="assets/img/segmentacion/segmentacion_fibras_tem_preflight_sam.png" width="1800" height="1152" loading="lazy"
+             alt="Dos paneles TEM en filas y tres columnas: original, referencia provisional y propuesta de SAM ViT-B. Zonas ignoradas en gris. Arriba, una fibra aislada: SAM añade una gran región de fondo. Abajo, cuatro nanocables en contacto: SAM no recupera las referencias.">
+      </picture>
+      <figcaption><strong>Figura 1.</strong> Comparación preflight en dos micrografías TEM. Las referencias son provisionales de Codex, no referencias humanas finales.
+        <span class="credito">Nano2Predict. Micrografías: <a href="https://doi.org/10.1038/s41598-019-51642-7">Vilamová et al. (2019)</a>, PMC6820770, y <a href="https://doi.org/10.1021/acsomega.3c00892">Martinez de la Torre et al. (2023)</a>, PMC10233837; <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Recortadas y anotadas.</span></figcaption>
+    </figure>
+
+    <figure class="figura">
+      <picture>
+        <source srcset="assets/img/segmentacion/segmentacion_fibra_tem_sam_id3-800.webp 800w, assets/img/segmentacion/segmentacion_fibra_tem_sam_id3-1600.webp 1600w" type="image/webp">
+        <img src="assets/img/segmentacion/segmentacion_fibra_tem_sam_id3.png" width="1105" height="390" loading="lazy"
+             alt="Tres pasos sobre una fibra TEM: la micrografía original, las propuestas automáticas de SAM ViT-B para la fibra y el fondo, y la etiqueta 3 seleccionada, que coincide con la fibra.">
+      </picture>
+      <figcaption><strong>Figura 2.</strong> Fibra ID3 en PMC6820770: de la micrografía original a la instancia seleccionada. Una selección manual, no una medida de precisión.
+        <span class="credito">Nano2Predict. Micrografías: <a href="https://doi.org/10.1038/s41598-019-51642-7">Vilamová et al. (2019)</a>, PMC6820770; <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Recortadas y anotadas.</span></figcaption>
+    </figure>
+  </section>
+
+  <!-- 4. PILOTO Y CONJUNTO DE FIBRAS. -->
+  <section class="seccion" id="piloto" data-modulo="vision">
+    <h2>Piloto de partículas y conjunto de fibras</h2>
+    <p><strong>Partículas.</strong> El piloto tiene <span data-cifra="sam_piloto_paneles"></span> paneles. En estos paneles SAM propuso <span data-cifra="sam_piloto_regiones_sam"></span> regiones frente a <span data-cifra="sam_piloto_objetos_fiji"></span> objetos de Fiji, y al cierre quedaron <span data-cifra="sam_piloto_instancias"></span> instancias. Esos conteos miden propuestas, no precisión. Los paneles #1 a #5 tienen sesión de anotación del equipo, el #6 tiene una sesión breve y los #7 a #12 no tienen sesión humana registrada. Ninguno tiene confirmación humana final.</p>
+    <p><strong>Fibras.</strong> El conjunto tiene <span data-cifra="sam_fibra_paneles"></span> paneles de <span data-cifra="sam_fibra_articulos"></span> artículos, divididos 16/4/4 en ajuste, validación y prueba, sin cruces entre divisiones. Hay <span data-cifra="sam_fibra_mascaras_provisionales"></span> máscaras provisionales y <span data-cifra="sam_fibra_mascaras_pendientes"></span> pendientes. Los paneles de prueba quedan reservados para anotación sobre la imagen original.</p>
+  </section>
+
+  <!-- 5. QUÉ PROBÓ KABRÉ. -->
+  <section class="seccion" id="kabre" data-modulo="vision">
+    <h2>Qué probó Kabré</h2>
+    <p>En Kabré revisamos el entrenamiento sobre las zonas ignoradas, es decir, las excluidas de la evaluación. Allí el gradiente fue cero: cambiar las predicciones no alteró la pérdida ni los conteos. Un control en píxeles válidos sí empeoró la pérdida, así que la prueba distingue ambos casos.</p>
+    <p>Es una prueba técnica del entrenador, no una medida de precisión. No hubo actualización de pesos: el ajuste fino de SAM sigue pendiente.</p>
+  </section>
+
+  <!-- 6. AVISO: limitaciones honestas. -->
+  <section class="seccion" id="avisos" data-modulo="vision">
+    <h2>Limitaciones</h2>
+    <div class="aviso">
+      <strong>Qué no demuestra esta página</strong>
+      <ul>
+        <li>Las referencias de los dos paneles TEM son provisionales, hechas con Codex. Ninguna máscara es referencia humana final.</li>
+        <li>Las escalas están por confirmar en la mayoría de los casos. Las medidas van en píxeles, y el ancho en nanómetros queda pendiente.</li>
+        <li>SAM en vivo no está en la web. Los pesos pesan <span data-cifra="sam_checkpoint_bytes"></span> bytes, así que las máscaras están precalculadas.</li>
+        <li>Las predicciones de la prueba salieron de archivos TIFF guardados antes del preflight. El retorno de Kabré no acredita la inferencia de ViT-B.</li>
+        <li>No se ha hecho ajuste fino. Todos los resultados usan los pesos originales de Meta.</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<script type="module" src="assets/js/nucleo.js"></script>
+<script type="module" src="assets/js/segmentacion.js"></script>
+</body>
+</html>

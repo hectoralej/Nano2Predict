@@ -1,0 +1,18 @@
+{
+ "n": 24,
+ "fp32": {
+  "dif_abs_media": 1.0122015112518882e-08,
+  "dif_abs_max": 1.7635562561332807e-07,
+  "acuerdo_top1": 24,
+  "acuerdo_top1_de": 24
+ },
+ "web": {
+  "dif_abs_media": 0.00347540620245148,
+  "dif_abs_max": 0.2290686917151551,
+  "acuerdo_top1": 24,
+  "acuerdo_top1_de": 24
+ },
+ "criterio": "web (MatMulNBits 4 bits, bloque 32, simétrico): acuerdo top-1 >= 23/24 y dif. media < 0,03",
+ "web_cumple": true,
+ "modelo_en_uso": "clasificador07_web.onnx"
+}

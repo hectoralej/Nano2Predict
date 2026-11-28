@@ -1,0 +1,65 @@
+/* Forest plot · Nano2Predict. Usa los tokens de sistema.css (--tinta, --linea, --mod, ...). */
+.forest { position: relative; font-family: var(--sans); color: var(--tinta); --f-fav: #1d6b3a; --f-des: #b3261e; --f-inc: #566570; }
+@media (prefers-color-scheme: dark) { :root:not([data-tema="claro"]) .forest { --f-fav: #6fd391; --f-des: #ff8a80; --f-inc: #9aa9b4; } }
+:root[data-tema="oscuro"] .forest { --f-fav: #6fd391; --f-des: #ff8a80; --f-inc: #9aa9b4; }
+
+.forest-barra { display: flex; flex-wrap: wrap; gap: var(--e3); align-items: center; justify-content: space-between; margin-bottom: var(--e3); }
+.forest-filtros { display: flex; flex-wrap: wrap; gap: var(--e2); }
+.forest-chip, .forest-btn-tabla {
+  min-height: 2.75rem; padding: 0 var(--e4); border: 1px solid var(--linea-fuerte); border-radius: var(--radio);
+  background: var(--superficie); color: var(--tinta); font: 600 var(--t-sm) var(--sans); cursor: pointer;
+}
+.forest-chip[aria-pressed="true"] { background: var(--mod); border-color: var(--mod); color: var(--superficie); }
+.forest-btn-tabla[aria-pressed="true"] { background: var(--mod-bg); border-color: var(--mod); color: var(--mod); }
+.forest-chip:hover, .forest-btn-tabla:hover { border-color: var(--mod); }
+.forest-nota { font-size: var(--t-sm); color: var(--tinta-2); margin: 0 0 var(--e3); max-width: none !important; }
+.forest-leyenda { list-style: none; padding: 0; margin: 0 0 var(--e4); display: flex; flex-wrap: wrap; gap: var(--e2) var(--e5); font-size: var(--t-xs); color: var(--tinta-2); }
+.forest-leyenda li { margin: 0; display: flex; align-items: center; gap: .4rem; max-width: none; }
+.forest-leyenda svg { flex: none; }
+
+.forest-panel { margin: 0 0 var(--e5); background: var(--superficie); border: 1px solid var(--linea); border-radius: var(--radio); padding: var(--e3) 0 var(--e2); }
+.forest-titulo { font: 650 var(--t-sm) var(--sans); margin: 0 var(--e4) var(--e2); color: var(--tinta-2); letter-spacing: 0; }
+.forest-svg { display: block; width: 100%; height: auto; overflow: visible; }
+
+.forest-svg text { font-family: var(--sans); fill: var(--tinta); }
+.f-etiqueta { font-size: 13px; font-weight: 600; }
+.f-valor { font-size: 13px; fill: var(--tinta-2) !important; font-variant-numeric: tabular-nums; }
+.f-tick { font-size: 13px; fill: var(--tinta-3) !important; font-variant-numeric: tabular-nums; }
+.f-cero-txt, .f-lado { font-size: 13px; fill: var(--tinta-2) !important; }
+.f-rejilla { stroke: var(--linea); stroke-width: 1; }
+.f-base { stroke: var(--linea-fuerte); stroke-width: 1; }
+.f-cero { stroke: var(--tinta); stroke-width: 1.5; stroke-dasharray: 5 3; }
+.f-fondo { fill: transparent; }
+.f-fila { cursor: pointer; outline: none; }
+.f-fila:hover .f-fondo, .f-fila:focus .f-fondo { fill: var(--superficie-2); }
+.f-fila:focus-visible .f-fondo { stroke: var(--foco); stroke-width: 3; }
+.f-golpe { fill: transparent; }
+.f-ic { stroke-width: 2; stroke-linecap: round; fill: none; }
+.c-favorable .f-ic { stroke: var(--f-fav); } .c-desfavorable .f-ic { stroke: var(--f-des); }
+.c-incierto .f-ic, .c-sin-ic .f-ic { stroke: var(--f-inc); }
+.m-favorable { fill: var(--f-fav); stroke: var(--superficie); stroke-width: 2; }
+.m-desfavorable { fill: var(--f-des); stroke: var(--superficie); stroke-width: 2; }
+.m-incierto { fill: var(--superficie); stroke: var(--f-inc); stroke-width: 2.5; }
+.m-sin-ic { fill: var(--f-inc); stroke: var(--superficie); stroke-width: 1.5; }
+
+.forest-tip {
+  position: absolute; z-index: 5; width: min(22rem, calc(100% - 8px)); padding: var(--e3) var(--e4);
+  background: var(--superficie); border: 1px solid var(--linea-fuerte); border-radius: var(--radio);
+  box-shadow: 0 6px 20px rgba(20, 32, 42, .18); font-size: var(--t-xs); line-height: 1.45; pointer-events: none;
+}
+.forest-tip[hidden] { display: none; }
+.forest-tip strong { font-size: var(--t-sm); display: block; }
+.forest-tip p { margin: .25rem 0 .4rem; max-width: none !important; font-weight: 600; font-variant-numeric: tabular-nums; }
+.forest-tip dl { display: grid; grid-template-columns: 5.2rem 1fr; gap: .15rem .6rem; margin: 0; }
+.forest-tip dt { color: var(--tinta-3); } .forest-tip dd { margin: 0; overflow-wrap: anywhere; }
+
+.forest-tabla-scroll { overflow-x: auto; border: 1px solid var(--linea); border-radius: var(--radio); }
+.forest-tabla table { min-width: 64rem; font-size: var(--t-xs); }
+.forest-tabla td.num { font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; }
+.forest-tabla caption { text-align: left; padding: var(--e2) var(--e3); color: var(--tinta-2); }
+.forest-error { color: var(--c-tox); }
+@media (forced-colors: active) {
+  .m-favorable, .m-desfavorable, .m-sin-ic { fill: CanvasText; } .f-ic { stroke: CanvasText !important; }
+}
+.f-etiqueta, .f-valor { paint-order: stroke; stroke: var(--superficie); stroke-width: 4px; stroke-linejoin: round; }
+.f-fila:hover .f-etiqueta, .f-fila:hover .f-valor, .f-fila:focus .f-etiqueta, .f-fila:focus .f-valor { stroke: var(--superficie-2); }

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es-CR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nano2Predict · de la literatura a predicciones trazables</title>
+  <meta name="description" content="Base de datos de nanomateriales, clasificador de micrografías, segmentador, potenciales interatómicos y modelos de nanotoxicidad. Universidad Nacional, Costa Rica.">
+  <link rel="stylesheet" href="assets/css/sistema.css">
+</head>
+<body>
+<main class="pagina" id="contenido">
+
+  <header class="portada">
+    <div>
+      <h1>Nano2Predict</h1>
+      <p class="subtitulo">De la literatura a predicciones trazables de nanotoxicidad.</p>
+      <blockquote class="pregunta">¿Cuánto se transfiere a una muestra nueva si conocemos composición, nanoforma y ensayo?
+        <cite>La pregunta científica del proyecto</cite></blockquote>
+    </div>
+    <figure class="figura" style="margin:0">
+      <picture><source srcset="assets/img/general/portada-800.webp" type="image/webp"><img src="assets/img/general/portada.png" width="804" height="804" alt="Mosaico de cuatro micrografías TEM (liposomas, nanohilos de Mn3O4 en contacto, una fibra aislada y nanofibras) con cada instancia detectada por SAM coloreada."></picture>
+      <figcaption>Micrografías TEM con las instancias que separa el segmentador SAM, cada una en un color. <span class="credito">Recortes de Nour et al. 2023 (PMC10545585), Martinez de la Torre et al. 2023 (PMC10233837), Vilamová et al. 2019 (PMC6820770) y Hudecki et al. 2017 (PMC5738967), <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>; superposición de máscaras: Nano2Predict.</span></figcaption>
+    </figure>
+  </header>
+
+  <!-- CUATRO MÓDULOS -->
+  <section class="seccion" id="modulos">
+    <h2>Cuatro módulos, una cadena de evidencia</h2>
+    <div class="rejilla-2">
+      <article class="tarjeta enlazada" data-modulo="base">
+        <p class="etiqueta-modulo" data-modulo="base">Bases de datos</p>
+        <h3>Qué se ha medido y dónde</h3>
+        <p>Corpus de artículos y base armonizada de nanomateriales, con su licencia y su procedencia.</p>
+        <a class="enlace-modulo" href="base.html">Explorar la base de datos</a>
+      </article>
+      <article class="tarjeta enlazada" data-modulo="vision">
+        <p class="etiqueta-modulo" data-modulo="vision">Visión</p>
+        <h3>Clasificador 07 y segmentador SAM</h3>
+        <p>Reconoce la morfología en una micrografía y delimita cada partícula. El clasificador corre en el navegador; el segmentador muestra máscaras precalculadas.</p>
+        <a class="enlace-modulo" href="clasificador.html">Ver el clasificador</a>
+      </article>
+      <article class="tarjeta enlazada" data-modulo="mlip">
+        <p class="etiqueta-modulo" data-modulo="mlip">Física MLIP</p>
+        <h3>Potenciales interatómicos</h3>
+        <p>Simulaciones con potenciales de aprendizaje automático para describir superficie y disolución.</p>
+        <a class="enlace-modulo" href="mlip.html">Ver la física</a>
+      </article>
+      <article class="tarjeta enlazada" data-modulo="tox">
+        <p class="etiqueta-modulo" data-modulo="tox">Toxicidad</p>
+        <h3>Modelos de nanotoxicidad</h3>
+        <p>Cuánto se transfiere a un artículo nuevo, con la partición que evita la fuga de información.</p>
+        <a class="enlace-modulo" href="predictor.html">Probar el predictor de toxicidad</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- CIFRA TESIS. Claves que genera otro agente: tesis_rf_aleatoria, tesis_rf_articulo, tesis_c07_nffa, tesis_c07_tem. -->
+  <section class="seccion" id="tesis">
+    <h2>La partición realista cambia la conclusión</h2>
+    <p class="seccion-intro">Repartir los datos al azar entrega cifras optimistas porque figuras del mismo artículo caen a ambos lados. Al separar por artículo, o al pasar de un dominio a otro, el resultado baja. Esa diferencia es lo que mide este proyecto.</p>
+    <div class="tesis">
+      <div class="tesis-par" role="group" data-modulo="tox" aria-label="Bosque aleatorio en toxicidad: partición aleatoria frente a partición por artículo">
+        <p class="cifra-grande"><span class="valor"><span data-cifra="tesis_rf_aleatoria"></span></span><span class="etiqueta">Partición aleatoria</span></p>
+        <span class="flecha" aria-hidden="true">&rarr;</span>
+        <p class="cifra-grande"><span class="valor"><span data-cifra="tesis_rf_articulo"></span></span><span class="etiqueta">Partición por artículo</span></p>
+        <p class="contexto pequeno" style="flex-basis:100%;margin:0">Modelo de toxicidad (bosque aleatorio). Pasa el cursor sobre cada cifra, o enfócala con el teclado, para ver tarea, n y comparador.</p>
+      </div>
+      <div class="tesis-par" role="group" data-modulo="vision" aria-label="Clasificador 07: NFFA frente a TEM">
+        <p class="cifra-grande"><span class="valor"><span data-cifra="tesis_c07_nffa"></span></span><span class="etiqueta">En NFFA</span></p>
+        <span class="flecha" aria-hidden="true">&rarr;</span>
+        <p class="cifra-grande"><span class="valor"><span data-cifra="tesis_c07_tem"></span></span><span class="etiqueta">En TEM</span></p>
+        <p class="contexto pequeno" style="flex-basis:100%;margin:0">Clasificador 07 al cambiar de dominio de imagen. Pasa el cursor sobre cada cifra, o enfócala con el teclado, para ver el contexto.</p>
+      </div>
+    </div>
+    <div class="aviso"><strong>Alcance</strong><p>No hay una muestra seguida de extremo a extremo desde la imagen hasta la toxicidad. Cada módulo se evalúa por separado y la base de toxicidad es una copia de trabajo.</p></div>
+  </section>
+
+  <!-- DEMO -->
+  <section class="seccion" id="demo" data-modulo="vision">
+    <h2>Prueba la demo</h2>
+    <p>Sube una micrografía y obtén la morfología predicha. Todo corre en tu navegador; la imagen no sale de tu equipo. La segmentación se explora con máscaras precalculadas de ejemplos.</p>
+    <div class="acciones">
+      <a class="boton" href="clasificador.html#demo">Clasificar una micrografía</a>
+      <a class="boton secundario" href="segmentacion.html#visor">Explorar la segmentación</a>
+    </div>
+  </section>
+
+  <!-- EQUIPO -->
+  <section class="seccion" id="equipo">
+    <h2>Equipo</h2>
+    <div class="equipo">
+      <div class="persona"><h3>Héctor Rojas</h3><p>Integración científica y curación, clasificador morfológico 07, preflight de segmentación, descriptores de materiales con MLIP y sitio web.</p></div>
+      <div class="persona"><h3>Carlos</h3><p>Atlas y demo ONNX, reanotación supervisada, control de 60 paneles y revisión de máscaras de partículas y fibras.</p></div>
+      <div class="persona"><h3>Bryan</h3><p>Modelos de toxicidad (MTT, Ecotox, D70, genotoxicidad), ajuste de curvas con censura, ablaciones de descriptores y base integrada.</p></div>
+      <div class="persona"><h3>Prof. William Zamora</h3><p>Investigador principal.</p></div>
+    </div>
+    <p class="pequeno">Universidad Nacional, Costa Rica. Cómputo en Kabré, CeNAT. Detalle de autoría y licencias en <a href="creditos.html">Créditos</a>.</p>
+  </section>
+
+  <!-- RESUMEN EN INGLÉS -->
+  <section class="seccion" id="english" lang="en">
+    <div class="resumen-en">
+      <h2>In short</h2>
+      <p>Nano2Predict links the nanomaterials literature to traceable toxicity predictions through four modules: a harmonised database, an image classifier and a segmenter for electron micrographs, machine-learned interatomic potentials, and toxicity models.</p>
+      <p>Its central result is that realistic splits, by article or by imaging domain, change the conclusion drawn from the same model. All figures are reported with their task, sample size and split.</p>
+      <p>The toxicity table is a working copy, and no sample is tracked end to end from image to toxicity.</p>
+    </div>
+  </section>
+</main>
+<script type="module" src="assets/js/nucleo.js"></script>
+</body>
+</html>

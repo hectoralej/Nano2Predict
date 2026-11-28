@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es-CR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ficha de muestra · Nano2Predict</title>
+  <meta name="description" content="Cómo se encadenan los módulos de Nano2Predict: micrografía, clase morfológica, medidas por instancia, dominio de aplicabilidad y predicción de toxicidad.">
+  <link rel="stylesheet" href="assets/css/sistema.css">
+</head>
+<body>
+<main class="pagina" id="contenido">
+
+  <header class="cabecera-pagina" data-modulo="vision">
+    <p class="etiqueta-modulo" data-modulo="vision">Demostración por módulos</p>
+    <h1>Ficha de muestra</h1>
+    <p class="resumen">Así se encadenan los módulos: de una micrografía con procedencia y escala a su clase morfológica, sus medidas por instancia y la pregunta de si el modelo de toxicidad puede responder por ella.</p>
+  </header>
+
+  <div class="aviso">
+    <p><strong>Dos casos consecutivos, no uno solo.</strong> Todavía no existe un registro que vincule la micrografía, la formulación o el lote, la medida de tamaño y el ensayo toxicológico <em>de la misma muestra</em>. Por eso la ficha muestra primero una micrografía real (pasos 1 a 4) y después un caso de toxicidad trazable de otro artículo (paso 5). Cada uno está identificado en pantalla.</p>
+  </div>
+
+  <ol class="pasos" aria-label="Pasos de la ficha">
+    <li><a href="#paso-1">Micrografía con procedencia</a></li>
+    <li><a href="#paso-2">Clase morfológica</a></li>
+    <li><a href="#paso-3">Medidas por instancia</a></li>
+    <li><a href="#paso-4">Dominio de aplicabilidad</a></li>
+    <li><a href="#paso-5">Predicción de toxicidad (caso B)</a></li>
+  </ol>
+
+  <section class="seccion" id="paso-1" data-modulo="vision">
+    <p class="etiqueta-modulo" data-modulo="vision">Caso A · paso 1</p>
+    <h2>Micrografía con procedencia y escala</h2>
+    <div class="rejilla-2 asimetrica">
+      <figure class="figura" id="ficha-figura">
+        <img width="314" height="297" src="datos/mascaras/nour2023_liposoma_pg/original.png" alt="Micrografía TEM de liposomas PG-Lip sin fármaco: partículas redondeadas oscuras sobre fondo gris, con la etiqueta Blank PG-Lip." loading="lazy">
+        <figcaption>Liposomas PG-Lip sin fármaco, TEM. Recorte del panel; las máscaras se muestran en el paso 3. <span class="credito" id="ficha-credito">Nour et al. (2023), PMC10545585, Fig. 1a · CC BY 4.0</span></figcaption>
+      </figure>
+      <div>
+        <table class="tabla" aria-label="Ficha de procedencia de la micrografía">
+          <tbody id="ficha-procedencia"><tr><td class="cargando">Cargando…</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="paso-2" data-modulo="vision">
+    <p class="etiqueta-modulo" data-modulo="vision">Caso A · paso 2</p>
+    <h2>Clase morfológica</h2>
+    <p>El <a href="clasificador.html">clasificador 07</a> asigna una de 7 clases del esquema NFFA. Aquí la clase es <strong>corregible</strong>: quien revisa la muestra tiene la última palabra y la corrección queda registrada en la ficha.</p>
+    <label class="campo-ficha">Clase asignada
+      <select id="ficha-clase"></select>
+    </label>
+    <p class="pequeno apagado" id="ficha-clase-estado" aria-live="polite"></p>
+    <p class="pequeno">Para clasificar una imagen propia con el modelo en vivo, usa la <a href="clasificador.html#demo">demo del clasificador</a>. Su desempeño con artículos reservados es modesto (F1 macro <span data-cifra="c07_f1_tem"></span> en TEM), por eso la revisión humana está en el flujo.</p>
+  </section>
+
+  <section class="seccion" id="paso-3" data-modulo="vision">
+    <p class="etiqueta-modulo" data-modulo="vision">Caso A · paso 3</p>
+    <h2>Medidas por instancia</h2>
+    <p>Las máscaras precalculadas con SAM separan cada partícula. Con la escala confirmada se calcula el diámetro equivalente de cada instancia, d = 2·√(A/π). Las instancias que tocan el borde se excluyen del resumen porque su medida está truncada.</p>
+    <div class="rejilla-2">
+      <div>
+        <div class="tabla-contenedor"><table class="tabla" aria-label="Resumen de la distribución de diámetros equivalentes">
+          <tbody id="ficha-medidas"><tr><td class="cargando">Calculando…</td></tr></tbody>
+        </table></div>
+      </div>
+      <figure class="figura">
+        <div id="ficha-histograma" role="img" aria-label="Histograma de diámetros equivalentes en nanómetros"></div>
+        <figcaption>Distribución del diámetro equivalente (nm) de las instancias completas. <span class="credito">Cálculo de Nano2Predict sobre máscaras SAM.</span></figcaption>
+      </figure>
+    </div>
+    <p class="pequeno">Puedes explorar y reagrupar estas instancias una por una en el <a href="segmentacion.html#visor">visor de máscaras</a>.</p>
+  </section>
+
+  <section class="seccion" id="paso-4" data-modulo="tox">
+    <p class="etiqueta-modulo" data-modulo="tox">Caso A · paso 4</p>
+    <h2>¿Puede el modelo de toxicidad responder por esta muestra?</h2>
+    <div class="aviso" id="ficha-dominio">
+      <p><strong>Fuera del dominio de aplicabilidad.</strong> Esta muestra es una formulación lipídica (liposomas). Los modelos de toxicidad de Nano2Predict se ajustaron con nanomateriales inorgánicos (óxidos y metales) y con descriptores de composición; el tamaño y la forma medidos por microscopía tampoco forman parte de sus predictores evaluados. La ficha lo declara en lugar de inventar una predicción.</p>
+    </div>
+    <p>Para que la microscopía influya en la predicción hace falta un conjunto que vincule la imagen con la misma muestra ensayada, y evaluar ese predictor con artículos reservados. Es el siguiente experimento propuesto en <a href="lecciones.html">Lecciones</a>.</p>
+  </section>
+
+  <section class="seccion" id="paso-5" data-modulo="tox">
+    <p class="etiqueta-modulo" data-modulo="tox">Caso B · paso 5 · otro artículo</p>
+    <h2>Predicción de toxicidad para un caso trazable</h2>
+    <p>Este caso no es la muestra anterior. Son predicciones guardadas de viabilidad MTT a 24 h, con dosis conocida, para artículos que el modelo no vio al ajustarse. Proceden del ensayo de protocolo (Extra Trees; MAE del brazo base <span data-cifra="tox_mtt_base_mae"></span> en esos tres artículos).</p>
+    <div class="tabla-contenedor"><table class="tabla" aria-label="Casos MTT trazables: observado frente a predicho">
+      <thead><tr><th scope="col">Caso</th><th scope="col">Composición</th><th scope="col">Línea celular</th><th scope="col" class="num">Dosis</th><th scope="col" class="num">Tiempo</th><th scope="col" class="num">Viabilidad observada (%)</th><th scope="col" class="num">Predicha, base (%)</th><th scope="col" class="num">Predicha, con protocolo (%)</th><th scope="col">Fuente</th></tr></thead>
+      <tbody id="ficha-mtt"><tr><td colspan="9" class="cargando">Cargando…</td></tr></tbody>
+    </table></div>
+    <p class="pequeno apagado">Se muestran casos de dos artículos CC BY. El tercero es CC BY-NC-ND: sus filas no se redistribuyen, aunque el MAE de tres artículos lo incluye. Dominio de aplicabilidad del caso B: óxido inorgánico, ensayo MTT a 24 h, dosis dentro del rango de ajuste. Resultado exploratorio; la base de toxicidad es una copia de trabajo.</p>
+    <p><a class="boton" href="predictor.html">Probar el predictor con otro material</a></p>
+  </section>
+
+</main>
+<script type="module" src="assets/js/nucleo.js"></script>
+<script type="module" src="assets/js/ficha.js"></script>
+</body>
+</html>

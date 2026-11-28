@@ -1,0 +1,765 @@
+[
+  {
+    "archivo_base": "base_cooc_fig1_matriz_p_b_dado_a",
+    "modulo": "base",
+    "tipo": "imagen",
+    "variantes": [
+      "img/base/base_cooc_fig1_matriz_p_b_dado_a-1600.webp",
+      "img/base/base_cooc_fig1_matriz_p_b_dado_a-800.webp",
+      "img/base/base_cooc_fig1_matriz_p_b_dado_a.png"
+    ],
+    "ancho": 5576,
+    "alto": 3252,
+    "descripcion": "Matriz de calor P(B|A) de 23 técnicas, 8 paneles (todas + 7 familias: LNP, liposomas, SLN/NLC, PLN, poliméricas, inorgánicas, AAV); celdas n(A)<20 hachuradas; orden por clustering 1−phi.",
+    "cifras_clave": "N=2025 artículos; P(DLS|TEM)=87% orgánicos vs 52% inorgánicos; LNP 374, Lipo 349, SLN 214, PLN 114, Polim 380, Inorg 303, AAV 291",
+    "alt_sugerido": "Matriz de probabilidad P(B|A) de co-ocurrencia entre técnicas de caracterización, por familia de nanomateriales.",
+    "pie_sugerido": "Probabilidad condicional de cada técnica dado otra, por familia. Corpus de 2.025 artículos en alcance.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "base_cooc_fig2_divergente_lift_logor",
+    "modulo": "base",
+    "tipo": "imagen",
+    "variantes": [
+      "img/base/base_cooc_fig2_divergente_lift_logor-1600.webp",
+      "img/base/base_cooc_fig2_divergente_lift_logor-800.webp",
+      "img/base/base_cooc_fig2_divergente_lift_logor.png"
+    ],
+    "ancho": 5566,
+    "alto": 3220,
+    "descripcion": "Mapa divergente: log2 OR de Mantel-Haenszel (panel agregado) y log2 lift por familia; asteriscos FDR<5%.",
+    "cifras_clave": "172 pares más frecuentes y 16 menos de lo esperado (FDR<5%)",
+    "alt_sugerido": "Gráfico divergente de lift y log OR de Mantel-Haenszel para pares de técnicas, con corrección FDR.",
+    "pie_sugerido": "Asociaciones entre pares de técnicas: lift y odds ratio de Mantel-Haenszel con FDR.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "base_cooc_fig3_red_tecnicas",
+    "modulo": "base",
+    "tipo": "imagen",
+    "variantes": [
+      "img/base/base_cooc_fig3_red_tecnicas-1600.webp",
+      "img/base/base_cooc_fig3_red_tecnicas-800.webp",
+      "img/base/base_cooc_fig3_red_tecnicas.png"
+    ],
+    "ancho": 2000,
+    "alto": 1683,
+    "descripcion": "Red de técnicas: nodo ∝ prevalencia, arista si phi>0,2 y FDR<5%; colores por tipo (microscopía, dispersión, espectroscopía, térmica, otras).",
+    "cifras_clave": "DLS–zeta phi=0,76; 24 de 253 parejas con phi>0,2",
+    "alt_sugerido": "Red de técnicas de caracterización con aristas según la asociación phi entre ellas.",
+    "pie_sugerido": "Red de co-ocurrencia de técnicas, con aristas por coeficiente phi.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "base_cooc_fig6_fila_em",
+    "modulo": "base",
+    "tipo": "imagen",
+    "variantes": [
+      "img/base/base_cooc_fig6_fila_em-1600.webp",
+      "img/base/base_cooc_fig6_fila_em-800.webp",
+      "img/base/base_cooc_fig6_fila_em.png"
+    ],
+    "ancho": 2774,
+    "alto": 1860,
+    "descripcion": "Mapa de calor: % de artículos con micrografía (cryo-EM/TEM/STEM/SEM/AFM) que reportan cada técnica, por familia; fila final micrografía+espectro en la misma figura.",
+    "cifras_clave": "16% global misma figura; inorgánicas 31%, SLN 4%, AAV 0%; n(EM): LNP 168, Lipo 138, SLN 154, PLN 99, Polim 268, Inorg 262, AAV 55",
+    "alt_sugerido": "Técnicas que acompañan a la micrografía electrónica en el corpus, con prevalencias.",
+    "pie_sugerido": "Qué técnicas acompañan a la micrografía electrónica: criterio para la fila EM de la base.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "base_flujo_curacion_figuras_es",
+    "modulo": "base",
+    "tipo": "imagen",
+    "variantes": [
+      "img/base/base_flujo_curacion_figuras_es-1600.webp",
+      "img/base/base_flujo_curacion_figuras_es-800.webp",
+      "img/base/base_flujo_curacion_figuras_es.png"
+    ],
+    "ancho": 3454,
+    "alto": 1875,
+    "descripcion": "Diagrama de flujo en 4 bloques: Literatura (1.707 art. Europe PMC CC BY) → Base v0.1 congelada (descriptores DLS/PDI/ζ; espectros; micrografías) → Control de calidad de figuras en 7 pasos (tipología por pie, clasificación visual, imagen↔pie, cinco bases, separación de paneles, clasificador por recorte, verificación humana) → Salida (paneles curados, modelos, Atlas web).",
+    "cifras_clave": "1.707 artículos; verificación humana muestra de 200 paneles (IC95% Wilson); citas verificadas ≥90%",
+    "alt_sugerido": "Diagrama del flujo de curación de figuras, desde la clasificación hasta el recorte de paneles.",
+    "pie_sugerido": "Flujo de calidad de figuras: clasificación, verificación y recorte de paneles.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "base_embudo_curacion_fase2",
+    "modulo": "base",
+    "tipo": "imagen",
+    "variantes": [
+      "img/base/base_embudo_curacion_fase2-1600.webp",
+      "img/base/base_embudo_curacion_fase2-800.webp",
+      "img/base/base_embudo_curacion_fase2.png"
+    ],
+    "ancho": 1530,
+    "alto": 748,
+    "descripcion": "Embudo horizontal de curación fase 2: con extracción LLM → micrografía útil → DLS útil (valor+medio) → zeta útil (puerta) → repositorio.",
+    "cifras_clave": "273 → 232 (85%) → 123 (45%) → 102 (37%) → 87 (32%); de 766 candidatos tras prefiltro",
+    "alt_sugerido": "Embudo de la curación de la fase 2: de 273 candidatos con extracción a 87 artículos en el repositorio.",
+    "pie_sugerido": "Embudo de la curación de la fase 2 del repositorio de alta calidad.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "base_sankey_articulo_recorte",
+    "modulo": "base",
+    "tipo": "imagen",
+    "variantes": [
+      "img/base/base_sankey_articulo_recorte-1600.webp",
+      "img/base/base_sankey_articulo_recorte-800.webp",
+      "img/base/base_sankey_articulo_recorte.png"
+    ],
+    "ancho": 3520,
+    "alto": 1980,
+    "descripcion": "Sankey oscuro «Del artículo al recorte»: tipo de figura → tipo de panel → decisión → clase del artículo, con KPIs.",
+    "cifras_clave": "5.539 figuras → 1.702 con paneles → 8.108 paneles → 4.670 recortes (nanomaterial 2.183, polimérico 1.019, inorgánico 865, lipídico 603) → F1 macro 0,52",
+    "alt_sugerido": "Diagrama Sankey del paso de artículo a figura y de figura a recorte de micrografía, con cifras clave.",
+    "pie_sugerido": "Del artículo al recorte: flujo de la base v0.1 con sus cifras principales.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "base_tarjetas_kpi_base",
+    "modulo": "base",
+    "tipo": "imagen",
+    "variantes": [
+      "img/base/base_tarjetas_kpi_base-1600.webp",
+      "img/base/base_tarjetas_kpi_base-800.webp",
+      "img/base/base_tarjetas_kpi_base.png"
+    ],
+    "ancho": 1920,
+    "alto": 1080,
+    "descripcion": "Tarjetas KPI de cobertura de la base v0.1.",
+    "cifras_clave": "1.824 leídos → 1.707 con evidencia (E1 1.130, E2 577); 2.726 micrografías, 3.116 descriptores, 4.015 espectros",
+    "alt_sugerido": "Tarjetas con las cifras de la base v0.1: artículos, artículos con evidencia, paneles, descriptores y espectros.",
+    "pie_sugerido": "Cifras de cobertura de la base v0.1 (1.824 artículos, 2.726 paneles, 4.015 espectros).",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "base_panorama_datos_toxicidad",
+    "modulo": "base",
+    "tipo": "imagen",
+    "variantes": [
+      "img/base/base_panorama_datos_toxicidad-1600.webp",
+      "img/base/base_panorama_datos_toxicidad-800.webp",
+      "img/base/base_panorama_datos_toxicidad.png"
+    ],
+    "ancho": 2720,
+    "alto": 1632,
+    "descripcion": "Panorama de datos públicos de toxicidad de nanomateriales inorgánicos: (A) volumen por tipo de toxicidad y ensayo (escala log), (B) matriz familia de compuesto × endpoint coloreada por disponibilidad/licencia.",
+    "cifras_clave": "Choi 574 obs; Papadiamantis 494; NANoREG 7.811 y NANoREG2 22.711 registros genotox (NC-SA); ecotox 2.851; 7 agentes + 2 auditores (2026-11-12)",
+    "alt_sugerido": "Panorama de datos públicos de toxicidad de nanomateriales inorgánicos, por endpoint y familia.",
+    "pie_sugerido": "Datos públicos de toxicidad disponibles por tipo de ensayo y familia de materiales.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "vision_arquitectura_clasificador_07",
+    "modulo": "vision",
+    "tipo": "imagen",
+    "variantes": [
+      "img/vision/vision_arquitectura_clasificador_07-1600.webp",
+      "img/vision/vision_arquitectura_clasificador_07-800.webp",
+      "img/vision/vision_arquitectura_clasificador_07.png"
+    ],
+    "ancho": 5700,
+    "alto": 2340,
+    "descripcion": "Diagrama de arquitectura en 5 bloques (a–e): micrografía TEM del corte 81 rellenada a 224×224 con rejilla de parches; tokenización 14×14 → 768 (257×768 con CLS); encoder DINOv2 ViT-B/14 congelado (12 bloques, 12 cabezas, ≈86 M parámetros); vector [CLS ; media de parches] de 1.536 dims; cabeza lineal entrenada (estandarizar + regresión logística, 10.759 parámetros) con barras de P(clase) ilustrativas. Recuadro inferior con la fórmula del aporte por parche (mapas F3).",
+    "cifras_clave": "86 M params congelados; 10.759 entrenados; x ∈ R^1536",
+    "alt_sugerido": "Arquitectura del clasificador morfológico 07: DINOv2 ViT-B/14 congelado y regresión logística.",
+    "pie_sugerido": "Clasificador 07: encoder congelado y cabeza logística sobre el esquema NFFA de 7 clases.",
+    "credito": "Nano2Predict; micrografía de ejemplo: Huq et al. 2023, Royal Society Open Science (PMC10598446, fig. 3, doi:10.1098/rsos.230796, CC BY 4.0)",
+    "licencia": "Esquema propio; micrografía CC BY 4.0 de su artículo, modificada (recorte, rejilla y recuadro). https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "archivo_base": "vision_f1_macro_tecnica_brazo",
+    "modulo": "vision",
+    "tipo": "imagen",
+    "variantes": [
+      "img/vision/vision_f1_macro_tecnica_brazo-1600.webp",
+      "img/vision/vision_f1_macro_tecnica_brazo-800.webp",
+      "img/vision/vision_f1_macro_tecnica_brazo.png"
+    ],
+    "ancho": 2200,
+    "alto": 800,
+    "descripcion": "Barras de F1 macro con IC 95 % por artículo para los 4 brazos (a NFFA solo, b propios = final, c NFFA+propios, e encoder NFFA-DI+propios) en TEM (n=519), SEM (419), HRTEM (78), TEM negstain (20) y TODAS (1.058). El brazo b es el mejor o empata en TEM, SEM y TODAS.",
+    "cifras_clave": "TEM b 0,369 [0,265; 0,429] vs a 0,186; SEM b 0,619 [0,500; 0,686] vs a 0,306; TODAS b 0,424",
+    "alt_sugerido": "F1 macro por técnica y brazo experimental del clasificador 07, con intervalos de confianza.",
+    "pie_sugerido": "F1 macro fuera de pliegue por técnica y brazo, con IC 95 %.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "vision_bosque_diferencias_exp3",
+    "modulo": "vision",
+    "tipo": "imagen",
+    "variantes": [
+      "img/vision/vision_bosque_diferencias_exp3-1600.webp",
+      "img/vision/vision_bosque_diferencias_exp3-800.webp",
+      "img/vision/vision_bosque_diferencias_exp3.png"
+    ],
+    "ancho": 1848,
+    "alto": 1327,
+    "descripcion": "Gráfico de bosque del Exp. 3: diferencias de F1 macro entre brazos (c−b, b−a, c−a, e−b, e−a) con IC 95 % por bootstrap de artículos, por técnica; panel izquierdo todos los elegibles, derecho solo alta confianza (acuerdo_ia/arbitraje_ia). Línea a +0,03 = umbral de la regla de elección.",
+    "cifras_clave": "b−a TEM +0,183 [0,103; 0,248]; c−b TEM −0,015 [−0,114; 0,056]; e−b TEM −0,112",
+    "alt_sugerido": "Diagrama de bosque con las diferencias entre brazos del Experimento 3 del clasificador 07.",
+    "pie_sugerido": "Diferencias entre brazos (Experimento 3), con intervalos de confianza.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "vision_matrices_confusion_modelo_final",
+    "modulo": "vision",
+    "tipo": "imagen",
+    "variantes": [
+      "img/vision/vision_matrices_confusion_modelo_final-1600.webp",
+      "img/vision/vision_matrices_confusion_modelo_final-800.webp",
+      "img/vision/vision_matrices_confusion_modelo_final.png"
+    ],
+    "ancho": 2500,
+    "alto": 1000,
+    "descripcion": "Dos matrices de confusión fuera de pliegue del modelo final (b): TEM (7 clases) y SEM. En TEM, 9/10 Nanowires se predicen Particles y 30/48 Powder → Particles; en SEM la confusión principal es Particles ↔ Powder (45 y 29).",
+    "cifras_clave": "TEM Particles 401/439 correctas; SEM Fibres 20/23",
+    "alt_sugerido": "Matrices de confusión del modelo final del clasificador 07 para micrografías TEM y SEM.",
+    "pie_sugerido": "Matrices de confusión del modelo final, TEM y SEM, en las particiones fuera de pliegue.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "vision_f1_por_clase_modelo_final",
+    "modulo": "vision",
+    "tipo": "imagen",
+    "variantes": [
+      "img/vision/vision_f1_por_clase_modelo_final-1600.webp",
+      "img/vision/vision_f1_por_clase_modelo_final-800.webp",
+      "img/vision/vision_f1_por_clase_modelo_final.png"
+    ],
+    "ancho": 2400,
+    "alto": 840,
+    "descripcion": "F1 por clase fuera de pliegue en TEM y SEM, NFFA solo (a, gris) vs modelo final (b, azul), con soporte n encima. En TEM solo Particles (n=439) y Fibres (13) superan 0,5; Nanowires, Porous, Films y Biological casi nulos. En SEM Fibres llega a ~0,89.",
+    "cifras_clave": "TEM Particles 0,91; SEM Fibres 0,89; Nanowires TEM 0,07 (n=10)",
+    "alt_sugerido": "F1 por clase del modelo final del clasificador 07, con el número de recortes de cada clase.",
+    "pie_sugerido": "F1 por clase del modelo final, junto con su soporte.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "vision_tsne_mapa_rasgos",
+    "modulo": "vision",
+    "tipo": "imagen",
+    "variantes": [
+      "img/vision/vision_tsne_mapa_rasgos-1600.webp",
+      "img/vision/vision_tsne_mapa_rasgos-800.webp",
+      "img/vision/vision_tsne_mapa_rasgos.png"
+    ],
+    "ancho": 2235,
+    "alto": 977,
+    "descripcion": "t-SNE de los rasgos [CLS ; media de parches] (L2 → PCA 50) de 3.013 imágenes NFFA + 1.211 recortes propios. (a) color por clase (puntos NFFA, triángulos propios); (b) color por dominio: los TEM propios (n=563) forman una región separada de NFFA-SEM; los SEM propios (434) quedan más cerca.",
+    "cifras_clave": "3.013 NFFA + 1.211 propios",
+    "alt_sugerido": "Mapa t-SNE de los rasgos del clasificador, con la brecha entre recortes NFFA y TEM propios.",
+    "pie_sugerido": "Mapa de rasgos (t-SNE): los recortes propios TEM se separan de los de NFFA.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "vision_curva_aprendizaje_tamano_muestra",
+    "modulo": "vision",
+    "tipo": "imagen",
+    "variantes": [
+      "img/vision/vision_curva_aprendizaje_tamano_muestra-1600.webp",
+      "img/vision/vision_curva_aprendizaje_tamano_muestra-800.webp",
+      "img/vision/vision_curva_aprendizaje_tamano_muestra.png"
+    ],
+    "ancho": 1594,
+    "alto": 720,
+    "descripcion": "Curvas de aprendizaje (F1 macro sobre 5 clases con soporte ≥5) vs nº medio de artículos de entrenamiento por pliegue (10–100 %), brazo b vs c, con bandas de percentiles; línea discontinua = brazo a. En TEM el brazo b sigue subiendo al 100 %; con NFFA+propios se aplana.",
+    "cifras_clave": "TEM b: 0,284 (50 %) → 0,369 (100 %), +0,085; SEM b 0,619 al 100 %",
+    "alt_sugerido": "Curva de aprendizaje del clasificador 07 según el tamaño de la muestra de entrenamiento.",
+    "pie_sugerido": "Curva de aprendizaje: F1 frente al porcentaje de artículos de entrenamiento.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "vision_matriz_confusion_exp1_nffa",
+    "modulo": "vision",
+    "tipo": "imagen",
+    "variantes": [
+      "img/vision/vision_matriz_confusion_exp1_nffa-1600.webp",
+      "img/vision/vision_matriz_confusion_exp1_nffa-800.webp",
+      "img/vision/vision_matriz_confusion_exp1_nffa.png"
+    ],
+    "ancho": 1210,
+    "alto": 990,
+    "descripcion": "Matriz de confusión 10×10 del Exp. 1 en el test de NFFA-EUROPE (n = 4.227), referencia vs predicha. Diagonal dominante (p. ej. MEMS 848, Patterned_surface 892, Particles 758, Nanowires 723); la mayor confusión es MEMS ↔ Patterned_surface (37 y 27).",
+    "cifras_clave": "exactitud 0,948; F1 macro 0,937 (n = 4.227)",
+    "alt_sugerido": "Matriz de confusión 10 por 10 del Experimento 1 en el conjunto de prueba de NFFA-EUROPE.",
+    "pie_sugerido": "Experimento 1 sobre NFFA-EUROPE (n = 4.227): referencia frente a predicción.",
+    "credito": "Nano2Predict (datos NFFA-EUROPE, CC BY)",
+    "licencia": "Propia (gráfica); datos NFFA-EUROPE CC BY"
+  },
+  {
+    "archivo_base": "vision_transferencia_vecinos_nffa",
+    "modulo": "vision",
+    "tipo": "imagen",
+    "variantes": [
+      "img/vision/vision_transferencia_vecinos_nffa-1600.webp",
+      "img/vision/vision_transferencia_vecinos_nffa-800.webp",
+      "img/vision/vision_transferencia_vecinos_nffa.png"
+    ],
+    "ancho": 1283,
+    "alto": 708,
+    "descripcion": "Fracción de recortes propios cuya clase mayoritaria entre sus 5 vecinos NFFA coincide con la etiqueta, por clase y técnica. Solo Particles TEM transfiere bien (~0,92); Fibres y Films no transfieren.",
+    "cifras_clave": "Particles TEM 92 % (n=439); SEM Powder ~0,72 (n=116)",
+    "alt_sugerido": "Fracción de recortes propios cuya clase coincide con la mayoría de sus cinco vecinos NFFA, por clase y técnica.",
+    "pie_sugerido": "Transferencia por vecinos NFFA: solo Particles en TEM conserva la clase con un 92 %.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "segmentacion_fibras_tem_preflight_sam",
+    "modulo": "segmentacion",
+    "tipo": "imagen",
+    "variantes": [
+      "img/segmentacion/segmentacion_fibras_tem_preflight_sam-1600.webp",
+      "img/segmentacion/segmentacion_fibras_tem_preflight_sam-800.webp",
+      "img/segmentacion/segmentacion_fibras_tem_preflight_sam.png"
+    ],
+    "ancho": 1800,
+    "alto": 1152,
+    "descripcion": "Dos paneles TEM provisionales: original, referencia provisional (Codex) y propuesta SAM archivada, zonas ignoradas en gris. Fila 1 PMC6820770, fibra aislada: la referencia es una banda azul y SAM añade una gran región de fondo naranja. Fila 2 PMC10233837, nanocables Mn3O4 en contacto: la referencia tiene 4 instancias y SAM casi no propone nada.",
+    "cifras_clave": "Fibra aislada: 1 TP, 2 FP, 0 FN, F1 0,50, mejor IoU 0,931; nanocables: 0 TP, 5 FP, 4 FN, F1 0,00 (IoU ≥ 0,50)",
+    "alt_sugerido": "Dos paneles TEM de fibras: original, referencia provisional y propuesta de SAM ViT-B.",
+    "pie_sugerido": "Comparación TEM preflight: máscaras provisionales, no ground truth humana.",
+    "credito": "Nano2Predict; micrografías: Vilamová et al. 2019 (PMC6820770, CC BY 4.0); ACS Omega 2023 (PMC10233837, CC BY 4.0)",
+    "licencia": "Máscaras propias; micrografías CC BY 4.0 de sus artículos, modificadas (recorte y anotación)"
+  },
+  {
+    "archivo_base": "segmentacion_fibra_tem_sam_id3",
+    "modulo": "segmentacion",
+    "tipo": "imagen",
+    "variantes": [
+      "img/segmentacion/segmentacion_fibra_tem_sam_id3-1600.webp",
+      "img/segmentacion/segmentacion_fibra_tem_sam_id3-800.webp",
+      "img/segmentacion/segmentacion_fibra_tem_sam_id3.png"
+    ],
+    "ancho": 1105,
+    "alto": 390,
+    "descripcion": "Tres pasos en PMC6820770 (TEM, barra 200 nm): original, propuestas automáticas de SAM ViT-B (fibra + fondo) y la etiqueta 3 seleccionada, que coincide con la fibra.",
+    "cifras_clave": "",
+    "alt_sugerido": "Tres pasos sobre una fibra TEM: original, propuestas de SAM ViT-B y la etiqueta 3 seleccionada.",
+    "pie_sugerido": "Fibra ID3 (PMC6820770): de la micrografía original a la etiqueta seleccionada.",
+    "credito": "Nano2Predict; micrografías: Vilamová et al. 2019 (PMC6820770, CC BY 4.0); ACS Omega 2023 (PMC10233837, CC BY 4.0)",
+    "licencia": "Máscaras propias; micrografías CC BY 4.0 de sus artículos, modificadas (recorte y anotación)"
+  },
+  {
+    "archivo_base": "mlip_cu111_3d_mace",
+    "modulo": "mlip",
+    "tipo": "imagen",
+    "variantes": [
+      "img/mlip/mlip_cu111_3d_mace-1600.webp",
+      "img/mlip/mlip_cu111_3d_mace-800.webp",
+      "img/mlip/mlip_cu111_3d_mace.png"
+    ],
+    "ancho": 1800,
+    "alto": 1100,
+    "descripcion": "Render 3D de Cu(111) relajada con MACE: 144 átomos de losa + 1 adátomo (turquesa); A vista oblicua, B vista normal al plano; barras de escala 5 Å.",
+    "cifras_clave": "144+1 átomos",
+    "alt_sugerido": "Render 3D de la losa Cu(111) de 144 átomos con un adátomo, relajada con MACE.",
+    "pie_sugerido": "Losa Cu(111) relajada con MACE: vista oblicua y vista normal al plano.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "mlip_energia_por_cara_cu111",
+    "modulo": "mlip",
+    "tipo": "imagen",
+    "variantes": [
+      "img/mlip/mlip_energia_por_cara_cu111-1600.webp",
+      "img/mlip/mlip_energia_por_cara_cu111-800.webp",
+      "img/mlip/mlip_energia_por_cara_cu111.png"
+    ],
+    "ancho": 1900,
+    "alto": 760,
+    "descripcion": "Izq.: vista lateral de la losa Cu(111) (capas en z). Der.: energía superficial γ de losas limpias (111),(100),(110) con ORB y MACE, corrida 03.",
+    "cifras_clave": "γ(111) ORB 1,372 y MACE 1,229 J/m²; orden (111)<(100)<(110) con ambos; (110) ORB ≈1,61, MACE ≈1,51.",
+    "alt_sugerido": "Losa Cu(111) y energía superficial de las caras (111), (100) y (110) con ORB y MACE.",
+    "pie_sugerido": "Energía superficial de caras limpias de Cu: (111) < (100) < (110) con ambos modelos.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "mlip_control_termico_cu111",
+    "modulo": "mlip",
+    "tipo": "imagen",
+    "variantes": [
+      "img/mlip/mlip_control_termico_cu111-1600.webp",
+      "img/mlip/mlip_control_termico_cu111-800.webp",
+      "img/mlip/mlip_control_termico_cu111.png"
+    ],
+    "ancho": 1024,
+    "alto": 768,
+    "descripcion": "Control térmico de la dinámica corta Cu(111): temperatura (K) y energía potencial (eV) vs tiempo (0–2,5 ps); línea a 300 K y marca de equilibrado a 0,5 ps.",
+    "cifras_clave": "T oscila ~230–330 K alrededor de 300 K; Epot ≈ −575 a −576 eV tras 0,3 ps",
+    "alt_sugerido": "Temperatura y energía potencial frente al tiempo en la dinámica corta de Cu(111) a 300 K.",
+    "pie_sugerido": "Control térmico de la dinámica corta (0 a 2,5 ps). Demostración, no producción.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "mlip_gamma_orb_mace",
+    "modulo": "mlip",
+    "tipo": "imagen",
+    "variantes": [
+      "img/mlip/mlip_gamma_orb_mace-1600.webp",
+      "img/mlip/mlip_gamma_orb_mace-800.webp",
+      "img/mlip/mlip_gamma_orb_mace.png"
+    ],
+    "ancho": 1224,
+    "alto": 1462,
+    "descripcion": "Energía superficial media γ̄ (Wulff o media de caras) por material, ORB v3 vs MACE-MPA-0, con DFT-PBE de Tran 2016 para Cu, Ag, Au (Kabré 24-nov-2026).",
+    "cifras_clave": "31 materiales; Cu ≈1,3–1,45 J/m²; W ≈3,2–3,3; Ag2S ≈0,27",
+    "alt_sugerido": "Energía superficial media de 31 materiales con ORB v3 y MACE, comparada con DFT-PBE de referencia.",
+    "pie_sugerido": "Gamma medio por material: ORB y MACE frente a DFT (Tran et al. 2016). Exploratorio.",
+    "credito": "Nano2Predict (referencia DFT: Tran et al. 2016)",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "mlip_alignn_vs_hse",
+    "modulo": "mlip",
+    "tipo": "imagen",
+    "variantes": [
+      "img/mlip/mlip_alignn_vs_hse-1600.webp",
+      "img/mlip/mlip_alignn_vs_hse-800.webp",
+      "img/mlip/mlip_alignn_vs_hse.png"
+    ],
+    "ancho": 884,
+    "alto": 850,
+    "descripcion": "Dispersión gap ALIGNN (modelo TBmBJ) vs gap HSE06 de Kim 2020 con línea y=x.",
+    "cifras_clave": "n=63; RMSE 1,18 eV; muchos ALIGNN≈0 con HSE 1–4 eV",
+    "alt_sugerido": "Dispersión del gap ALIGNN frente al gap HSE06 de referencia, con la línea de identidad.",
+    "pie_sugerido": "ALIGNN frente a HSE06 (n = 63, RMSE 1,18 eV): el gap no sirve como descriptor fuerte.",
+    "credito": "Nano2Predict (referencia HSE06: Kim et al. 2020)",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "tox_mtt_reserva_protocolo",
+    "modulo": "tox",
+    "tipo": "imagen",
+    "variantes": [
+      "img/tox/tox_mtt_reserva_protocolo.svg"
+    ],
+    "ancho": null,
+    "alto": null,
+    "descripcion": "Barras MAE MTT 24 h (Extra Trees). A: identidad de composición vs descriptores de fórmula en artículo nuevo, reserva doble y composición nueva. B: modelo base vs base+protocolo en reserva completa y protocolo completo.",
+    "cifras_clave": "A: 13,21→11,65 (3 art.); 10,71→11,21 (reserva doble, 3 art.); 20,21→23,27 (8 composiciones). B: 17,34→18,10 (3 art.); 19,78→20,93 (2 art.). Reserva externa 47 dosis de 6 curvas.",
+    "alt_sugerido": "Barras de MAE del MTT a 24 h según reserva y protocolo, con identidad frente a fórmula de composición.",
+    "pie_sugerido": "MTT 24 h (Extra Trees): identidad frente a fórmula, reserva doble y composición nueva.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "tox_cambio_mae_ridge",
+    "modulo": "tox",
+    "tipo": "imagen",
+    "variantes": [
+      "img/tox/tox_cambio_mae_ridge-1600.webp",
+      "img/tox/tox_cambio_mae_ridge-800.webp",
+      "img/tox/tox_cambio_mae_ridge.png"
+    ],
+    "ancho": 2700,
+    "alto": 1720,
+    "descripcion": "Forest 4 paneles: cambio de MAE al añadir protocolo y núcleo (y condicionados) en reservas por publicación, composición y doble — Ecotox Daphnia 48 h, MTT 24 h, TiO2 cometa clásico y FPG.",
+    "cifras_clave": "Núcleo/base Ecotox publicación ≈ −0,36 log10 mg/L con IC <0; MTT y cometa IC incluyen 0; × = sin soporte",
+    "alt_sugerido": "Forest de cuatro paneles con el cambio de MAE al añadir protocolo y núcleo, por reserva y ensayo.",
+    "pie_sugerido": "Cambio de MAE (modelo Ridge, según el cierre de toxicidad). Δ = aumento menos referencia.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "tox_generalizacion_materiales_07",
+    "modulo": "tox",
+    "tipo": "imagen",
+    "variantes": [
+      "img/tox/tox_generalizacion_materiales_07-1600.webp",
+      "img/tox/tox_generalizacion_materiales_07-800.webp",
+      "img/tox/tox_generalizacion_materiales_07.png"
+    ],
+    "ancho": 2182,
+    "alto": 1519,
+    "descripcion": "Generalización: MAE en publicación nueva vs material nuevo para mediana, SVR, RF (eco_EC50, eco_IC50, eco_LC50, viabilidad).",
+    "cifras_clave": "viabilidad: ~25,7 mediana vs ~20,8 SVR/RF (pub. nueva) y 24,8–27 (material nuevo); eco_IC50 modelos peor que mediana en material nuevo",
+    "alt_sugerido": "MAE en publicación nueva frente a material nuevo para mediana, SVR y RF en cuatro endpoints.",
+    "pie_sugerido": "Generalización: el error sube al pasar de publicación nueva a material nuevo.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "tox_ecotox_resultados_06",
+    "modulo": "tox",
+    "tipo": "imagen",
+    "variantes": [
+      "img/tox/tox_ecotox_resultados_06-1600.webp",
+      "img/tox/tox_ecotox_resultados_06-800.webp",
+      "img/tox/tox_ecotox_resultados_06.png"
+    ],
+    "ancho": 2181,
+    "alto": 968,
+    "descripcion": "Ecotox: MAE (log10 mg/L) y R² fuera de muestra con IC para mediana, SVR y RF en LC50, EC50, IC50.",
+    "cifras_clave": "MAE LC50 mediana 1,26 vs SVR 0,96 / RF 0,93; EC50 1,16/1,01/0,93; IC50 0,97/0,80/0,80; R² RF 0,35/0,32/0,30",
+    "alt_sugerido": "MAE y R² fuera de muestra con intervalos para mediana, SVR y RF en LC50, EC50 e IC50.",
+    "pie_sugerido": "Ecotoxicidad: resultados fuera de muestra con IC (log10 mg/L), partición por publicación.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "tox_kabre_delta_por_material",
+    "modulo": "tox",
+    "tipo": "imagen",
+    "variantes": [
+      "img/tox/tox_kabre_delta_por_material-1600.webp",
+      "img/tox/tox_kabre_delta_por_material-800.webp",
+      "img/tox/tox_kabre_delta_por_material.png"
+    ],
+    "ancho": 2369,
+    "alto": 1150,
+    "descripcion": "Barras Δ pérdida ordinal (nats/serie) por material: gap+volumen vs oxidación (izq.) y añadir γ Wulff a gap+volumen (der.); n series entre paréntesis.",
+    "cifras_clave": "Al2O3(3) +3,4; Au(1) −2,2; Ni(3) −1,8; con γ: Al2O3 −2,8, Cr2O3 +0,75; TiO2 n=116, ZnO n=114",
+    "alt_sugerido": "Barras del cambio en la pérdida ordinal por material, con gap más volumen y γ de Wulff.",
+    "pie_sugerido": "Contrastes de Kabré por material. Efectos dominados por 1 a 3 series: no concluyentes.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "tox_kabre_cobertura",
+    "modulo": "tox",
+    "tipo": "imagen",
+    "variantes": [
+      "img/tox/tox_kabre_cobertura-1600.webp",
+      "img/tox/tox_kabre_cobertura-800.webp",
+      "img/tox/tox_kabre_cobertura.png"
+    ],
+    "ancho": 1815,
+    "alto": 1155,
+    "descripcion": "Barras: series Ecotox por composición y cuántas tienen gap+volumen o γ Wulff con enlace estricto de Kabré.",
+    "cifras_clave": "Ecotox 2.104 series; D70 0 de 1.093 con fase admisible; Ag ≈627 series (≈25 con γ); TiO2 116 con γ",
+    "alt_sugerido": "Barras de series Ecotox por composición y cuántas tienen gap más volumen o γ de Wulff.",
+    "pie_sugerido": "Cobertura de descriptores de Kabré: series por composición con enlace estricto.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "tox_pourbaix_contrastes",
+    "modulo": "tox",
+    "tipo": "imagen",
+    "variantes": [
+      "img/tox/tox_pourbaix_contrastes-1600.webp",
+      "img/tox/tox_pourbaix_contrastes-800.webp",
+      "img/tox/tox_pourbaix_contrastes.png"
+    ],
+    "ancho": 1638,
+    "alto": 798,
+    "descripcion": "Forest: cambio de pérdida fuera de muestra (nats/serie) al añadir exceso, impulso o ambos (Pourbaix) frente a oxidación o familia en Ecotox, y frente a bloque físico en D70.",
+    "cifras_clave": "Ecotox exceso·oxidación +0,203; ambos·oxidación +0,198 con IC >0 (empeora); D70 todos IC incluyen 0",
+    "alt_sugerido": "Forest del cambio de pérdida fuera de muestra al añadir exceso, impulso o ambos, según Pourbaix.",
+    "pie_sugerido": "Pourbaix fuera de muestra: no mejora frente a oxidación (Δ positivo = peor).",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "tox_d70_censura",
+    "modulo": "tox",
+    "tipo": "imagen",
+    "variantes": [
+      "img/tox/tox_d70_censura-1600.webp",
+      "img/tox/tox_d70_censura-800.webp",
+      "img/tox/tox_d70_censura.png"
+    ],
+    "ancho": 1978,
+    "alto": 704,
+    "descripcion": "Forest: cambio de pérdida D70 (censurada) al añadir ensayo/línea, familia, oxidación, tope logS, bulk; particiones por publicación y por material.",
+    "cifras_clave": "bulk ≈ −0,09 (IC <0) en ambas; oxidación −0,08 en material",
+    "alt_sugerido": "Forest del cambio en la pérdida D70 censurada al añadir ensayo, familia, oxidación y bulk.",
+    "pie_sugerido": "D70 con censura: contrastes por partición de publicación y de material.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "tox_d70_curvas_ejemplo",
+    "modulo": "tox",
+    "tipo": "imagen",
+    "variantes": [
+      "img/tox/tox_d70_curvas_ejemplo-1600.webp",
+      "img/tox/tox_d70_curvas_ejemplo-800.webp",
+      "img/tox/tox_d70_curvas_ejemplo.png"
+    ],
+    "ancho": 2160,
+    "alto": 1440,
+    "descripcion": "12 curvas dosis–viabilidad de ejemplo con ajuste Hill y línea al 70 %.",
+    "cifras_clave": "",
+    "alt_sugerido": "Doce curvas dosis-viabilidad de ejemplo con ajuste Hill y la línea del 70 % de viabilidad.",
+    "pie_sugerido": "Cómo se deriva D70: ajuste Hill por curva y cruce con la línea del 70 %.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "tox_tiers_modelos_kappa",
+    "modulo": "tox",
+    "tipo": "imagen",
+    "variantes": [
+      "img/tox/tox_tiers_modelos_kappa-1600.webp",
+      "img/tox/tox_tiers_modelos_kappa-800.webp",
+      "img/tox/tox_tiers_modelos_kappa.png"
+    ],
+    "ancho": 2182,
+    "alto": 939,
+    "descripcion": "Kappa cuadrático (IC95) por modelo M0–M3 en particiones publicación/material/doble para viabilidad_D70 (brazo c) y ecotox (brazo d).",
+    "cifras_clave": "D70 M1 ≈0,58–0,60; ecotox M1 publicación 0,53, material ≈0,09, doble ≈0,07; M0 ≈0 o negativo",
+    "alt_sugerido": "Kappa cuadrático por modelo M0 a M3 en particiones por publicación, por material y doble.",
+    "pie_sugerido": "Kappa cuadrático por modelo y partición: la pérdida cae al reservar el material.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "tox_lomo_por_material",
+    "modulo": "tox",
+    "tipo": "imagen",
+    "variantes": [
+      "img/tox/tox_lomo_por_material-1600.webp",
+      "img/tox/tox_lomo_por_material-800.webp",
+      "img/tox/tox_lomo_por_material.png"
+    ],
+    "ancho": 1783,
+    "alto": 785,
+    "descripcion": "Barras: cambio en pérdida de tier por material en leave-one-material-out (12 materiales con más series).",
+    "cifras_clave": "Ag 627, ZnO 443, TiO2 302…; Au (+0,66) y Se (+0,42) empeoran; Fe3O4 −0,40",
+    "alt_sugerido": "Barras del cambio en la pérdida por tier al dejar fuera cada material (LOMO), con foco en Au y Se.",
+    "pie_sugerido": "Leave-one-material-out: el empeoramiento se concentra en Au y Se.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "tox_contrastes_ion_disuelto",
+    "modulo": "tox",
+    "tipo": "imagen",
+    "variantes": [
+      "img/tox/tox_contrastes_ion_disuelto-1600.webp",
+      "img/tox/tox_contrastes_ion_disuelto-800.webp",
+      "img/tox/tox_contrastes_ion_disuelto.png"
+    ],
+    "ancho": 2014,
+    "alto": 754,
+    "descripcion": "Forest: cambio de pérdida al añadir conjunto/ion disuelto/ion total a familia u oxidación en Ecotox (LOMO) y a bulk en D70 con material reservado.",
+    "cifras_clave": "ion disuelto/oxidación +0,266 [0,042; 0,385] (empeora); D70 ion disuelto −0,009 [−0,026; 0,002]",
+    "alt_sugerido": "Forest del cambio de pérdida al añadir ion disuelto o total en Ecotox y D70.",
+    "pie_sugerido": "Ningún brazo cumple los criterios; la mayoría de los IC incluyen 0.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "tox_cobertura_observaciones",
+    "modulo": "tox",
+    "tipo": "imagen",
+    "variantes": [
+      "img/tox/tox_cobertura_observaciones-1600.webp",
+      "img/tox/tox_cobertura_observaciones-800.webp",
+      "img/tox/tox_cobertura_observaciones.png"
+    ],
+    "ancho": 1880,
+    "alto": 1280,
+    "descripcion": "Mapa de calor: % de disponibilidad de campos (objetivo, medio, suero, pH, base de dosis, TOC, cloruro, núcleo, tamaño, gap, cometas/réplica, borde×UV) en observaciones elegibles por ensayo.",
+    "cifras_clave": "MTT: medio, suero, pH 0 %; Ecotox base dosis 5 %, TOC 5 %, gap 13 %",
+    "alt_sugerido": "Mapa de calor de la disponibilidad de campos experimentales por observación en la base de toxicidad.",
+    "pie_sugerido": "Disponibilidad de campos por observación: el contexto experimental falta en buena parte de la base.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "mlip_expo_web_01_relajacion_cu111_3d",
+    "modulo": "mlip",
+    "tipo": "video",
+    "variantes": [
+      "video/mlip_expo_web_01_relajacion_cu111_3d.mp4"
+    ],
+    "ancho": null,
+    "alto": null,
+    "descripcion": "Video 3D de la relajación MACE de Cu(111) con adátomo.",
+    "cifras_clave": "144+1 átomos",
+    "alt_sugerido": "Relajación 3D de Cu(111) con adátomo, MACE.",
+    "pie_sugerido": "Relajación 3D de Cu(111) con adátomo, MACE.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "mlip_expo_web_02_dinamica_cu111_3d",
+    "modulo": "mlip",
+    "tipo": "video",
+    "variantes": [
+      "video/mlip_expo_web_02_dinamica_cu111_3d.mp4"
+    ],
+    "ancho": null,
+    "alto": null,
+    "descripcion": "Video 3D de dinámica corta (~2,5 ps, 300 K) de Cu(111) en vacío.",
+    "cifras_clave": "300 K; 2,5 ps",
+    "alt_sugerido": "Dinámica corta de Cu(111), 2,5 ps a 300 K, en vacío.",
+    "pie_sugerido": "Dinámica corta de Cu(111), 2,5 ps a 300 K, en vacío.",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "mlip_seminario_relajacion_cu111",
+    "modulo": "mlip",
+    "tipo": "video",
+    "variantes": [
+      "video/mlip_seminario_relajacion_cu111.mp4"
+    ],
+    "ancho": null,
+    "alto": null,
+    "descripcion": "Video (versión seminario) de la relajación Cu(111).",
+    "cifras_clave": "",
+    "alt_sugerido": "Versión del seminario de la relajación de Cu(111).",
+    "pie_sugerido": "Versión del seminario de la relajación de Cu(111).",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "mlip_seminario_termico_cu111",
+    "modulo": "mlip",
+    "tipo": "video",
+    "variantes": [
+      "video/mlip_seminario_termico_cu111.mp4"
+    ],
+    "ancho": null,
+    "alto": null,
+    "descripcion": "Video (versión seminario) de la dinámica térmica Cu(111).",
+    "cifras_clave": "",
+    "alt_sugerido": "Versión del seminario de la dinámica térmica de Cu(111).",
+    "pie_sugerido": "Versión del seminario de la dinámica térmica de Cu(111).",
+    "credito": "Nano2Predict",
+    "licencia": "Propia del equipo (Nano2Predict)"
+  },
+  {
+    "archivo_base": "general_portada",
+    "modulo": "general",
+    "tipo": "imagen",
+    "variantes": [
+      "img/general/portada-800.webp",
+      "img/general/portada.png"
+    ],
+    "ancho": 804,
+    "alto": 804,
+    "descripcion": "Mosaico de portada con cuatro micrografías TEM segmentadas.",
+    "cifras_clave": "",
+    "alt_sugerido": "Mosaico de cuatro micrografías TEM con instancias coloreadas.",
+    "pie_sugerido": "Micrografías TEM con las instancias que separa el segmentador SAM.",
+    "credito": "Recortes de Nour et al. 2023 (PMC10545585, doi:10.1007/s13346-023-01353-4), Martinez de la Torre et al. 2023 (PMC10233837, doi:10.1021/acsomega.3c00892), Vilamová et al. 2019 (PMC6820770, doi:10.1038/s41598-019-51642-7) y Hudecki et al. 2017 (PMC5738967, doi:10.7717/peerj.4125), CC BY 4.0; superposición de máscaras: Nano2Predict",
+    "licencia": "Micrografías CC BY 4.0 de sus artículos, modificadas (recorte, mosaico y máscaras de color). https://creativecommons.org/licenses/by/4.0/"
+  }
+]

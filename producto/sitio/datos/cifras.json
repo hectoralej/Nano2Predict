@@ -1,0 +1,1213 @@
+{
+  "tesis_rf_aleatoria": {
+    "valor": "0,67",
+    "num": 0.67,
+    "unidad": "R²",
+    "contexto": "RF de ecotoxicidad (piloto NanoTox); partición aleatoria (optimista)",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Transversal"
+  },
+  "tesis_rf_articulo": {
+    "valor": "0,37",
+    "num": 0.37,
+    "unidad": "R²",
+    "contexto": "RF de ecotoxicidad (piloto NanoTox); partición por artículos reservados (realista)",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Transversal"
+  },
+  "tesis_furxhi_filas": {
+    "valor": "2,88",
+    "num": 2.88,
+    "unidad": "error",
+    "contexto": "Cometa en TiO₂ (reconstrucción de Furxhi); división por filas (optimista)",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Transversal"
+  },
+  "tesis_furxhi_publicacion": {
+    "valor": "8,51",
+    "num": 8.51,
+    "unidad": "error",
+    "contexto": "Cometa en TiO₂ (reconstrucción de Furxhi); división por publicación (realista)",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Transversal"
+  },
+  "tesis_c07_nffa": {
+    "valor": "0,937",
+    "num": 0.937,
+    "unidad": "F1 macro",
+    "contexto": "Clasificador morfológico 07; prueba NFFA-SEM, 10 clases, n=4.227 imágenes, etiquetas humanas",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Transversal"
+  },
+  "tesis_c07_tem": {
+    "valor": "0,186",
+    "num": 0.186,
+    "unidad": "F1 macro",
+    "contexto": "Clasificador 07, transferencia directa (brazo a, NFFA solo) a recortes propios TEM; 519 paneles, 223 artículos",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Transversal"
+  },
+  "tesis_c07_sem": {
+    "valor": "0,306",
+    "num": 0.306,
+    "unidad": "F1 macro",
+    "contexto": "Clasificador 07, transferencia directa (brazo a, NFFA solo) a recortes propios SEM; 419 paneles, 156 artículos",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Transversal"
+  },
+  "tesis_mtt_formula_articulos": {
+    "valor": "11,65",
+    "num": 11.65,
+    "unidad": "MAE (puntos de viabilidad %)",
+    "contexto": "MTT 24 h, Extra Trees con fórmula; 3 artículos inéditos (6 curvas, 47 dosis)",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Transversal"
+  },
+  "tesis_mtt_formula_composiciones": {
+    "valor": "23,27",
+    "num": 23.27,
+    "unidad": "MAE (puntos de viabilidad %)",
+    "contexto": "MTT 24 h, Extra Trees con fórmula; composiciones reservadas (la fórmula empeora frente a identidad)",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Transversal"
+  },
+  "tesis_mtt_identidad_composiciones": {
+    "valor": "20,21",
+    "num": 20.21,
+    "unidad": "MAE (puntos de viabilidad %)",
+    "contexto": "MTT 24 h, Extra Trees con identidad; composiciones reservadas",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Transversal"
+  },
+  "base_corpus_articulos": {
+    "valor": "945",
+    "num": 945.0,
+    "unidad": "artículos",
+    "contexto": "Corpus de técnicas inorgánicas (mapa de co-ocurrencia)",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_corpus_tecnicas": {
+    "valor": "42",
+    "num": 42.0,
+    "unidad": "técnicas",
+    "contexto": "Corpus de técnicas inorgánicas (mapa de co-ocurrencia)",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_materiales_piloto_v1": {
+    "valor": "703",
+    "num": 703.0,
+    "unidad": "entradas material × polimorfo",
+    "contexto": "Base de materiales piloto, versión inicial (fase B), antes de la auditoría O3",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_materiales_entradas": {
+    "valor": "694",
+    "num": 694.0,
+    "unidad": "entradas material × polimorfo",
+    "contexto": "Base de materiales tras la adjudicación O3",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_materiales_eliminadas": {
+    "valor": "9",
+    "num": 9.0,
+    "unidad": "entradas",
+    "contexto": "Fases no (meta)estables eliminadas en la adjudicación O3",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_materiales_columnas_trazadas": {
+    "valor": "202",
+    "num": 202.0,
+    "unidad": "columnas",
+    "contexto": "Columnas trazadas (trazabilidad v1)",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_materiales_fuentes": {
+    "valor": "56",
+    "num": 56.0,
+    "unidad": "fuentes",
+    "contexto": "Fuentes de descriptores trazadas en la base de materiales",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_mlip_entradas_tabla": {
+    "valor": "687",
+    "num": 687.0,
+    "unidad": "entradas",
+    "contexto": "Corrida MLIP 03: entradas de las 694 que llegaron a la tabla",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_mlip_gaps_calculados": {
+    "valor": "266",
+    "num": 266.0,
+    "unidad": "gaps",
+    "contexto": "Corrida MLIP 03: gaps calculados (de 687)",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_mlip_gaps_estimados": {
+    "valor": "421",
+    "num": 421.0,
+    "unidad": "gaps",
+    "contexto": "Corrida MLIP 03: gaps estimados (de 687)",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_mlip_g1_coincidencias": {
+    "valor": "659/687",
+    "num": null,
+    "unidad": "coincidencias",
+    "contexto": "Corrida MLIP 03, puerta G1 fallida: coincidencias observadas",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_mlip_g1_requeridas": {
+    "valor": "674",
+    "num": 674.0,
+    "unidad": "coincidencias",
+    "contexto": "Corrida MLIP 03, puerta G1: coincidencias requeridas",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_tox_filas": {
+    "valor": "28.607",
+    "num": 28607.0,
+    "unidad": "filas (formato largo)",
+    "contexto": "Base integrada de toxicidad, copia v3; todas en estado simulacion_sin_aprobacion (copia de trabajo)",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_tox_elegibles": {
+    "valor": "14.607",
+    "num": 14607.0,
+    "unidad": "filas",
+    "contexto": "Base de toxicidad: filas elegibles por el filtro base",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_tox_viabilidad_filas": {
+    "valor": "13.078",
+    "num": 13078.0,
+    "unidad": "filas",
+    "contexto": "Base de toxicidad, hoja Viabilidad_in_vitro",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_tox_viabilidad_elegibles": {
+    "valor": "8.224",
+    "num": 8224.0,
+    "unidad": "filas elegibles",
+    "contexto": "Base de toxicidad, hoja Viabilidad_in_vitro",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_tox_ecotox_filas": {
+    "valor": "3.846",
+    "num": 3846.0,
+    "unidad": "filas",
+    "contexto": "Base de toxicidad, hoja Ecotox_aguda",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_tox_ecotox_elegibles": {
+    "valor": "2.617",
+    "num": 2617.0,
+    "unidad": "filas elegibles",
+    "contexto": "Base de toxicidad, hoja Ecotox_aguda",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_tox_genotox_filas": {
+    "valor": "1.875",
+    "num": 1875.0,
+    "unidad": "filas",
+    "contexto": "Base de toxicidad, hoja Genotoxicidad",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_tox_genotox_elegibles": {
+    "valor": "1.708",
+    "num": 1708.0,
+    "unidad": "filas elegibles",
+    "contexto": "Base de toxicidad, hoja Genotoxicidad",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_tox_otros_filas": {
+    "valor": "9.808",
+    "num": 9808.0,
+    "unidad": "filas",
+    "contexto": "Base de toxicidad, hoja Otros",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_tox_otros_elegibles": {
+    "valor": "2.058",
+    "num": 2058.0,
+    "unidad": "filas elegibles",
+    "contexto": "Base de toxicidad, hoja Otros",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_tox_claves_procedencia": {
+    "valor": "905",
+    "num": 905.0,
+    "unidad": "claves de procedencia",
+    "contexto": "Base de toxicidad; no equivale a 905 artículos independientes",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_tox_contexto_mtt_completo": {
+    "valor": "58",
+    "num": 58.0,
+    "unidad": "filas",
+    "contexto": "Base de toxicidad: filas con medio, suero y control MTT completos (de 28.607)",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_tox_contexto_toc": {
+    "valor": "11",
+    "num": 11.0,
+    "unidad": "filas",
+    "contexto": "Base de toxicidad, Ecotox: filas con base de dosis y TOC (contexto escaso)",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_auditoria_entradas": {
+    "valor": "4.708",
+    "num": 4708.0,
+    "unidad": "entradas",
+    "contexto": "Auditoría de la expansión NanoTox: entradas cotejadas",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_auditoria_campos": {
+    "valor": "222.804",
+    "num": 222804.0,
+    "unidad": "campos",
+    "contexto": "Auditoría de la expansión NanoTox: campos cotejados",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_tabular_filas": {
+    "valor": "2.749",
+    "num": 2749.0,
+    "unidad": "filas",
+    "contexto": "Tabular de tamaño, ronda 2: filas válidas",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_tabular_articulos": {
+    "valor": "1.080",
+    "num": 1080.0,
+    "unidad": "artículos",
+    "contexto": "Tabular de tamaño, ronda 2: artículos de origen",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "tesis_rf_tabular_r2": {
+    "valor": "0,285",
+    "num": 0.285,
+    "unidad": "R²",
+    "contexto": "RF con formulación, zeta y PDI sobre el tabular de tamaño (ronda 2); IC 95 % [0,226; 0,344]",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_figuras_clasificadas": {
+    "valor": "1.800",
+    "num": 1800.0,
+    "unidad": "figuras",
+    "contexto": "Clasificación de figuras: figuras clasificadas",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "base_figuras_documentadas": {
+    "valor": "2.066",
+    "num": 2066.0,
+    "unidad": "figuras",
+    "contexto": "Clasificación de figuras: figuras documentadas",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+  },
+  "c07_cabeza_parametros": {
+    "valor": "10.759",
+    "num": 10759.0,
+    "unidad": "parámetros",
+    "contexto": "Clasificador 07: cabeza entrenable (DINOv2 ViT-B/14 congelado + regresión logística)",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión c07"
+  },
+  "c07_entreno_paneles": {
+    "valor": "1.058",
+    "num": 1058.0,
+    "unidad": "paneles",
+    "contexto": "Clasificador 07, entrenamiento del brazo b (sin NFFA)",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión c07"
+  },
+  "c07_entreno_articulos": {
+    "valor": "351",
+    "num": 351.0,
+    "unidad": "artículos",
+    "contexto": "Clasificador 07, entrenamiento del brazo b",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión c07"
+  },
+  "c07_corte81_paneles": {
+    "valor": "1.261",
+    "num": 1261.0,
+    "unidad": "paneles",
+    "contexto": "Clasificador 07, corte 81 reanotado con esquema NFFA",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión c07"
+  },
+  "c07_corte81_articulos": {
+    "valor": "379",
+    "num": 379.0,
+    "unidad": "artículos",
+    "contexto": "Clasificador 07, corte 81 reanotado con esquema NFFA",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión c07"
+  },
+  "c07_nffa_exactitud": {
+    "valor": "0,948",
+    "num": 0.948,
+    "unidad": "exactitud",
+    "contexto": "Prueba NFFA-SEM (etiquetas humanas), 10 clases, n=4.227 imágenes",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión c07"
+  },
+  "c07_nffa_f1": {
+    "valor": "0,937",
+    "num": 0.937,
+    "unidad": "F1 macro",
+    "contexto": "Prueba NFFA-SEM (etiquetas humanas), 10 clases, n=4.227 imágenes",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión c07"
+  },
+  "c07_nffa_imagenes": {
+    "valor": "4.227",
+    "num": 4227.0,
+    "unidad": "imágenes",
+    "contexto": "Prueba NFFA-SEM (etiquetas humanas), 10 clases",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión c07"
+  },
+  "c07_f1_tem": {
+    "valor": "0,369",
+    "num": 0.369,
+    "unidad": "F1 macro",
+    "contexto": "Brazo b (recortes propios, pliegues 5×3 por artículo), TEM: 519 paneles, 223 artículos; IC 95 % [0,265; 0,429]",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión c07"
+  },
+  "c07_f1_sem": {
+    "valor": "0,619",
+    "num": 0.619,
+    "unidad": "F1 macro",
+    "contexto": "Brazo b, SEM: 419 paneles, 156 artículos; IC 95 % [0,500; 0,686]",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión c07"
+  },
+  "c07_f1_todas": {
+    "valor": "0,424",
+    "num": 0.424,
+    "unidad": "F1 macro",
+    "contexto": "Brazo b, todas las modalidades: 1.058 paneles, 351 artículos; IC 95 % [0,352; 0,477]",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión c07"
+  },
+  "c07_exactitud": {
+    "valor": "0,744",
+    "num": 0.744,
+    "unidad": "exactitud",
+    "contexto": "Brazo b, todas las modalidades: 1.058 paneles, 351 artículos",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión c07"
+  },
+  "c07_dif_b_a_tem": {
+    "valor": "+0,183",
+    "num": 0.183,
+    "unidad": "diferencia de F1 macro",
+    "contexto": "b − a en TEM (propios frente a NFFA solo); IC 95 % [0,103; 0,248]",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión c07"
+  },
+  "c07_dif_c_b_tem": {
+    "valor": "−0,015",
+    "num": -0.015,
+    "unidad": "diferencia de F1 macro",
+    "contexto": "c − b en TEM (NFFA + propios frente a propios): añadir NFFA no aporta",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión c07"
+  },
+  "c07_dif_e_b_tem": {
+    "valor": "−0,112",
+    "num": -0.112,
+    "unidad": "diferencia de F1 macro",
+    "contexto": "e − b en TEM (NFFA-DI + propios frente a propios); IC excluye 0",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión c07"
+  },
+  "c07_dif_e_b_sem": {
+    "valor": "−0,094",
+    "num": -0.094,
+    "unidad": "diferencia de F1 macro",
+    "contexto": "e − b en SEM (NFFA-DI + propios frente a propios); IC excluye 0",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión c07"
+  },
+  "c07_una_lectura_ia": {
+    "valor": "85 %",
+    "num": null,
+    "unidad": "porcentaje de etiquetas",
+    "contexto": "Recortes propios con una sola lectura de IA; métricas exploratorias",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión c07"
+  },
+  "sam_checkpoint_bytes": {
+    "valor": "375.042.383",
+    "num": 375042383.0,
+    "unidad": "bytes",
+    "contexto": "Checkpoint sam_vit_b_01ec64.pth (pesos originales de Meta; sin ajuste fino)",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión SAM"
+  },
+  "sam_piloto_paneles": {
+    "valor": "12",
+    "num": 12.0,
+    "unidad": "paneles",
+    "contexto": "Piloto de partículas; #1–#5 con máscaras de Carlos, ninguna con confirmación humana final",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión SAM"
+  },
+  "sam_fibra_paneles": {
+    "valor": "24",
+    "num": 24.0,
+    "unidad": "paneles",
+    "contexto": "Fibras: 24 paneles de 16 artículos (división 16/4/4 por artículo)",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión SAM"
+  },
+  "sam_fibra_articulos": {
+    "valor": "16",
+    "num": 16.0,
+    "unidad": "artículos",
+    "contexto": "Fibras: artículos del conjunto",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión SAM"
+  },
+  "sam_fibra_iou": {
+    "valor": "0,931",
+    "num": 0.931,
+    "unidad": "IoU",
+    "contexto": "Benchmark TEM, fibra aislada (PMC6820770): mejor IoU; referencias provisionales, umbral IoU ≥ 0,50",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión SAM"
+  },
+  "sam_fibra_f1": {
+    "valor": "0,50",
+    "num": 0.5,
+    "unidad": "F1",
+    "contexto": "Benchmark TEM, fibra aislada (PMC6820770), IoU ≥ 0,50; 2 paneles en el benchmark",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión SAM"
+  },
+  "sam_fibra_conteo": {
+    "valor": "1 TP / 2 FP / 0 FN",
+    "num": null,
+    "unidad": "conteo",
+    "contexto": "Benchmark TEM, fibra aislada (PMC6820770), IoU ≥ 0,50",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión SAM"
+  },
+  "sam_nanocables_f1": {
+    "valor": "0,00",
+    "num": 0.0,
+    "unidad": "F1",
+    "contexto": "Benchmark TEM, cuatro nanocables en contacto (PMC10233837): el fallo observable es la omisión",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión SAM"
+  },
+  "sam_nanocables_conteo": {
+    "valor": "0 TP / 5 FP / 4 FN",
+    "num": null,
+    "unidad": "conteo",
+    "contexto": "Benchmark TEM, cuatro nanocables en contacto (PMC10233837), IoU ≥ 0,50",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión SAM"
+  },
+  "sam_fibra_mascaras_provisionales": {
+    "valor": "4",
+    "num": 4.0,
+    "unidad": "máscaras",
+    "contexto": "Fibras: máscaras provisionales",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión SAM"
+  },
+  "sam_fibra_mascaras_pendientes": {
+    "valor": "20",
+    "num": 20.0,
+    "unidad": "máscaras",
+    "contexto": "Fibras: máscaras pendientes",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión SAM"
+  },
+  "extra_onnx_exactitud": {
+    "valor": "0,561",
+    "num": 0.561,
+    "unidad": "exactitud",
+    "contexto": "ONNX del Atlas, tipo de portador (secundario); referencia mayoritaria 0,442",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión extra"
+  },
+  "extra_onnx_f1_macro": {
+    "valor": "0,521",
+    "num": 0.521,
+    "unidad": "F1 macro",
+    "contexto": "ONNX del Atlas, tipo de portador (secundario)",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión extra"
+  },
+  "extra_onnx_referencia_mayoritaria": {
+    "valor": "0,442",
+    "num": 0.442,
+    "unidad": "exactitud",
+    "contexto": "Referencia mayoritaria del tipo de portador",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión extra"
+  },
+  "extra_onnx_paridad_media": {
+    "valor": "0,0051",
+    "num": 0.0051,
+    "unidad": "diferencia absoluta media",
+    "contexto": "Paridad ONNX frente al original, 20 ejemplos",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión extra"
+  },
+  "extra_onnx_paridad_max": {
+    "valor": "0,0219",
+    "num": 0.0219,
+    "unidad": "diferencia absoluta máxima",
+    "contexto": "Paridad ONNX frente al original, 20 ejemplos",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión extra"
+  },
+  "extra_onnx_svm_f1": {
+    "valor": "0,462",
+    "num": 0.462,
+    "unidad": "F1",
+    "contexto": "Estudio inicial de tipo de portador: SVM",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión extra"
+  },
+  "extra_onnx_rf_f1": {
+    "valor": "0,445",
+    "num": 0.445,
+    "unidad": "F1",
+    "contexto": "Estudio inicial de tipo de portador: RF",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión extra"
+  },
+  "mlip_cu111_orb": {
+    "valor": "1,372",
+    "num": 1.372,
+    "unidad": "J/m²",
+    "contexto": "Energía superficial γ del Cu(111), potencial ORB",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · MLIP"
+  },
+  "mlip_cu100_orb": {
+    "valor": "1,559",
+    "num": 1.559,
+    "unidad": "J/m²",
+    "contexto": "Energía superficial γ del Cu(100), potencial ORB",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · MLIP"
+  },
+  "mlip_cu110_orb": {
+    "valor": "1,612",
+    "num": 1.612,
+    "unidad": "J/m²",
+    "contexto": "Energía superficial γ del Cu(110), potencial ORB",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · MLIP"
+  },
+  "mlip_cu111_mace": {
+    "valor": "1,229",
+    "num": 1.229,
+    "unidad": "J/m²",
+    "contexto": "Energía superficial γ del Cu(111), potencial MACE",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · MLIP"
+  },
+  "mlip_cu100_mace": {
+    "valor": "1,418",
+    "num": 1.418,
+    "unidad": "J/m²",
+    "contexto": "Energía superficial γ del Cu(100), potencial MACE",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · MLIP"
+  },
+  "mlip_cu110_mace": {
+    "valor": "1,514",
+    "num": 1.514,
+    "unidad": "J/m²",
+    "contexto": "Energía superficial γ del Cu(110), potencial MACE",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · MLIP"
+  },
+  "mlip_cu_losa_atomos": {
+    "valor": "144",
+    "num": 144.0,
+    "unidad": "átomos",
+    "contexto": "Losa Cu(111) de 144 átomos (145 con el adátomo)",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · MLIP"
+  },
+  "mlip_cu_losa_atomos_adatomo": {
+    "valor": "145",
+    "num": 145.0,
+    "unidad": "átomos",
+    "contexto": "Losa Cu(111) con adátomo",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · MLIP"
+  },
+  "mlip_fuerza_final_a": {
+    "valor": "0,0226",
+    "num": 0.0226,
+    "unidad": "eV/Å",
+    "contexto": "Losa Cu(111), fuerza final; bajo el umbral de 0,025",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · MLIP"
+  },
+  "mlip_fuerza_final_b": {
+    "valor": "0,0180",
+    "num": 0.018,
+    "unidad": "eV/Å",
+    "contexto": "Losa Cu(111), fuerza final; bajo el umbral de 0,025",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · MLIP"
+  },
+  "mlip_umbral_fuerza": {
+    "valor": "0,025",
+    "num": 0.025,
+    "unidad": "eV/Å",
+    "contexto": "Umbral de fuerzas de la relajación de la losa Cu(111)",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · MLIP"
+  },
+  "mlip_langevin_ps": {
+    "valor": "2,5",
+    "num": 2.5,
+    "unidad": "ps",
+    "contexto": "Dinámica Langevin de la losa Cu(111)",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · MLIP"
+  },
+  "mlip_langevin_temp_k": {
+    "valor": "300",
+    "num": 300.0,
+    "unidad": "K",
+    "contexto": "Dinámica Langevin de la losa Cu(111), temperatura de consigna",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · MLIP"
+  },
+  "mlip_langevin_media_k": {
+    "valor": "284,6",
+    "num": 284.6,
+    "unidad": "K",
+    "contexto": "Dinámica Langevin de la losa Cu(111), media observada",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · MLIP"
+  },
+  "mlip_prioritarias": {
+    "valor": "44",
+    "num": 44.0,
+    "unidad": "entradas",
+    "contexto": "Entradas prioritarias de toxicidad con cobertura MLIP",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · MLIP"
+  },
+  "mlip_prioritarias_gap_volumen": {
+    "valor": "42",
+    "num": 42.0,
+    "unidad": "entradas",
+    "contexto": "Entradas prioritarias con gap y volumen",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · MLIP"
+  },
+  "mlip_prioritarias_gamma": {
+    "valor": "31",
+    "num": 31.0,
+    "unidad": "entradas",
+    "contexto": "Entradas prioritarias con γ",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · MLIP"
+  },
+  "mlip_prioritarias_wulff": {
+    "valor": "23",
+    "num": 23.0,
+    "unidad": "construcciones",
+    "contexto": "Construcciones de Wulff con ambos potenciales",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · MLIP"
+  },
+  "mlip_convergencia_piloto": {
+    "valor": "39/40",
+    "num": null,
+    "unidad": "caras",
+    "contexto": "Piloto de caras: caras convergidas",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · MLIP"
+  },
+  "mlip_au_vs_tran": {
+    "valor": "17 %",
+    "num": null,
+    "unidad": "diferencia relativa",
+    "contexto": "Au queda por debajo de la referencia de Tran",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · MLIP"
+  },
+  "mlip_discrepancias_orb_mace": {
+    "valor": "Ni, Cr, W y NiO",
+    "num": null,
+    "unidad": "materiales",
+    "contexto": "ORB y MACE discrepan en estos materiales",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · MLIP"
+  },
+  "mlip_alignn_falla": {
+    "valor": "óxidos de transición",
+    "num": null,
+    "unidad": "clase de materiales",
+    "contexto": "ALIGNN falla en estos materiales",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · MLIP"
+  },
+  "tox_mtt_mediana": {
+    "valor": "17,72",
+    "num": 17.72,
+    "unidad": "puntos de viabilidad %",
+    "contexto": "MTT 24 h, mediana de referencia; 3 artículos inéditos (6 curvas, 47 dosis)",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "tox_mtt_extra_identidad": {
+    "valor": "13,21",
+    "num": 13.21,
+    "unidad": "puntos de viabilidad %",
+    "contexto": "MTT 24 h, Extra Trees con identidad; 3 artículos inéditos",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "tox_mtt_reserva_identidad": {
+    "valor": "10,71",
+    "num": 10.71,
+    "unidad": "puntos de viabilidad %",
+    "contexto": "MTT 24 h, reserva doble: identidad",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "tox_mtt_reserva_formula": {
+    "valor": "11,21",
+    "num": 11.21,
+    "unidad": "puntos de viabilidad %",
+    "contexto": "MTT 24 h, reserva doble: fórmula",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "tox_mtt_delta_formula_articulos": {
+    "valor": "−1,56",
+    "num": -1.56,
+    "unidad": "puntos",
+    "contexto": "Fórmula frente a identidad en 3 artículos inéditos; IC 95 % [−4,25; −0,10]",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "tox_mtt_delta_formula_composicion": {
+    "valor": "+3,06",
+    "num": 3.06,
+    "unidad": "puntos",
+    "contexto": "Composición nueva (83 grupos, 8 composiciones); IC 95 % [+0,89; +5,23]: la fórmula empeora",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "tox_mtt_base_mae": {
+    "valor": "17,34",
+    "num": 17.34,
+    "unidad": "puntos de viabilidad %",
+    "contexto": "MTT con protocolo, 3 artículos: MAE de la base",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "tox_mtt_protocolo_mae": {
+    "valor": "18,10",
+    "num": 18.1,
+    "unidad": "puntos de viabilidad %",
+    "contexto": "MTT con protocolo, 3 artículos: MAE con protocolo",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "tox_mtt_protocolo_delta": {
+    "valor": "+0,77",
+    "num": 0.77,
+    "unidad": "puntos",
+    "contexto": "MTT con protocolo: cambio de MAE (3 artículos); no es el ajuste que dio 11,65",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "tox_mtt_protocolo_delta_completo": {
+    "valor": "+1,15",
+    "num": 1.15,
+    "unidad": "puntos",
+    "contexto": "MTT con protocolo completo: cambio de MAE",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "tox_alignn_hse_n": {
+    "valor": "63",
+    "num": 63.0,
+    "unidad": "muestras",
+    "contexto": "ALIGNN frente a HSE06",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "tox_alignn_hse_rmse": {
+    "valor": "1,18",
+    "num": 1.18,
+    "unidad": "eV",
+    "contexto": "ALIGNN frente a HSE06 (RMSE)",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "tox_pourbaix_referencia": {
+    "valor": "264/694",
+    "num": null,
+    "unidad": "entradas",
+    "contexto": "Pourbaix: entradas con referencia calculada",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "tox_pourbaix_oxidacion": {
+    "valor": "+0,203",
+    "num": 0.203,
+    "unidad": "diferencia",
+    "contexto": "Pourbaix: el exceso solo empeora frente a oxidación",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "tox_pourbaix_delta_ecotox": {
+    "valor": "−0,017",
+    "num": -0.017,
+    "unidad": "nats",
+    "contexto": "Pourbaix frente a oxidación en Ecotox; IC 95 % [−0,046; +0,014]; no se promueve",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "tox_d70_series": {
+    "valor": "1.093",
+    "num": 1093.0,
+    "unidad": "series",
+    "contexto": "D70: series (486 valores puntuales, 534 límites inferiores, 73 superiores)",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "tox_d70_sin_fase_admisible": {
+    "valor": "0 de 1.093",
+    "num": null,
+    "unidad": "series",
+    "contexto": "D70 en Kabré: series con fase admisible; no se pudo evaluar",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "tox_d70_auc": {
+    "valor": "0,661",
+    "num": 0.661,
+    "unidad": "AUC",
+    "contexto": "D70 > 100 mg/L; 412 series; IC 95 % [0,451; 0,825]",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "tox_a54_bulk_delta": {
+    "valor": "−0,010",
+    "num": -0.01,
+    "unidad": "nats",
+    "contexto": "A54 frente a bulk; IC 95 % [−0,114; +0,130]",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "tox_ecotox_potencias": {
+    "valor": "2.104",
+    "num": 2104.0,
+    "unidad": "potencias",
+    "contexto": "Ecotox global, 51 composiciones",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "tox_daphnia_potencias": {
+    "valor": "239",
+    "num": 239.0,
+    "unidad": "potencias",
+    "contexto": "Daphnia magna 48 h: 66 grupos y 17 composiciones",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "tox_daphnia_oxidacion": {
+    "valor": "0,962",
+    "num": 0.962,
+    "unidad": "log₁₀ mg/L",
+    "contexto": "Daphnia magna 48 h: oxidación",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "tox_daphnia_oxidacion_formula": {
+    "valor": "0,909",
+    "num": 0.909,
+    "unidad": "log₁₀ mg/L",
+    "contexto": "Daphnia magna 48 h: oxidación + fórmula",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "tox_daphnia_delta": {
+    "valor": "−0,053",
+    "num": -0.053,
+    "unidad": "log₁₀ mg/L",
+    "contexto": "Daphnia magna 48 h: oxidación → oxidación + fórmula; IC 95 % [−0,150; +0,047]",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "tox_genotox_rf": {
+    "valor": "7,97",
+    "num": 7.97,
+    "unidad": "puntos",
+    "contexto": "Cometa en TiO₂: RF (publicaciones reservadas) frente a mediana 7,18",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "tox_genotox_mediana": {
+    "valor": "7,18",
+    "num": 7.18,
+    "unidad": "puntos",
+    "contexto": "Cometa en TiO₂: mediana de referencia (publicaciones reservadas)",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "tox_genotox_protocolo_mediana": {
+    "valor": "9,74",
+    "num": 9.74,
+    "unidad": "puntos",
+    "contexto": "Cometa en TiO₂, protocolo cotejado: mediana del modelo",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "tox_genotox_protocolo_candidato": {
+    "valor": "12,46",
+    "num": 12.46,
+    "unidad": "puntos",
+    "contexto": "Cometa en TiO₂, protocolo cotejado: candidato",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "tox_gap_volumen_delta": {
+    "valor": "+0,037",
+    "num": 0.037,
+    "unidad": "nats",
+    "contexto": "Ecotox: gap + volumen frente a oxidación; IC 95 % [−0,007; +0,089]",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "tox_gamma_wulff_delta": {
+    "valor": "−0,366",
+    "num": -0.366,
+    "unidad": "nats",
+    "contexto": "γ Wulff: 165 series de 7 composiciones (TiO₂ aporta 116); IC 95 % [−1,546; +0,419]; cambia de signo al retirar Al₂O₃",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "sam_piloto_regiones_sam": {
+    "valor": "1.187",
+    "num": 1187.0,
+    "unidad": "regiones",
+    "contexto": "Piloto de partículas (12 paneles): propuestas de SAM",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Segmentación"
+  },
+  "sam_piloto_objetos_fiji": {
+    "valor": "588",
+    "num": 588.0,
+    "unidad": "objetos",
+    "contexto": "Piloto de partículas (12 paneles): objetos de Fiji",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Segmentación"
+  },
+  "sam_piloto_instancias": {
+    "valor": "475",
+    "num": 475.0,
+    "unidad": "instancias",
+    "contexto": "Piloto de partículas: instancias al cierre",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Segmentación"
+  },
+  "c07_openblas_mal": {
+    "valor": "0,56",
+    "num": 0.56,
+    "unidad": "exactitud",
+    "contexto": "Kabré, OpenBLAS 0.3.20 multiplicando mal matrices en el nodo GPU",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión c07"
+  },
+  "c07_openblas_ok": {
+    "valor": "0,94",
+    "num": 0.94,
+    "unidad": "exactitud",
+    "contexto": "Tras fijar OPENBLAS_CORETYPE=Haswell",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión c07"
+  },
+  "tox_daphnia_agua_delta": {
+    "valor": "+0,032",
+    "num": 0.032,
+    "unidad": "log₁₀ mg/L",
+    "contexto": "Daphnia magna 48 h: añadir química del agua; IC 95 % [−0,055; +0,117]",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Toxicología"
+  },
+  "base_np_articulos_alcance": {
+    "valor": "2.025",
+    "num": 2025.0,
+    "unidad": "artículos",
+    "contexto": "Corpus de nanoportadores (base v0.1) en alcance; distinto del corpus inorgánico de 945",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base"
+  },
+  "base_np_articulos_leidos": {
+    "valor": "1.824",
+    "num": 1824.0,
+    "unidad": "artículos",
+    "contexto": "Corpus de nanoportadores: leídos",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base"
+  },
+  "base_np_articulos_evidencia": {
+    "valor": "1.707",
+    "num": 1707.0,
+    "unidad": "artículos",
+    "contexto": "Corpus de nanoportadores: con evidencia",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base"
+  },
+  "mlip_caras_candidatas_dft": {
+    "valor": "39",
+    "num": 39.0,
+    "unidad": "caras",
+    "contexto": "Candidatas a verificación DFT; no son cálculos DFT terminados",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · MLIP"
+  },
+  "c07_dimensiones_rasgo": {
+    "valor": "1.536",
+    "num": 1536.0,
+    "unidad": "dimensiones",
+    "contexto": "Rasgo por imagen: [CLS ; media de 256 parches]",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Visión c07"
+  },
+  "base_tox_nc_filas": {
+    "valor": "98",
+    "num": 98.0,
+    "unidad": "filas",
+    "contexto": "Base de toxicidad, copia v3: filas con cláusula no comercial (95 CC BY-NC-SA y 3 de artículos NC o NC-ND)",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Licencias"
+  },
+  "base_tox_nc_elegibles": {
+    "valor": "84",
+    "num": 84.0,
+    "unidad": "filas",
+    "contexto": "Filas CC BY-NC-SA que pasan el filtro base (todas de ecotoxicidad); no cumplen la regla CC0/CC BY",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Licencias"
+  },
+  "tox_nc_series_ecotox": {
+    "valor": "20",
+    "num": 20.0,
+    "unidad": "series",
+    "contexto": "Series CC BY-NC-SA dentro de la cohorte histórica de ecotoxicidad de 2.104 series; pendiente recalcular sin ellas",
+    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Licencias"
+  },
+  "base_micro_figuras": {
+    "valor": "5.539",
+    "num": 5539.0,
+    "unidad": "figuras",
+    "contexto": "Base de microscopía: figuras clasificadas en el corte ampliado",
+    "fuente": "Artículo integrado (26-nov-2026), Tablas 1 y 2 y Resultados"
+  },
+  "base_micro_paneles": {
+    "valor": "8.108",
+    "num": 8108.0,
+    "unidad": "paneles",
+    "contexto": "Base de microscopía: paneles recortados de 1.702 figuras",
+    "fuente": "Artículo integrado (26-nov-2026), Tablas 1 y 2 y Resultados"
+  },
+  "base_micro_recortes_clase": {
+    "valor": "4.670",
+    "num": 4670.0,
+    "unidad": "micrografías",
+    "contexto": "Base de microscopía: recortes de micrografía con clase de nanomaterial",
+    "fuente": "Artículo integrado (26-nov-2026), Tablas 1 y 2 y Resultados"
+  },
+  "base_micro_pares_fuertes": {
+    "valor": "3.558",
+    "num": 3558.0,
+    "unidad": "recortes",
+    "contexto": "Recortes con un par imagen–espectro fuerte (relación documental, no identidad de lote)",
+    "fuente": "Artículo integrado (26-nov-2026), Tablas 1 y 2 y Resultados"
+  },
+  "base_micro_descriptores": {
+    "valor": "3.116",
+    "num": 3116.0,
+    "unidad": "filas",
+    "contexto": "Base de microscopía: filas de descriptores (tamaño, PDI, potencial zeta)",
+    "fuente": "Artículo integrado (26-nov-2026), Tablas 1 y 2 y Resultados"
+  },
+  "base_micro_espectros": {
+    "valor": "4.015",
+    "num": 4015.0,
+    "unidad": "filas",
+    "contexto": "Base de microscopía: filas de espectros",
+    "fuente": "Artículo integrado (26-nov-2026), Tablas 1 y 2 y Resultados"
+  },
+  "base_fuentes_tox": {
+    "valor": "74",
+    "num": 74.0,
+    "unidad": "fuentes",
+    "contexto": "Fuentes de la base de toxicidad: Zenodo 29, Dryad 6, eNanoMapper 3, Figshare 1, JRC 1 y literatura PMC 34",
+    "fuente": "Artículo integrado (26-nov-2026), Tablas 1 y 2 y Resultados"
+  },
+  "base_enlace_filas_descriptor": {
+    "valor": "20.769",
+    "num": 20769.0,
+    "unidad": "filas",
+    "contexto": "Filas de toxicidad con algún descriptor tras el cruce v1 (de 28.607)",
+    "fuente": "Artículo integrado (26-nov-2026), Tablas 1 y 2 y Resultados"
+  },
+  "base_enlace_vectores": {
+    "valor": "44",
+    "num": 44.0,
+    "unidad": "vectores",
+    "contexto": "Vectores de descriptores distintos detrás de esas filas",
+    "fuente": "Artículo integrado (26-nov-2026), Tablas 1 y 2 y Resultados"
+  },
+  "base_enlace_categoria_a": {
+    "valor": "1.430",
+    "num": 1430.0,
+    "unidad": "filas",
+    "contexto": "Filas con enlace de categoría A (confianza alta)",
+    "fuente": "Artículo integrado (26-nov-2026), Tablas 1 y 2 y Resultados"
+  },
+  "base_aud_confirmadas": {
+    "valor": "69",
+    "num": 69.0,
+    "unidad": "fuentes",
+    "contexto": "Fuentes de toxicidad con licencia confirmada por un registro externo (de 74)",
+    "fuente": "Auditoría de fuentes y citas, 27-nov-2026 (Crossref, DataCite, OpenAlex, Zenodo, Europe PMC)"
+  },
+  "base_aud_sin_confirmar": {
+    "valor": "4",
+    "num": 4.0,
+    "unidad": "fuentes",
+    "contexto": "Fuentes sin confirmación externa: tres volúmenes de eNanoMapper y el catálogo JRC",
+    "fuente": "Auditoría de fuentes y citas, 27-nov-2026 (Crossref, DataCite, OpenAlex, Zenodo, Europe PMC)"
+  },
+  "base_aud_cerradas": {
+    "valor": "0",
+    "num": 0.0,
+    "unidad": "fuentes",
+    "contexto": "Fuentes de toxicidad con acceso cerrado (de 74)",
+    "fuente": "Auditoría de fuentes y citas, 27-nov-2026 (Crossref, DataCite, OpenAlex, Zenodo, Europe PMC)"
+  },
+  "base_aud_doble": {
+    "valor": "1",
+    "num": 1.0,
+    "unidad": "fuente",
+    "contexto": "Fuente con licencia doble: Z10528308, depósito CC BY 4.0 y artículo asociado CC BY-NC 3.0",
+    "fuente": "Auditoría de fuentes y citas, 27-nov-2026 (Crossref, DataCite, OpenAlex, Zenodo, Europe PMC)"
+  },
+  "base_pred_publicaciones": {
+    "valor": "241",
+    "num": 241.0,
+    "unidad": "publicaciones",
+    "contexto": "Claves de publicación con las que se ajustó el predictor",
+    "fuente": "docs/ATRIBUCION_ENTRENAMIENTO.csv (licencias consultadas el 27-nov-2026)"
+  },
+  "base_pred_con_doi": {
+    "valor": "233",
+    "num": 233.0,
+    "unidad": "publicaciones",
+    "contexto": "Publicaciones del predictor con DOI identificado (de 241)",
+    "fuente": "docs/ATRIBUCION_ENTRENAMIENTO.csv (licencias consultadas el 27-nov-2026)"
+  },
+  "base_pred_cc_by": {
+    "valor": "47",
+    "num": 47.0,
+    "unidad": "publicaciones",
+    "contexto": "Publicaciones del predictor cuyo artículo es CC BY",
+    "fuente": "docs/ATRIBUCION_ENTRENAMIENTO.csv (licencias consultadas el 27-nov-2026)"
+  },
+  "base_pred_nc": {
+    "valor": "22",
+    "num": 22.0,
+    "unidad": "publicaciones",
+    "contexto": "Publicaciones del predictor cuyo artículo tiene cláusula NC: 11 BY-NC, 2 BY-NC-SA y 9 BY-NC-ND; los datos vienen de depósitos CC BY 4.0",
+    "fuente": "docs/ATRIBUCION_ENTRENAMIENTO.csv (licencias consultadas el 27-nov-2026)"
+  },
+  "base_pred_revisar": {
+    "valor": "12",
+    "num": 12.0,
+    "unidad": "publicaciones",
+    "contexto": "Publicaciones del predictor con otra licencia abierta por revisar",
+    "fuente": "docs/ATRIBUCION_ENTRENAMIENTO.csv (licencias consultadas el 27-nov-2026)"
+  },
+  "base_pred_no_det": {
+    "valor": "159",
+    "num": 159.0,
+    "unidad": "publicaciones",
+    "contexto": "Publicaciones del predictor con licencia de artículo no determinada por los registros consultados",
+    "fuente": "docs/ATRIBUCION_ENTRENAMIENTO.csv (licencias consultadas el 27-nov-2026)"
+  },
+  "base_cur_articulos": {
+    "valor": "181",
+    "num": 181.0,
+    "unidad": "artículos",
+    "contexto": "Corpus curado de nanoportadores: artículos con mediciones",
+    "fuente": "curation/measurements.csv (licencia consultada en Europe PMC, 27-nov-2026)"
+  },
+  "base_cur_by_articulos": {
+    "valor": "127",
+    "num": 127.0,
+    "unidad": "artículos",
+    "contexto": "Corpus curado: artículos CC BY",
+    "fuente": "curation/measurements.csv (licencia consultada en Europe PMC, 27-nov-2026)"
+  },
+  "base_cur_by_filas": {
+    "valor": "1.846",
+    "num": 1846.0,
+    "unidad": "mediciones",
+    "contexto": "Corpus curado: mediciones de artículos CC BY",
+    "fuente": "curation/measurements.csv (licencia consultada en Europe PMC, 27-nov-2026)"
+  },
+  "base_cur_bync_articulos": {
+    "valor": "32",
+    "num": 32.0,
+    "unidad": "artículos",
+    "contexto": "Corpus curado: artículos CC BY-NC",
+    "fuente": "curation/measurements.csv (licencia consultada en Europe PMC, 27-nov-2026)"
+  },
+  "base_cur_bync_filas": {
+    "valor": "435",
+    "num": 435.0,
+    "unidad": "mediciones",
+    "contexto": "Corpus curado: mediciones de artículos CC BY-NC",
+    "fuente": "curation/measurements.csv (licencia consultada en Europe PMC, 27-nov-2026)"
+  },
+  "base_cur_bynd_articulos": {
+    "valor": "22",
+    "num": 22.0,
+    "unidad": "artículos",
+    "contexto": "Corpus curado: artículos CC BY-NC-ND",
+    "fuente": "curation/measurements.csv (licencia consultada en Europe PMC, 27-nov-2026)"
+  },
+  "base_cur_bynd_filas": {
+    "valor": "307",
+    "num": 307.0,
+    "unidad": "mediciones",
+    "contexto": "Corpus curado: mediciones de artículos CC BY-NC-ND",
+    "fuente": "curation/measurements.csv (licencia consultada en Europe PMC, 27-nov-2026)"
+  },
+  "base_pred_bync": {
+    "valor": "11",
+    "num": 11.0,
+    "unidad": "publicaciones",
+    "contexto": "Publicaciones del predictor con artículo CC BY-NC",
+    "fuente": "docs/ATRIBUCION_ENTRENAMIENTO.csv (licencias consultadas el 27-nov-2026)"
+  },
+  "base_pred_bync_sa": {
+    "valor": "2",
+    "num": 2.0,
+    "unidad": "publicaciones",
+    "contexto": "Publicaciones del predictor con artículo CC BY-NC-SA",
+    "fuente": "docs/ATRIBUCION_ENTRENAMIENTO.csv (licencias consultadas el 27-nov-2026)"
+  },
+  "base_pred_bync_nd": {
+    "valor": "9",
+    "num": 9.0,
+    "unidad": "publicaciones",
+    "contexto": "Publicaciones del predictor con artículo CC BY-NC-ND",
+    "fuente": "docs/ATRIBUCION_ENTRENAMIENTO.csv (licencias consultadas el 27-nov-2026)"
+  }
+}

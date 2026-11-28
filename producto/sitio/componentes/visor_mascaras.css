@@ -1,0 +1,118 @@
+/* Visor de máscaras de segmentación (Nano2Predict). Prefijo .vm-
+   Los valores por defecto son neutros; sobrescribir las variables --vm-* para alinear con sistema.css. */
+.vm {
+  --vm-texto: #1d2733;
+  --vm-suave: #56606c;
+  --vm-fondo: #ffffff;
+  --vm-panel: #f4f6f8;
+  --vm-borde: #c5ccd4;
+  --vm-acento: #0a5c8a;
+  --vm-acento-texto: #ffffff;
+  --vm-aviso-fondo: #fff6df;
+  --vm-aviso-borde: #b98300;
+  --vm-aviso-texto: #4a3600;
+  --vm-foco: #b0003a;
+  color: var(--vm-texto);
+  font: inherit;
+  line-height: 1.45;
+  max-width: 100%;
+}
+.vm *, .vm *::before, .vm *::after { box-sizing: border-box; }
+.vm button, .vm select, .vm input { font: inherit; color: inherit; }
+
+.vm :focus-visible { outline: 3px solid var(--vm-foco); outline-offset: 2px; }
+
+.vm-solo-lectores {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* Avisos */
+.vm-avisos { display: grid; gap: .5rem; margin: 0 0 1rem; padding: 0; list-style: none; }
+.vm-aviso {
+  background: var(--vm-aviso-fondo); color: var(--vm-aviso-texto);
+  border-left: 4px solid var(--vm-aviso-borde); border-radius: 4px;
+  padding: .5rem .75rem; font-size: .9rem;
+}
+.vm-aviso strong { font-weight: 700; }
+
+/* Selector de casos */
+.vm-casos { display: flex; gap: .5rem; overflow-x: auto; padding: .25rem; margin: 0 0 1rem; list-style: none; }
+.vm-casos li { flex: 0 0 auto; }
+.vm-caso-btn {
+  display: grid; gap: .25rem; width: 8.5rem; padding: .35rem; text-align: left; cursor: pointer;
+  background: var(--vm-fondo); border: 2px solid var(--vm-borde); border-radius: 6px;
+}
+.vm-caso-btn[aria-pressed="true"] { border-color: var(--vm-acento); box-shadow: 0 0 0 1px var(--vm-acento); }
+.vm-caso-btn img { width: 100%; height: 5.5rem; object-fit: cover; border-radius: 3px; background: #222; display: block; }
+.vm-caso-btn span { font-size: var(--t-xs, .8125rem); line-height: 1.25; overflow-wrap: anywhere; }
+
+/* Cuerpo: escenario + panel */
+.vm-cuerpo { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(17rem, 1fr); gap: 1rem; align-items: start; }
+.vm-escenario { min-width: 0; }
+.vm-barra { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; margin: 0 0 .5rem; }
+.vm-barra label { display: inline-flex; align-items: center; gap: .4rem; font-size: .9rem; }
+.vm-barra input[type="range"] { width: 8rem; }
+
+.vm-btn {
+  display: inline-flex; align-items: center; gap: .35rem; min-height: 2.5rem; padding: .35rem .8rem;
+  background: var(--vm-fondo); border: 1.5px solid var(--vm-acento); color: var(--vm-acento);
+  border-radius: 6px; cursor: pointer; font-weight: 600; font-size: .9rem;
+}
+.vm-btn:hover { background: var(--vm-panel); }
+.vm-btn[aria-pressed="true"] { background: var(--vm-acento); color: var(--vm-acento-texto); }
+.vm-btn[disabled] { opacity: .5; cursor: not-allowed; }
+.vm-btn-primario { background: var(--vm-acento); color: var(--vm-acento-texto); }
+.vm-btn-primario:hover { background: var(--vm-acento); filter: brightness(1.1); }
+
+.vm-marco { position: relative; margin: 0 auto; background: #111; border-radius: 4px; line-height: 0; overflow: hidden; }
+.vm-marco img { display: block; width: 100%; height: auto; user-select: none; -webkit-user-drag: none; }
+.vm-lienzo { position: absolute; inset: 0; width: 100%; height: 100%; cursor: crosshair; touch-action: manipulation; }
+.vm-lienzo.vm-sobre-instancia { cursor: pointer; }
+.vm-pie-imagen { margin: .5rem 0 0; font-size: .8125rem; color: var(--vm-suave); }
+.vm-pie-imagen a { color: var(--vm-acento); }
+.vm-ayuda { font-size: .85rem; color: var(--vm-suave); margin: .5rem 0 0; }
+
+/* Panel lateral */
+.vm-panel { background: var(--vm-panel); border: 1px solid var(--vm-borde); border-radius: 8px; padding: .9rem; min-width: 0; }
+.vm-panel h3, .vm-panel h4 { margin: 0 0 .5rem; font-size: 1rem; }
+.vm-panel section + section { margin-top: 1rem; padding-top: .9rem; border-top: 1px solid var(--vm-borde); }
+.vm-estado-vivo {
+  min-height: 2.6em; margin: 0 0 .75rem; padding: .4rem .6rem; font-size: .9rem; font-weight: 600;
+  background: var(--vm-fondo); border: 1px solid var(--vm-borde); border-radius: 6px;
+}
+.vm-campo { display: grid; gap: .25rem; margin: 0 0 .6rem; font-size: .9rem; }
+.vm-campo select { min-height: 2.5rem; padding: .3rem .5rem; border: 1.5px solid var(--vm-borde); border-radius: 6px; background: var(--vm-fondo); width: 100%; }
+
+.vm-datos { display: grid; grid-template-columns: auto 1fr; gap: .2rem .75rem; margin: 0; font-size: .9rem; }
+.vm-datos dt { color: var(--vm-suave); }
+.vm-datos dd { margin: 0; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.vm-marca {
+  display: inline-block; padding: .05rem .45rem; border-radius: 999px; font-size: .8125rem; font-weight: 700;
+  background: var(--vm-aviso-fondo); color: var(--vm-aviso-texto); border: 1px solid var(--vm-aviso-borde);
+}
+.vm-nota { font-size: .82rem; color: var(--vm-suave); margin: .4rem 0 0; }
+
+.vm-acciones { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .6rem; }
+.vm-tabla { width: 100%; border-collapse: collapse; font-size: .88rem; font-variant-numeric: tabular-nums; }
+.vm-tabla th, .vm-tabla td { padding: .25rem .4rem; border-bottom: 1px solid var(--vm-borde); text-align: right; }
+.vm-tabla th:first-child, .vm-tabla td:first-child { text-align: left; }
+.vm-tabla caption { text-align: left; font-weight: 700; padding-bottom: .3rem; }
+.vm-histograma { width: 100%; height: auto; display: block; margin-top: .5rem; background: var(--vm-fondo); border: 1px solid var(--vm-borde); border-radius: 6px; }
+.vm-histograma .vm-barra-h { fill: var(--vm-acento); }
+.vm-histograma text { fill: var(--vm-texto); font-size: 10px; }
+.vm-histograma line { stroke: var(--vm-suave); stroke-width: 1; }
+.vm-vacio { color: var(--vm-suave); font-size: .9rem; }
+
+@media (max-width: 760px) {
+  .vm-cuerpo { grid-template-columns: minmax(0, 1fr); }
+  .vm-caso-btn { width: 7rem; }
+  .vm-barra input[type="range"] { width: 6rem; }
+  .vm-btn, .vm-campo select, .vm-barra input[type="range"] { min-height: 2.75rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vm * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}
+@media (forced-colors: active) {
+  .vm-caso-btn[aria-pressed="true"], .vm-btn[aria-pressed="true"] { outline: 3px solid Highlight; }
+}

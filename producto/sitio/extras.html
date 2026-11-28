@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es-CR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Extras · Nano2Predict</title>
+  <meta name="description" content="Enlaces a material anterior del proyecto: el atlas, las figuras, la galería, la demo ONNX de tipo de portador, la presentación anterior y el repositorio.">
+  <link rel="stylesheet" href="assets/css/sistema.css">
+</head>
+<body>
+
+<main class="pagina" id="contenido">
+
+  <header class="cabecera-pagina" data-modulo="base">
+    <p class="etiqueta-modulo" data-modulo="base">Extras</p>
+    <h1>Material adicional</h1>
+    <p class="resumen">Enlaces a material anterior y complementario. Ninguno de ellos reemplaza el sitio principal. Las cifras se leen con su contexto.</p>
+  </header>
+
+  <section class="seccion" id="atlas" data-modulo="vision">
+    <h2>Atlas y figuras</h2>
+    <div class="rejilla-3">
+      <article class="tarjeta enlazada" data-modulo="vision">
+        <p class="etiqueta-modulo" data-modulo="vision">Visión</p>
+        <h3>Atlas completo</h3>
+        <p>El atlas de micrografías con sus clases, etiquetas y demo local.</p>
+        <a class="enlace-modulo" href="https://hectoralej.github.io/nanotech-technique-cooccurrence/web/index.html">Abrir el atlas completo</a>
+      </article>
+      <article class="tarjeta enlazada" data-modulo="vision">
+        <p class="etiqueta-modulo" data-modulo="vision">Visión</p>
+        <h3>Figuras y paneles</h3>
+        <p>Las figuras y paneles que sostienen los resultados visuales.</p>
+        <a class="enlace-modulo" href="https://hectoralej.github.io/nanotech-technique-cooccurrence/web/figuras.html">Abrir figuras y paneles</a>
+      </article>
+      <article class="tarjeta enlazada" data-modulo="vision">
+        <p class="etiqueta-modulo" data-modulo="vision">Visión</p>
+        <h3>Galería</h3>
+        <p>Micrografías y recortes para revisar a simple vista.</p>
+        <a class="enlace-modulo" href="https://hectoralej.github.io/nanotech-technique-cooccurrence/web/galeria.html">Abrir la galería</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="seccion" id="demo-onnx" data-modulo="vision">
+    <h2>Demo ONNX anterior: tipo de portador</h2>
+    <p>Esta es una demo anterior con otro modelo. Clasifica el tipo de portador asociado al artículo, no la morfología de la partícula.</p>
+    <div class="rejilla-2">
+      <article class="tarjeta enlazada" data-modulo="vision">
+        <p class="etiqueta-modulo" data-modulo="vision">Visión · ONNX</p>
+        <h3>Demo de tipo de portador</h3>
+        <p>Exactitud: <span data-cifra="extra_onnx_exactitud"></span>. F1 macro: <span data-cifra="extra_onnx_f1_macro"></span>. Referencia mayoritaria: <span data-cifra="extra_onnx_referencia_mayoritaria"></span>, la exactitud de predecir siempre la clase más frecuente.</p>
+        <p>La paridad del ONNX frente al modelo original, en 20 ejemplos, tiene una diferencia absoluta media de <span data-cifra="extra_onnx_paridad_media"></span>.</p>
+        <a class="enlace-modulo" href="https://hectoralej.github.io/nanotech-technique-cooccurrence/web/demo.html">Abrir la demo anterior</a>
+      </article>
+      <div class="aviso info" data-modulo="vision">
+        <strong>Es otro modelo</strong>
+        <p>Este ONNX no es el clasificador morfológico 07. Sus cifras no se comparan con las del 07, que se evalúa con la prueba NFFA-SEM y otras particiones.</p>
+        <p>Los estudios iniciales de tipo de portador, con SVM y random forest, dieron F1 de <span data-cifra="extra_onnx_svm_f1"></span> y <span data-cifra="extra_onnx_rf_f1"></span>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="presentacion-repo" data-modulo="tox">
+    <h2>Presentación y repositorio</h2>
+    <div class="rejilla-2">
+      <article class="tarjeta enlazada" data-modulo="tox">
+        <p class="etiqueta-modulo" data-modulo="tox">Toxicidad</p>
+        <h3>Presentación web anterior</h3>
+        <p>La presentación web anterior del proyecto. Se conserva como referencia de la versión previa.</p>
+        <a class="enlace-modulo" href="https://hectoralej.github.io/nanotech-technique-cooccurrence/presentacion/index.html">Abrir la presentación anterior</a>
+      </article>
+      <article class="tarjeta enlazada" data-modulo="base">
+        <p class="etiqueta-modulo" data-modulo="base">Bases de datos</p>
+        <h3>Repositorio en GitHub</h3>
+        <p>El código y los archivos de trabajo del proyecto, en un repositorio público.</p>
+        <a class="enlace-modulo" href="https://github.com/hectoralej/nanotech-technique-cooccurrence" rel="noopener">Ver el repositorio en GitHub</a>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+<script type="module" src="assets/js/nucleo.js"></script>
+</body>
+</html>

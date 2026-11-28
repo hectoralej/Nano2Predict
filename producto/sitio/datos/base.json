@@ -1,0 +1,239 @@
+{
+  "dominios": [
+    {
+      "nombre": "Otros",
+      "filas": 9808,
+      "elegibles": 2058
+    },
+    {
+      "nombre": "Viabilidad_in_vitro",
+      "filas": 13078,
+      "elegibles": 8224
+    },
+    {
+      "nombre": "Ecotox_aguda",
+      "filas": 3846,
+      "elegibles": 2617
+    },
+    {
+      "nombre": "Genotoxicidad",
+      "filas": 1875,
+      "elegibles": 1708
+    }
+  ],
+  "licencias": [
+    {
+      "licencia": "CC-BY-4.0",
+      "filas": 20803
+    },
+    {
+      "licencia": "CC0-1.0",
+      "filas": 6942
+    },
+    {
+      "licencia": "CC-BY",
+      "filas": 764
+    },
+    {
+      "licencia": "CC-BY-NC-SA-4.0",
+      "filas": 95
+    },
+    {
+      "licencia": "CC-BY-NC (articulo) / CC-BY-4.0 (dataset)",
+      "filas": 2
+    },
+    {
+      "licencia": "CC-BY-NC-ND (articulo) / CC-BY-4.0 (dataset)",
+      "filas": 1
+    }
+  ],
+  "embudo_corpus": [
+    {
+      "etapa": "Procesados (prefiltro)",
+      "n": 2396,
+      "nota": "Base de literatura v0.1, prefiltro por código"
+    },
+    {
+      "etapa": "Fuera de alcance",
+      "n": -123,
+      "nota": null
+    },
+    {
+      "etapa": "Excluidos AAV",
+      "n": -329,
+      "nota": null
+    },
+    {
+      "etapa": "Excluidos virus/VLP",
+      "n": -43,
+      "nota": null
+    },
+    {
+      "etapa": "Sin micrografía",
+      "n": -737,
+      "nota": null
+    },
+    {
+      "etapa": "Sin DLS",
+      "n": -302,
+      "nota": null
+    },
+    {
+      "etapa": "Sin zeta",
+      "n": -96,
+      "nota": null
+    },
+    {
+      "etapa": "Candidatos",
+      "n": 766,
+      "nota": "124 con señal de PCR, marcados"
+    },
+    {
+      "etapa": "Con extracción LLM (fase 2)",
+      "n": 273,
+      "nota": "De 766 candidatos"
+    },
+    {
+      "etapa": "Con micrografía útil",
+      "n": 232,
+      "nota": null
+    },
+    {
+      "etapa": "Con DLS útil",
+      "n": 123,
+      "nota": null
+    },
+    {
+      "etapa": "Pasan la puerta",
+      "n": 102,
+      "nota": "Micrografía + DLS + zeta de la misma muestra; puntuación ≥ 60"
+    },
+    {
+      "etapa": "En el repositorio de alta calidad",
+      "n": 87,
+      "nota": "S 9 / A 68 / B 10; licencia verde 68, amarillo 19"
+    },
+    {
+      "etapa": "Base ampliada v0.1: artículos leídos",
+      "n": 1824,
+      "nota": "E1 1.130, E2 577; 1.707 con evidencia"
+    }
+  ],
+  "embudo_figuras": [
+    {
+      "etapa": "Figuras clasificadas",
+      "n": 5539,
+      "nota": "compuesta 3.392; pareja 910; simple 546; superpuesto 394; excluir 297"
+    },
+    {
+      "etapa": "Figuras con paneles",
+      "n": 1702,
+      "nota": null
+    },
+    {
+      "etapa": "Paneles recortados",
+      "n": 8108,
+      "nota": null
+    },
+    {
+      "etapa": "Micrografías con clase",
+      "n": 4670,
+      "nota": "nanomaterial 2.183; polimérico 1.019; inorgánico 865; lipídico 603"
+    },
+    {
+      "etapa": "Pares imagen–espectro con par fuerte",
+      "n": 3558,
+      "nota": "76,2 % de 4.670 micrografías (1.114 artículos)"
+    }
+  ],
+  "materiales": {
+    "entradas": 694,
+    "entradas_piloto_v1": 703,
+    "columnas": 172,
+    "columnas_nota": "172 en material_fase (134 originales + 38 de gap v2); CIFRAS cita 202 columnas trazadas",
+    "columnas_trazadas": 202,
+    "fuentes": 56,
+    "metales": 51,
+    "formulas": 404,
+    "tabla_ejemplo": "Excel de 24 hojas; también SQLite"
+  },
+  "contexto_ensayo": {
+    "mtt_completo": 58,
+    "ecotox_dosis_toc": 11
+  },
+  "estado": "copia de trabajo (simulacion_sin_aprobacion)",
+  "verificacion": {
+    "filas_total": 28607,
+    "elegibles_total": 14607,
+    "estado_unico": [
+      "simulacion_sin_aprobacion"
+    ],
+    "claves_procedencia_grupo_publicacion_v2": 905,
+    "claves_procedencia_grupo_publicacion": 925,
+    "fuentes_distintas_fuente_id": 73,
+    "contexto_mtt_completo_recalc": 58,
+    "contexto_toc_recalc": 11
+  },
+  "fuentes": [
+    "CIFRAS_CLAVE_VERIFICADAS.md",
+    "RESUMEN_C.md",
+    "base_BASE_INTEGRADA_COPIA_V3.csv"
+  ],
+  "fuentes_tox": [
+    {
+      "origen": "Zenodo",
+      "n": 29,
+      "licencia": "CC BY 4.0, CC0",
+      "ecotox": 3589,
+      "viabilidad": 10221,
+      "genotox": 1622,
+      "otros": 3866
+    },
+    {
+      "origen": "Dryad",
+      "n": 6,
+      "licencia": "CC0",
+      "ecotox": 0,
+      "viabilidad": 2029,
+      "genotox": 0,
+      "otros": 4357
+    },
+    {
+      "origen": "eNanoMapper",
+      "n": 3,
+      "licencia": "CC0, CC BY, CC BY-NC-SA",
+      "ecotox": 95,
+      "viabilidad": 588,
+      "genotox": 0,
+      "otros": 192
+    },
+    {
+      "origen": "Figshare",
+      "n": 1,
+      "licencia": "CC BY 4.0",
+      "ecotox": 72,
+      "viabilidad": 0,
+      "genotox": 0,
+      "otros": 0
+    },
+    {
+      "origen": "JRC",
+      "n": 1,
+      "licencia": "CC BY 4.0",
+      "ecotox": 0,
+      "viabilidad": 0,
+      "genotox": 0,
+      "otros": 0
+    },
+    {
+      "origen": "Literatura PMC",
+      "n": 34,
+      "licencia": "CC BY, CC BY 4.0",
+      "ecotox": 90,
+      "viabilidad": 240,
+      "genotox": 253,
+      "otros": 1393
+    }
+  ],
+  "fuentes_tox_nota": "Filas ingresadas antes de adjudicar duplicados. El catálogo JRC conserva 662 registros en una hoja aparte."
+}

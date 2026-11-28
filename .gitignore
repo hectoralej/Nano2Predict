@@ -1,0 +1,78 @@
+# texto completo y respuestas crudas: no se redistribuyen (brief seccion 9)
+data/cache/
+data/*.bak
+__pycache__/
+.pytest_cache/
+logs/scale_*.txt
+
+curation/work/packets/
+
+# archivos locales
+curation/work/packets_short/
+.Rhistory
+
+# independencia de la revision humana: no se comparten hasta que los revisores terminen
+curation/work/clave_modelo.csv
+curation/work/verif_model.csv
+curation/work/verif_final.csv
+curation/qc_codex/
+
+# texto de articulos y entregas intermedias (no se redistribuyen)
+curation/work/ext/packets/
+curation/work/ext/entrega/
+curation/work/ext/screen.csv
+
+producto/imagenes/*
+!producto/imagenes/descargas.csv
+entrega/*.zip
+figuras/figuras_para_el_video/.mplconfig/
+producto/imagenes_v02/
+producto/imagenes_recortes/
+**/.mplconfig/
+__pycache__/
+
+modelos/flujo_figuras/miniaturas/
+modelos/flujo_figuras/resultados_piloto/
+
+modelos/flujo_figuras/auditoria/hojas/
+modelos/flujo_figuras/segmentacion/piloto/*.png
+modelos/flujo_figuras/segmentacion/piloto/*.jpg
+
+modelos/flujo_figuras/segmentacion/cajas/grids/
+modelos/flujo_figuras/segmentacion/cajas/revision/
+
+# modelos entrenados y paquetes pesados (los ONNX van como asset de GitHub Releases, no en el historial de Git)
+*.onnx
+*.pt
+*.pth
+entrega/Recortes/
+modelos/imagenes_v02/historial_*/
+modelos/imagenes_v02/_pruebas_temporales/
+modelos/imagenes_v02/muestras/
+
+# web del Atlas: runtime, miniaturas y modelo se reconstruyen localmente (ver producto/web/LEEME.md)
+producto/web/vendor/
+producto/web/img/
+producto/modelo_onnx/
+
+# entornos, secretos y basura del sistema (agregado en la revision final)
+.env
+.env.*
+.venv*/
+venv/
+node_modules/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db
+
+# excepcion: el ONNX de la demo del clasificador 07 (53 MB, Apache-2.0 con aviso) debe viajar en el repo
+!producto/sitio/modelos/clasificador07/clasificador07_web.onnx
+
+# internos del equipo: no se publican
+modelos/auditoria_humana/Auditoria_*.xlsx
+modelos/auditoria_humana/PLAN_Y_TIEMPOS.md
+modelos/flujo_figuras/segmentacion/herramientas/INFORME_EXSCLAIM.md
+# notas de progreso que los scripts vuelven a escribir
+**/PROGRESO*.md
+modelos/flujo_figuras/CONTENIDO_BIO.md

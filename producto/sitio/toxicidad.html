@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="es-CR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Toxicidad · Nano2Predict</title>
+  <meta name="description" content="Modelos predictivos de toxicidad: viabilidad MTT, potencia ecotoxicológica, dosis D70 y genotoxicidad, evaluados con artículos y composiciones reservados.">
+  <link rel="stylesheet" href="assets/css/sistema.css">
+</head>
+<body>
+
+<main class="pagina" id="contenido">
+
+  <header class="cabecera-pagina" data-modulo="tox">
+    <p class="etiqueta-modulo" data-modulo="tox">Toxicidad</p>
+    <h1>Modelos predictivos</h1>
+    <p class="resumen">Qué tan bien predicen los modelos la viabilidad celular, la potencia ecotoxicológica, la dosis D70 y la genotoxicidad. Cada resultado se mide con datos reservados: artículos o composiciones que el modelo no vio al entrenarse.</p>
+    <p class="acciones"><a class="boton" href="predictor.html">Probar el predictor de toxicidad</a></p>
+  </header>
+
+  <!-- 1. QUÉ SE PREDICE Y CÓMO SE EVALÚA -->
+  <section class="seccion" id="que-se-predice">
+    <h2>Qué se predice y cómo se evalúa</h2>
+    <div class="rejilla-2">
+      <article class="tarjeta" data-modulo="tox">
+        <h3>Viabilidad MTT a 24 h</h3>
+        <p>Dada una dosis conocida y una composición, estima el porcentaje de viabilidad celular.</p>
+      </article>
+      <article class="tarjeta" data-modulo="tox">
+        <h3>Potencia ecotoxicológica</h3>
+        <p>Estima la potencia de una composición en organismos acuáticos. El contraste fuerte del piloto es <em>Daphnia magna</em> a 48 h.</p>
+      </article>
+      <article class="tarjeta" data-modulo="tox">
+        <h3>Dosis D70 con censura</h3>
+        <p>Estima la dosis que deja la viabilidad en 70 %. Muchas series solo dan un límite, y el modelo los conserva como censura.</p>
+      </article>
+      <article class="tarjeta" data-modulo="tox">
+        <h3>Genotoxicidad</h3>
+        <p>Estima la respuesta del ensayo cometa en TiO₂, medida en puntos de ADN en cola.</p>
+      </article>
+    </div>
+    <p><strong>Cómo se evalúa.</strong> Los artículos reservados no entran al entrenamiento. También se reservan composiciones completas. El error es el MAE, el error absoluto medio: menor es mejor. Cada cifra tiene su contexto en el tooltip (tarea, n, partición y comparador).</p>
+  </section>
+
+  <!-- 2. MTT 24 H -->
+  <section class="seccion" id="mtt">
+    <h2>MTT a 24 h: los artículos nuevos sí, las composiciones nuevas no</h2>
+    <p>En tres artículos originales inéditos (seis curvas y 47 dosis), comparamos la mediana de referencia con Extra Trees con identidad de composición y con Extra Trees con fórmula. Las tres cifras son MAE en puntos de viabilidad.</p>
+
+    <div class="cifras-fila">
+      <p class="cifra-grande" data-modulo="tox">
+        <span class="valor"><span data-cifra="tox_mtt_mediana"></span></span>
+        <span class="etiqueta">Mediana de referencia</span>
+        <span class="contexto">MAE, MTT 24 h, tres artículos inéditos. Menor es mejor.</span>
+      </p>
+      <p class="cifra-grande" data-modulo="tox">
+        <span class="valor"><span data-cifra="tox_mtt_extra_identidad"></span></span>
+        <span class="etiqueta">Extra Trees con identidad</span>
+        <span class="contexto">Mismos artículos, sin fórmula de composición.</span>
+      </p>
+      <p class="cifra-grande" data-modulo="tox">
+        <span class="valor"><span data-cifra="tesis_mtt_formula_articulos"></span></span>
+        <span class="etiqueta">Extra Trees con fórmula</span>
+        <span class="contexto">Mismos artículos, con la fórmula de siete descriptores.</span>
+      </p>
+    </div>
+
+    <p><strong>La fórmula ayuda con artículos nuevos.</strong> Frente a la identidad, la diferencia es <span data-cifra="tox_mtt_delta_formula_articulos" data-con-unidad></span>. <span data-contexto-de="tox_mtt_delta_formula_articulos"></span>. El intervalo queda por debajo de cero, pero el piloto son tres artículos. Es una candidata por artículo, no una validación.</p>
+
+    <p><strong>La fórmula no ayuda con materiales nuevos.</strong> En composiciones reservadas, la identidad da <span data-cifra="tesis_mtt_identidad_composiciones"></span> y la fórmula da <span data-cifra="tesis_mtt_formula_composiciones"></span>. La diferencia es <span data-cifra="tox_mtt_delta_formula_composicion" data-con-unidad></span>; <span data-contexto-de="tox_mtt_delta_formula_composicion"></span>. En la reserva doble, la identidad da <span data-cifra="tox_mtt_reserva_identidad"></span> y la fórmula <span data-cifra="tox_mtt_reserva_formula"></span>. Aquí la fórmula no supera a la identidad.</p>
+
+    <figure class="figura">
+      <figure class="figura"><img width="1008" height="540" src="assets/img/tox/tox_mtt_reserva_protocolo.svg" alt="Barras de MAE del MTT a 24 h según reserva y protocolo, con identidad frente a fórmula de composición." loading="lazy"><figcaption>MTT 24 h (Extra Trees): identidad frente a fórmula, reserva doble y composición nueva. <span class="credito">Nano2Predict</span></figcaption></figure>
+      <figcaption><strong>Figura 1.</strong> MTT 24 h (Extra Trees): identidad frente a fórmula, en reserva doble y en composición nueva.
+        <span class="credito">Nano2Predict, 2026.</span></figcaption>
+    </figure>
+
+    <h3>El protocolo de medio y suero no mejoró</h3>
+    <p>Añadir base de dosis, medio de exposición, suero e interferencias no redujo el error. En la misma reserva de tres artículos, el MAE pasó de <span data-cifra="tox_mtt_base_mae"></span> a <span data-cifra="tox_mtt_protocolo_mae"></span>, un cambio de <span data-cifra="tox_mtt_protocolo_delta" data-con-unidad></span>. Uno de los artículos mejoró y otro empeoró de forma clara.</p>
+    <p>Es otro ajuste, con un conjunto más pequeño. <strong>No se compara con</strong> la cifra de fórmula de arriba (<span data-cifra="tesis_mtt_formula_articulos"></span>).</p>
+  </section>
+
+  <!-- 3. ECOTOX -->
+  <section class="seccion" id="ecotox">
+    <h2>Potencia ecotoxicológica: Daphnia magna a 48 h</h2>
+    <p>El contexto global incluye <span data-cifra="tox_ecotox_potencias"></span> potencias (<span data-contexto-de="tox_ecotox_potencias"></span>). El contraste estricto de inmovilización de <em>Daphnia magna</em> a 48 h usa <span data-cifra="tox_daphnia_potencias"></span> potencias (<span data-contexto-de="tox_daphnia_potencias"></span>).</p>
+
+    <div class="cifras-fila">
+      <p class="cifra-grande" data-modulo="tox">
+        <span class="valor"><span data-cifra="tox_daphnia_delta"></span></span>
+        <span class="etiqueta">Δ de la fórmula sobre oxidación</span>
+        <span class="contexto" data-contexto-de="tox_daphnia_delta"></span>
+      </p>
+    </div>
+
+    <p>El MAE pasó de <span data-cifra="tox_daphnia_oxidacion"></span> con oxidación a <span data-cifra="tox_daphnia_oxidacion_formula"></span> con oxidación más fórmula, en log₁₀ mg/L. El intervalo incluye cero: no hay mejora demostrada. Añadir la química del agua tampoco redujo el error: Δ <span data-cifra="tox_daphnia_agua_delta"></span> log₁₀ mg/L, con un intervalo que incluye cero.</p>
+
+    <figure class="figura">
+      <figure class="figura"><picture><source srcset="assets/img/tox/tox_ecotox_resultados_06-800.webp 800w, assets/img/tox/tox_ecotox_resultados_06-1600.webp 1600w" sizes="(max-width: 60rem) 100vw, 60rem" type="image/webp"><img width="1600" height="710" src="assets/img/tox/tox_ecotox_resultados_06.png" alt="MAE y R² fuera de muestra con intervalos para mediana, SVR y RF en LC50, EC50 e IC50." loading="lazy"></picture><figcaption>Ecotoxicidad: resultados fuera de muestra con IC (log10 mg/L), partición por publicación. <span class="credito">Nano2Predict</span></figcaption></figure>
+      <figcaption><strong>Figura 2.</strong> Ecotoxicidad: resultados fuera de muestra con intervalos (log₁₀ mg/L), partición por publicación.
+        <span class="credito">Nano2Predict, 2026.</span></figcaption>
+    </figure>
+  </section>
+
+  <!-- 4. D70 / D50 -->
+  <section class="seccion" id="d70">
+    <h2>Dosis D70: series puntuales y censuradas</h2>
+    <p>D70 y D50 salen de una curva de viabilidad. Esta página reporta D70; el expediente no tiene cifras de D50. Algunas series dan un valor puntual y otras solo un límite. El modelo conserva las referencias censuradas y no las convierte en valores puntuales.</p>
+
+    <p>Hay <span data-cifra="tox_d70_series"></span> series. <span data-contexto-de="tox_d70_series"></span>.</p>
+
+    <div class="cifras-fila">
+      <p class="cifra-grande" data-modulo="tox">
+        <span class="valor"><span data-cifra="tox_d70_auc"></span></span>
+        <span class="etiqueta">AUC para D70 &gt; 100 mg/L</span>
+        <span class="contexto" data-contexto-de="tox_d70_auc"></span>
+      </p>
+    </div>
+
+    <p>Ese intervalo es amplio, así que la evidencia es modesta.</p>
+
+    <p><strong>A46 y A54 no se suman.</strong> Son pilotos separados. En A54, el cambio frente a bulk es <span data-cifra="tox_a54_bulk_delta" data-con-unidad></span>, y <span data-contexto-de="tox_a54_bulk_delta"></span>.</p>
+
+    <div class="rejilla-2">
+      <figure class="figura">
+        <figure class="figura"><picture><source srcset="assets/img/tox/tox_d70_censura-800.webp 800w, assets/img/tox/tox_d70_censura-1600.webp 1600w" sizes="(max-width: 60rem) 100vw, 60rem" type="image/webp"><img width="1600" height="569" src="assets/img/tox/tox_d70_censura.png" alt="Forest del cambio en la pérdida D70 censurada al añadir ensayo, familia, oxidación y bulk." loading="lazy"></picture><figcaption>D70 con censura: contrastes por partición de publicación y de material. <span class="credito">Nano2Predict</span></figcaption></figure>
+        <figcaption><strong>Figura 3.</strong> D70 con censura: contrastes por partición de publicación y de material.
+          <span class="credito">Nano2Predict, 2026.</span></figcaption>
+      </figure>
+      <figure class="figura">
+        <figure class="figura"><picture><source srcset="assets/img/tox/tox_d70_curvas_ejemplo-800.webp 800w, assets/img/tox/tox_d70_curvas_ejemplo-1600.webp 1600w" sizes="(max-width: 60rem) 100vw, 60rem" type="image/webp"><img width="1600" height="1067" src="assets/img/tox/tox_d70_curvas_ejemplo.png" alt="Doce curvas dosis-viabilidad de ejemplo con ajuste Hill y la línea del 70 % de viabilidad." loading="lazy"></picture><figcaption>Cómo se deriva D70: ajuste Hill por curva y cruce con la línea del 70 %. <span class="credito">Nano2Predict</span></figcaption></figure>
+        <figcaption><strong>Figura 4.</strong> Cómo se deriva D70: ajuste Hill por curva y cruce con la línea del 70 %.
+          <span class="credito">Nano2Predict, 2026.</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 5. GENOTOXICIDAD -->
+  <section class="seccion" id="genotox">
+    <h2>Genotoxicidad: el RF no supera a la mediana</h2>
+    <p>En el cometa clásico de TiO₂, al reservar publicaciones, el RF (bosque aleatorio) da <span data-cifra="tox_genotox_rf" data-con-unidad></span>. La mediana de referencia da <span data-cifra="tox_genotox_mediana" data-con-unidad></span>. El RF no supera a la mediana.</p>
+    <p>En la prueba de protocolo cotejado, con tres artículos, la mediana da <span data-cifra="tox_genotox_protocolo_mediana" data-con-unidad></span> y el candidato <span data-cifra="tox_genotox_protocolo_candidato" data-con-unidad></span>. Se conserva la mediana.</p>
+    <p><strong>La partición cambia el resultado.</strong> En una reconstrucción aproximada de Furxhi, el valor pasó de <span data-cifra="tesis_furxhi_filas"></span> con división por filas (optimista) a <span data-cifra="tesis_furxhi_publicacion"></span> con división por publicación (realista), en puntos de ADN en cola.</p>
+  </section>
+
+  <!-- 6. DESCRIPTORES FÍSICOS -->
+  <section class="seccion" id="descriptores">
+    <h2>Descriptores físicos: ninguno se promueve</h2>
+    <p>Probamos tres descriptores físicos. Ninguno se promueve: en cada caso el intervalo incluye cero, o el cambio va en contra.</p>
+
+    <div class="rejilla-3">
+      <article class="tarjeta" data-modulo="tox">
+        <h3>Gap más volumen</h3>
+        <p>Frente a oxidación en Kabré: <span data-cifra="tox_gap_volumen_delta" data-con-unidad></span>. <span data-contexto-de="tox_gap_volumen_delta"></span>.</p>
+      </article>
+      <article class="tarjeta" data-modulo="tox">
+        <h3>γ de Wulff</h3>
+        <p><span data-cifra="tox_gamma_wulff_delta" data-con-unidad></span>. <span data-contexto-de="tox_gamma_wulff_delta"></span>. Cambia de signo al retirar Al₂O₃.</p>
+      </article>
+      <article class="tarjeta" data-modulo="tox">
+        <h3>Pourbaix</h3>
+        <p>Frente a oxidación en Ecotox: <span data-cifra="tox_pourbaix_delta_ecotox" data-con-unidad></span>. <span data-contexto-de="tox_pourbaix_delta_ecotox"></span>. Hubo valores para <span data-cifra="tox_pourbaix_referencia"></span> entradas. Añadir el exceso solo empeora.</p>
+      </article>
+    </div>
+
+    <p>En D70 de Kabré, las series con fase admisible son <span data-cifra="tox_d70_sin_fase_admisible" data-con-unidad></span>. Por eso no se pudo evaluar ese descriptor.</p>
+
+    <h3>Contrastes con intervalos</h3>
+    <div id="forest"></div>
+    <p class="pequeno apagado">Cada fila es un contraste fuera de muestra: Δ = pérdida del candidato − pérdida del comparador, con IC 95 %. Δ negativo favorece al candidato. Un panel por unidad; las unidades no se comparan entre paneles. Base: copia de trabajo.</p>
+
+    <div class="rejilla-2">
+      <figure class="figura">
+        <figure class="figura"><picture><source srcset="assets/img/tox/tox_kabre_delta_por_material-800.webp 800w, assets/img/tox/tox_kabre_delta_por_material-1600.webp 1600w" sizes="(max-width: 60rem) 100vw, 60rem" type="image/webp"><img width="1600" height="777" src="assets/img/tox/tox_kabre_delta_por_material.png" alt="Barras del cambio en la pérdida ordinal por material, con gap más volumen y γ de Wulff." loading="lazy"></picture><figcaption>Contrastes de Kabré por material. Efectos dominados por 1 a 3 series: no concluyentes. <span class="credito">Nano2Predict</span></figcaption></figure>
+        <figcaption><strong>Figura 5.</strong> Contrastes de Kabré por material. Los efectos dependen de una a tres series: no son concluyentes.
+          <span class="credito">Nano2Predict, 2026.</span></figcaption>
+      </figure>
+      <figure class="figura">
+        <figure class="figura"><picture><source srcset="assets/img/tox/tox_pourbaix_contrastes-800.webp 800w, assets/img/tox/tox_pourbaix_contrastes-1600.webp 1600w" sizes="(max-width: 60rem) 100vw, 60rem" type="image/webp"><img width="1600" height="779" src="assets/img/tox/tox_pourbaix_contrastes.png" alt="Forest del cambio de pérdida fuera de muestra al añadir exceso, impulso o ambos, según Pourbaix." loading="lazy"></picture><figcaption>Pourbaix fuera de muestra: no mejora frente a oxidación (Δ positivo = peor). <span class="credito">Nano2Predict</span></figcaption></figure>
+        <figcaption><strong>Figura 6.</strong> Pourbaix fuera de muestra: no mejora frente a oxidación. Un Δ positivo empeora.
+          <span class="credito">Nano2Predict, 2026.</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 7. TABLA DE CASOS MTT -->
+  <section class="seccion" id="casos">
+    <h2>Casos MTT: observado y predicción</h2>
+    <p class="pequeno apagado">La tabla muestra filas de dos artículos CC BY. El tercero es CC BY-NC-ND: sus filas no se redistribuyen, aunque las métricas de tres artículos lo incluyen.</p>
+    <p>Cada fila es una dosis de una curva de los artículos reservados. Los valores son viabilidad en %. La predicción base sale sin protocolo. La predicción con protocolo añade medio, suero e interferencias. Filtra por artículo para ver solo sus casos.</p>
+
+    <div class="cargando" id="zona-carga" role="status" aria-live="polite">Cargando casos</div>
+
+    <p>
+      <label for="filtro-articulo">Artículo</label>
+      <select id="filtro-articulo" name="filtro-articulo" disabled>
+        <option value="">Todos los artículos</option>
+      </select>
+      <span id="conteo-casos" role="status" aria-live="polite"></span>
+    </p>
+
+    <div class="tabla-contenedor" id="tabla-casos" hidden>
+      <table class="tabla">
+        <caption>Casos MTT 24 h: viabilidad observada y predicha por brazo (%)</caption>
+        <thead>
+          <tr>
+            <th scope="col">Artículo y figura</th>
+            <th scope="col">Composición</th>
+            <th scope="col">Línea</th>
+            <th scope="col">Dosis</th>
+            <th scope="col" class="num">Observado (%)</th>
+            <th scope="col" class="num">Predicción base (%)</th>
+            <th scope="col" class="num">Predicción con protocolo (%)</th>
+            <th scope="col">Protocolo completo</th>
+          </tr>
+        </thead>
+        <tbody id="cuerpo-casos"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 8. LIMITACIONES -->
+  <section class="seccion" id="avisos">
+    <h2>Limitaciones</h2>
+    <div class="aviso">
+      <strong>Qué no demuestra esta página</strong>
+      <p>La base de toxicidad es una copia de trabajo, todavía sin aprobación.</p>
+      <p>El contexto de ensayo es escaso. En MTT, el medio, el suero y el pH no aparecen en ninguna observación elegible.</p>
+      <p>Ningún caso enlaza micrografía y ensayo de la misma muestra. No hay una muestra enlazada de extremo a extremo.</p>
+      <p>Los artículos reservados son un piloto. Las curvas se leyeron de figuras, con tolerancia de lectura, y no generalizan por sí solas.</p>
+      <p>La figura de cambio de MAE usa un modelo Ridge, no el Extra Trees de las cifras de MTT.</p>
+    </div>
+    <div class="aviso info" data-modulo="tox"><p>Los pilotos A46 y A54 se reportan por separado y no se suman.</p></div>
+  </section>
+
+</main>
+
+<script type="module" src="assets/js/nucleo.js"></script>
+<script type="module" src="assets/js/toxicidad.js"></script>
+<script type="module">
+  import { montarForest } from './componentes/forest.js';
+  montarForest(document.getElementById('forest'), { datos: 'datos/tox_forest.json' })
+    .catch(e => { console.error(e); document.getElementById('forest').innerHTML = '<p class="aviso">No se pudo cargar el gráfico de contrastes.</p>'; });
+</script>
+</body>
+</html>

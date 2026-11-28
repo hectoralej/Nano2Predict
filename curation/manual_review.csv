@@ -1,0 +1,5 @@
+pmcid,decision,reason,reviewer
+PMC13019864,excluir,"nanomateriales comerciales (TiO2, SiO2, Ag, MWCNT) estudiados por su corona proteica y toxicidad; no son nanoportadores disenados. Bryan y Carlos pueden revertir",Claude (auditoria de la ronda 1)
+PMC5069227,excluir,"nanoparticulas de oro por sintesis verde; el unico valor de DLS (1.1 nm) sale de una frase de tendencia y el medio no esta junto al dato. Bryan y Carlos pueden revertir",Claude (auditoria de la ronda 2)
+PMC5028097,excluir,"nanoparticulas comerciales de oxido de hierro estudiadas por su efecto inmunomodulador; no son nanoportadores disenados. Bryan y Carlos pueden revertir",Claude (auditoria de la ronda 1)
+PMC11377347,excluir,"Zetasizer y Mastersizer mezclados, signo del zeta contradictorio, metodo de SEM de otro material y escala micrometrica (hallazgo de la revision de Codex). Hector puede revertir",Claude (rescate)

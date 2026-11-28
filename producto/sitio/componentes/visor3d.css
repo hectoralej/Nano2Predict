@@ -1,0 +1,22 @@
+/* Visor 3D · Nano2Predict. Usa los tokens de sistema.css. */
+.visor3d { font-family: var(--sans); color: var(--tinta); }
+.v3-lienzo-caja { position: relative; border: 1px solid var(--linea); border-radius: var(--radio); background: var(--superficie-2); overflow: hidden; }
+.v3-lienzo { display: block; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; max-width: none; }
+.v3-lienzo.arrastrando { cursor: grabbing; }
+.v3-lienzo:focus-visible { outline-offset: -4px; }  /* la caja recorta (overflow:hidden) el aro de foco exterior */
+.v3-info { position: absolute; top: 8px; left: 10px; right: 10px; font: 600 var(--t-sm) var(--sans); color: var(--tinta); font-variant-numeric: tabular-nums; pointer-events: none; text-shadow: 0 0 4px var(--superficie-2), 0 0 4px var(--superficie-2); }
+.v3-controles { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e2) var(--e4); margin-top: var(--e3); }
+.v3-grupo { display: inline-flex; gap: var(--e2); flex-wrap: wrap; }
+.v3-btn { min-height: 2.75rem; min-width: 2.75rem; padding: 0 var(--e4); border: 1px solid var(--linea-fuerte); border-radius: var(--radio); background: var(--superficie); color: var(--tinta); font: 600 var(--t-sm) var(--sans); cursor: pointer; }
+.v3-btn:hover { border-color: var(--mod); color: var(--mod); }
+.v3-btn[aria-pressed="true"] { background: var(--mod-bg); border-color: var(--mod); color: var(--mod); }
+.v3-ico { font-size: 1.25rem; padding: 0; }
+.v3-paso { display: flex; align-items: center; gap: var(--e2); flex: 1 1 12rem; min-width: 10rem; }
+.v3-paso-et { font-size: var(--t-xs); color: var(--tinta-2); }
+.v3-slider { flex: 1; min-height: 2.75rem; accent-color: var(--mod); }
+.v3-leyenda { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e1) var(--e3); margin: var(--e3) 0 0; font-size: var(--t-xs); color: var(--tinta-2); max-width: none !important; }
+.v3-punto { display: inline-block; width: .8rem; height: .8rem; border-radius: 50%; vertical-align: -1px; margin-right: .3rem; }
+.v3-cu { background: radial-gradient(circle at 35% 30%, #f2c6a0, #c97b43 55%, #6e3512); }
+.v3-ada { background: radial-gradient(circle at 35% 30%, #b9fff6, #1ec9b6 55%, #0a655c); }
+.v3-error { color: var(--c-mlip); }
+@media (max-width: 30rem) { .v3-btn { padding: 0 var(--e3); } }

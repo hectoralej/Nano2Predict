@@ -1,0 +1,272 @@
+{
+  "aviso_sam": "Máscaras precalculadas con SAM ViT-B (micro-SAM); no son referencia humana final.",
+  "casos": [
+    {
+      "id": "nour2023_liposoma_pg",
+      "titulo": "Liposomas PG-Lip sin fármaco (TEM)",
+      "tipo": "particulas",
+      "tecnica": "TEM",
+      "pmcid": "PMC10545585",
+      "figura": "Fig. 1a, recorte 1",
+      "credito": "Nour et al. (2023), doi:10.1007/s13346-023-01353-4",
+      "licencia": "CC BY 4.0",
+      "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10545585/",
+      "adaptacion": "Recorte del panel TEM; máscaras SAM ViT-B (micro-SAM) revisadas parcialmente.",
+      "escala": {
+        "nm_por_px": 3.6364,
+        "estado": "confirmada",
+        "nota": "Barra de 200 nm = 55 px, medida por Carlos sobre el PNG recortado.",
+        "barra_px": 55,
+        "barra_nm": 200
+      },
+      "estado_revision": "sesión de Carlos (napari), revisión final pendiente",
+      "n_instancias": 19,
+      "ids": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "pixeles_ignorados": 2750,
+      "ancho": 314,
+      "alto": 297,
+      "archivos": {
+        "original": "nour2023_liposoma_pg/original.png",
+        "mapa_ids": "nour2023_liposoma_pg/mapa_ids.json"
+      },
+      "autores": "Eman M. Nour; Salma E. El-Habashy; Michael G. Shehat; Marwa M. Essawy; Riham M. El-Moslemany; Nawal M. Khalafallah",
+      "anio": 2023,
+      "doi": "10.1007/s13346-023-01353-4",
+      "evidencia": {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10545585/fullTextXML",
+        "fecha": "2026-11-25",
+        "campo": "front/article-meta/permissions/license",
+        "cita": "licensed under a Creative Commons Attribution 4.0 International License"
+      }
+    },
+    {
+      "id": "carbone2020_nlc_cryotem",
+      "titulo": "Portador lipídico nanoestructurado, cryo-TEM (cúmulo en zona ignorada)",
+      "tipo": "particulas",
+      "tecnica": "cryo-TEM",
+      "pmcid": "PMC7279150",
+      "figura": "Fig. 2a, recorte 1",
+      "credito": "Carbone et al. (2020), doi:10.3390/nano10050898",
+      "licencia": "CC BY 4.0",
+      "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7279150/",
+      "adaptacion": "Recorte cryo-TEM con barra conservada; máscaras SAM ViT-B (micro-SAM).",
+      "escala": {
+        "nm_por_px": 13.1579,
+        "estado": "por confirmar",
+        "nota": "Estimación independiente sobre el PNG (76 px = 1000 nm); el cierre del piloto la registra como «px no medida».",
+        "barra_px": 76,
+        "barra_nm": 1000
+      },
+      "estado_revision": "asistida por IA, sin sesión humana registrada; revisión pendiente",
+      "n_instancias": 1,
+      "ids": [
+        1
+      ],
+      "pixeles_ignorados": 36616,
+      "ancho": 388,
+      "alto": 292,
+      "archivos": {
+        "original": "carbone2020_nlc_cryotem/original.png",
+        "mapa_ids": "carbone2020_nlc_cryotem/mapa_ids.json"
+      },
+      "autores": "Claudia Carbone; Carla Caddeo; Maria Aurora Grimaudo; Daniela Erminia Manno; Antonio Serra; Teresa Musumeci",
+      "anio": 2020,
+      "doi": "10.3390/nano10050898",
+      "evidencia": {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7279150/fullTextXML",
+        "fecha": "2026-11-25",
+        "campo": "front/article-meta/permissions/license",
+        "cita": "creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "id": "vilamova2019_fibra_tem",
+      "titulo": "Fibra aislada (TEM); toca el borde",
+      "tipo": "fibras",
+      "tecnica": "TEM",
+      "pmcid": "PMC6820770",
+      "figura": "Fig. 7a, panel 1",
+      "credito": "Vilamová et al. (2019), doi:10.1038/s41598-019-51642-7",
+      "licencia": "CC BY 4.0",
+      "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://www.nature.com/articles/s41598-019-51642-7",
+      "adaptacion": "Recorte del panel TEM; máscara SAM ViT-B (micro-SAM) con referencia provisional.",
+      "escala": {
+        "nm_por_px": 4.4444,
+        "estado": "por confirmar",
+        "nota": "Barra de 200 nm = 45 px, medida por Codex; falta confirmación humana. La fibra toca el borde: su longitud completa es indeterminada.",
+        "barra_px": 45,
+        "barra_nm": 200
+      },
+      "estado_revision": "referencia provisional de Codex; confirmación humana pendiente",
+      "n_instancias": 1,
+      "ids": [
+        1
+      ],
+      "pixeles_ignorados": 2444,
+      "ancho": 327,
+      "alto": 272,
+      "archivos": {
+        "original": "vilamova2019_fibra_tem/original.png",
+        "mapa_ids": "vilamova2019_fibra_tem/mapa_ids.json"
+      },
+      "autores": "Zuzana Vilamová; Zuzana Konvičková; Petr Mikeš; Veronika Holišová; Pavel Mančík; Edmund Dobročka; Gabriela Kratošová; Jana Seidlerová",
+      "anio": 2019,
+      "doi": "10.1038/s41598-019-51642-7",
+      "evidencia": {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6820770/fullTextXML",
+        "fecha": "2026-11-25",
+        "campo": "front/article-meta/permissions/license",
+        "cita": "licensed under a Creative Commons Attribution 4.0 International License"
+      }
+    },
+    {
+      "id": "acsomega2023_mn3o4_nanohilos",
+      "titulo": "Nanohilos de Mn3O4 en contacto (TEM)",
+      "tipo": "fibras",
+      "tecnica": "TEM",
+      "pmcid": "PMC10233837",
+      "figura": "Fig. 3d, recorte 6",
+      "credito": "Martinez de la Torre et al. (2023), doi:10.1021/acsomega.3c00892",
+      "licencia": "CC BY 4.0",
+      "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://pubs.acs.org/doi/10.1021/acsomega.3c00892",
+      "adaptacion": "Recorte del subpanel TEM; máscaras SAM ViT-B (micro-SAM) con referencia provisional.",
+      "escala": {
+        "nm_por_px": 12.5,
+        "estado": "por confirmar",
+        "nota": "Discrepancia: 40 px para 500 nm en el CSV frente a 39 px en una lectura independiente; usar solo píxeles hasta resolverla.",
+        "barra_px": 40,
+        "barra_nm": 500
+      },
+      "estado_revision": "referencia provisional de Codex; confirmación humana pendiente",
+      "n_instancias": 4,
+      "ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "pixeles_ignorados": 5079,
+      "ancho": 180,
+      "alto": 182,
+      "archivos": {
+        "original": "acsomega2023_mn3o4_nanohilos/original.png",
+        "mapa_ids": "acsomega2023_mn3o4_nanohilos/mapa_ids.json"
+      },
+      "autores": "Celia Martinez de la Torre; Kasey A. Freshwater; Mara A. Looney-Sanders; Qiang Wang; Margaret F. Bennewitz",
+      "anio": 2023,
+      "doi": "10.1021/acsomega.3c00892",
+      "evidencia": {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10233837/fullTextXML",
+        "fecha": "2026-11-25",
+        "campo": "front/article-meta/permissions/license",
+        "cita": "creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "id": "biomedicines2024_au_nanohilo_sem",
+      "titulo": "Nanoestructura alargada (SEM)",
+      "tipo": "fibras",
+      "tecnica": "SEM",
+      "pmcid": "PMC11274524",
+      "figura": "Fig. 1, panel 4",
+      "credito": "Hamida et al. (2024), doi:10.3390/biomedicines12071570",
+      "licencia": "CC BY 4.0",
+      "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11274524/",
+      "adaptacion": "Recorte del panel SEM; máscara SAM ViT-B (micro-SAM) con referencia provisional.",
+      "escala": {
+        "nm_por_px": 52.6316,
+        "estado": "por confirmar",
+        "nota": "Barra de 2000 nm = 38 px, medida por Codex; falta confirmación humana.",
+        "barra_px": 38,
+        "barra_nm": 2000
+      },
+      "estado_revision": "referencia provisional de Codex; confirmación humana pendiente",
+      "n_instancias": 1,
+      "ids": [
+        1
+      ],
+      "pixeles_ignorados": 12644,
+      "ancho": 383,
+      "alto": 299,
+      "archivos": {
+        "original": "biomedicines2024_au_nanohilo_sem/original.png",
+        "mapa_ids": "biomedicines2024_au_nanohilo_sem/mapa_ids.json"
+      },
+      "autores": "Reham Samir Hamida; Sahar M. AlMotwaa; Waad A. Al-Otaibi; Haifa A. Alqhtani; Mohamed Abdelaal Ali; Mashael Mohammed Bin-Meferij",
+      "anio": 2024,
+      "doi": "10.3390/biomedicines12071570",
+      "evidencia": {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11274524/fullTextXML",
+        "fecha": "2026-11-25",
+        "campo": "front/article-meta/permissions/license",
+        "cita": "creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "id": "peerj2017_nanofibras_tem",
+      "titulo": "Nanofibras electrohiladas (TEM)",
+      "tipo": "fibras",
+      "tecnica": "TEM",
+      "pmcid": "PMC5738967",
+      "figura": "Fig. 4A",
+      "credito": "Hudecki et al. (2017), doi:10.7717/peerj.4125",
+      "licencia": "CC BY 4.0",
+      "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5738967/",
+      "adaptacion": "Recorte del panel TEM; máscara SAM ViT-B (micro-SAM) con referencia provisional.",
+      "escala": {
+        "nm_por_px": 0.7042,
+        "estado": "por confirmar",
+        "nota": "Barra de 50 nm = 71 px, medida por Codex; falta confirmación humana.",
+        "barra_px": 71,
+        "barra_nm": 50
+      },
+      "estado_revision": "referencia provisional de Codex; confirmación humana pendiente",
+      "n_instancias": 1,
+      "ids": [
+        1
+      ],
+      "pixeles_ignorados": 23373,
+      "ancho": 400,
+      "alto": 371,
+      "archivos": {
+        "original": "peerj2017_nanofibras_tem/original.png",
+        "mapa_ids": "peerj2017_nanofibras_tem/mapa_ids.json"
+      },
+      "autores": "Andrzej Hudecki; Joanna Gola; Saeid Ghavami; Magdalena Skonieczna; Jarosław Markowski; Wirginia Likus; Magdalena Lewandowska; Wojciech Maziarz; Marek J. Los",
+      "anio": 2017,
+      "doi": "10.7717/peerj.4125",
+      "evidencia": {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5738967/fullTextXML",
+        "fecha": "2026-11-25",
+        "campo": "front/article-meta/permissions/license",
+        "cita": "under the terms of the Creative Commons Attribution License"
+      }
+    }
+  ]
+}

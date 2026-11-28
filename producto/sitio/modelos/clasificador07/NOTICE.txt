@@ -1,0 +1,25 @@
+Nano2Predict - aviso sobre clasificador07_web.onnx
+SHA-256: da353c55c78c74e0d12c45f3e80bfb39445ee31aa826e4a052c4c15eeaa6fca1
+
+Este archivo es una obra derivada de DINOv2 ViT-B/14 (Meta AI) y SE MODIFICÓ.
+This file is a MODIFIED derivative work of DINOv2 ViT-B/14.
+
+Obra original
+  DINOv2 (código y pesos), Meta AI. Apache License 2.0.
+  https://github.com/facebookresearch/dinov2
+  Pesos usados: timm "vit_base_patch14_dinov2.lvd142m" (preentrenados en LVD-142M),
+  con licencia Apache-2.0 según su ficha:
+  https://huggingface.co/timm/vit_base_patch14_dinov2.lvd142m
+  Oquab et al., "DINOv2: Learning Robust Visual Features without Supervision", arXiv:2304.07193.
+
+Cambios hechos por Nano2Predict (noviembre de 2026; ver exportar_onnx.py en el repositorio)
+  1. Entrada adaptada a 224 x 224 píxeles (timm, img_size=224).
+  2. Exportación a ONNX (opset 17).
+  3. Se añadieron al grafo la unión del token CLS con la media de los parches, una
+     estandarización y una regresión logística propia de 7 clases con salida softmax.
+     Los pesos del codificador no se reentrenaron.
+  4. Cuantización de las multiplicaciones de matrices a 4 bits (MatMulNBits, bloques de 32).
+
+Licencia
+  El codificador se redistribuye bajo Apache License 2.0: ver LICENSE-DINOv2.txt en esta carpeta.
+  No implica respaldo de Meta ni de los autores. Se entrega sin garantías.

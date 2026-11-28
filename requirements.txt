@@ -1,0 +1,19 @@
+# Analisis inicial (src/, curation/, tests/)
+numpy
+pandas
+scipy
+statsmodels
+matplotlib
+plotly
+networkx
+requests
+lxml
+pyyaml
+pytest
+# Scripts de curation/ y modelos/ (importados en el codigo)
+pillow
+scikit-learn
+openpyxl
+rapidfuzz
+python-docx
+# Los cuadernos de Kabre (modelos/kabre) generan sus propios entornos con torch, timm y onnx; no se instalan aqui.

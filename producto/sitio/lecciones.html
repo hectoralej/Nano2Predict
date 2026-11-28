@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="es-CR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lecciones · Nano2Predict</title>
+  <meta name="description" content="Qué cambia cuando la partición se acerca a un caso real, qué se sostiene del proyecto, sus limitaciones y el siguiente experimento.">
+  <link rel="stylesheet" href="assets/css/sistema.css">
+</head>
+<body>
+
+<main class="pagina" id="contenido">
+
+  <header class="cabecera-pagina" data-modulo="base">
+    <p class="etiqueta-modulo" data-modulo="base">Lecciones</p>
+    <h1>Lecciones del proyecto</h1>
+    <p class="resumen">Cuando la partición se acerca a un caso real, las cifras bajan y a veces cambia la conclusión. Esta página muestra ese cambio, qué se sostiene, qué no y qué experimento sigue.</p>
+  </header>
+
+  <section class="seccion" id="mensaje" data-modulo="base">
+    <h2>Mensaje central</h2>
+    <p>La partición cambia la conclusión. Con partición aleatoria o por filas, un mismo modelo parece mejor, porque filas del mismo artículo o de la misma composición quedan a la vez en entrenamiento y en prueba. Con partición por artículo, por publicación o por composición reservada, el error sube o la métrica baja.</p>
+    <p>Abajo hay cuatro pares. Cada uno muestra la cifra optimista y la realista del mismo modelo. Use el interruptor para resaltar una u otra columna.</p>
+    <div class="acciones">
+      <button type="button" class="boton secundario" id="alternar-vista" aria-pressed="false">Ver partición optimista / realista</button>
+      <p class="interruptor-estado" id="estado-vista" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="seccion" id="par-ecotox" data-modulo="tox">
+    <h2>1. Ecotoxicidad con random forest</h2>
+    <p>Mismo modelo sobre el piloto NanoTox, con dos particiones. Al separar por artículos reservados, el R² cae casi a la mitad.</p>
+    <div class="tesis-par">
+      <p class="cifra-grande columna" data-columna="optimista" data-modulo="tox">
+        <span class="valor"><span data-cifra="tesis_rf_aleatoria"></span></span>
+        <span class="etiqueta">Optimista: partición aleatoria</span>
+        <span class="contexto">R² de ecotoxicidad. Filas de un mismo artículo pueden estar en entrenamiento y en prueba.</span>
+      </p>
+      <span class="flecha" aria-hidden="true">→</span>
+      <p class="cifra-grande columna" data-columna="realista" data-modulo="tox">
+        <span class="valor"><span data-cifra="tesis_rf_articulo"></span></span>
+        <span class="etiqueta">Realista: por artículos reservados</span>
+        <span class="contexto">R² de ecotoxicidad. Ningún artículo de prueba aparece en entrenamiento.</span>
+      </p>
+    </div>
+  </section>
+
+  <section class="seccion" id="par-cometa" data-modulo="tox">
+    <h2>2. Cometa en TiO₂ con división por publicación</h2>
+    <p>Reconstrucción aproximada de los datos de Furxhi. Dividir por filas hace que el error parezca bajo. Dividir por publicación, que es la prueba honesta para un dato de un artículo nuevo, lo sube.</p>
+    <div class="tesis-par">
+      <p class="cifra-grande columna" data-columna="optimista" data-modulo="tox">
+        <span class="valor"><span data-cifra="tesis_furxhi_filas"></span></span>
+        <span class="etiqueta">Optimista: división por filas</span>
+        <span class="contexto">Error en puntos de ADN en cola. Menor es mejor.</span>
+      </p>
+      <span class="flecha" aria-hidden="true">→</span>
+      <p class="cifra-grande columna" data-columna="realista" data-modulo="tox">
+        <span class="valor"><span data-cifra="tesis_furxhi_publicacion"></span></span>
+        <span class="etiqueta">Realista: división por publicación</span>
+        <span class="contexto">Error en puntos de ADN en cola. Menor es mejor.</span>
+      </p>
+    </div>
+  </section>
+
+  <section class="seccion" id="par-c07" data-modulo="vision">
+    <h2>3. Clasificador 07: NFFA frente a TEM y SEM</h2>
+    <p>El clasificador morfológico se mide en la prueba NFFA-SEM, con etiquetas humanas. Aplicado sin reentrenar a recortes propios de TEM y de SEM, el F1 macro cae de forma clara. El brazo entrenado con recortes propios mejora frente a NFFA solo en TEM.</p>
+    <div class="tesis-par">
+      <p class="cifra-grande columna" data-columna="optimista" data-modulo="vision">
+        <span class="valor"><span data-cifra="tesis_c07_nffa"></span></span>
+        <span class="etiqueta">Optimista: prueba NFFA-SEM</span>
+        <span class="contexto">F1 macro, 10 clases, etiquetas humanas.</span>
+      </p>
+      <span class="flecha" aria-hidden="true">→</span>
+      <div class="pares-realista">
+        <p class="cifra-grande columna" data-columna="realista" data-modulo="vision">
+          <span class="valor"><span data-cifra="tesis_c07_tem"></span></span>
+          <span class="etiqueta">Realista: TEM, transferencia directa</span>
+          <span class="contexto">F1 macro en recortes propios TEM, sin reentrenar.</span>
+        </p>
+        <p class="cifra-grande columna" data-columna="realista" data-modulo="vision">
+          <span class="valor"><span data-cifra="tesis_c07_sem"></span></span>
+          <span class="etiqueta">Realista: SEM, transferencia directa</span>
+          <span class="contexto">F1 macro en recortes propios SEM, sin reentrenar.</span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="par-mtt" data-modulo="tox">
+    <h2>4. MTT con fórmula: artículos nuevos frente a composiciones nuevas</h2>
+    <p>Extra Trees con fórmula sobre la viabilidad MTT a 24 h, a dosis conocida. En artículos originales reservados, la fórmula supera al mismo modelo con identidad de composición. En composiciones reservadas, empeora y la identidad queda por delante.</p>
+    <div class="tesis-par">
+      <p class="cifra-grande columna" data-columna="optimista" data-modulo="tox">
+        <span class="valor"><span data-cifra="tesis_mtt_formula_articulos"></span></span>
+        <span class="etiqueta">Optimista: artículos nuevos</span>
+        <span class="contexto">MAE en puntos de viabilidad. Tres artículos reservados, 6 curvas y 47 dosis. Menor es mejor.</span>
+      </p>
+      <span class="flecha" aria-hidden="true">→</span>
+      <p class="cifra-grande columna" data-columna="realista" data-modulo="tox">
+        <span class="valor"><span data-cifra="tesis_mtt_formula_composiciones"></span></span>
+        <span class="etiqueta">Realista: composiciones nuevas</span>
+        <span class="contexto">MAE en puntos de viabilidad, composiciones reservadas. Con identidad, en las mismas composiciones: <span data-cifra="tesis_mtt_identidad_composiciones"></span>.</span>
+      </p>
+    </div>
+  </section>
+
+  <section class="seccion" id="sostiene">
+    <h2>Qué se sostiene y qué no</h2>
+    <div class="tabla-contenedor">
+      <table class="tabla">
+        <caption>Una fila por módulo, con la decisión que se toma</caption>
+        <thead>
+          <tr><th scope="col">Módulo</th><th scope="col">Qué se sostiene y qué no</th><th scope="col">Decisión</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row"><span class="etiqueta-modulo" data-modulo="base">Bases de datos</span></th>
+            <td>El corpus de técnicas y la trazabilidad por fila se sostienen. La base de toxicidad es una copia de trabajo, sin aprobación.</td>
+            <td>Mantener como copia de trabajo. No presentarla como base final hasta su aprobación.</td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="etiqueta-modulo" data-modulo="vision">Clasificador 07</span></th>
+            <td>Se sostiene en su prueba NFFA-SEM. No transfiere de forma directa a TEM ni a SEM.</td>
+            <td>Mantener como referencia NFFA. Medir la transferencia con recortes propios revisados.</td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="etiqueta-modulo" data-modulo="vision">Segmentación SAM</span></th>
+            <td>Se sostiene una fibra aislada en un benchmark de dos paneles. Omite los nanocables en contacto. Las referencias son provisionales.</td>
+            <td>Exploratorio. No reportar conteos hasta tener máscaras revisadas y el checkpoint fijado.</td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="etiqueta-modulo" data-modulo="tox">MTT con fórmula</span></th>
+            <td>Mejora frente a la mediana y a identidad en artículos nuevos. No supera a identidad en composiciones reservadas.</td>
+            <td>Conservar identidad como comparador. La fórmula queda como candidata por artículo.</td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="etiqueta-modulo" data-modulo="tox">Ecotoxicidad</span></th>
+            <td>La mejora de la fórmula en Daphnia tiene un intervalo que incluye cero. La RF cae con partición por artículo.</td>
+            <td>Conservar la referencia vigente. Replicar con más artículos antes de escalar.</td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="etiqueta-modulo" data-modulo="tox">Genotoxicidad</span></th>
+            <td>El error del cometa sube al dividir por publicación. Añadir el protocolo al contexto empeora el cometa clásico.</td>
+            <td>Mantener la mediana como referencia. Rehacer la evaluación dividiendo por publicación.</td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="etiqueta-modulo" data-modulo="mlip">Física MLIP</span></th>
+            <td>ORB y MACE ordenan las caras del Cu igual. Gap y volumen no aportan a la predicción de toxicidad.</td>
+            <td>Demostración física. No entra en el predictor toxicológico.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="seccion" id="limitaciones" data-modulo="base">
+    <h2>Limitaciones</h2>
+    <div class="aviso">
+      <strong>Etiquetas de IA</strong>
+      <p>Parte de los recortes propios tiene una sola lectura de IA: <span data-cifra="c07_una_lectura_ia"></span>. Las métricas sobre esos recortes son exploratorias.</p>
+    </div>
+    <div class="aviso">
+      <strong>Referencias de segmentación provisionales</strong>
+      <p>El mejor IoU de fibra, <span data-cifra="sam_fibra_iou"></span>, sale de dos paneles con referencias provisionales. No es un desempeño general.</p>
+    </div>
+    <div class="aviso">
+      <strong>Base de toxicidad como copia de trabajo</strong>
+      <p>Las <span data-cifra="base_tox_filas"></span> filas están en estado simulacion_sin_aprobacion.</p>
+    </div>
+    <div class="aviso">
+      <strong>Claves no son artículos</strong>
+      <p>Hay <span data-cifra="base_tox_claves_procedencia"></span> claves de procedencia. No equivalen a esa cantidad de artículos independientes.</p>
+    </div>
+    <div class="aviso">
+      <strong>Escalas por confirmar</strong>
+      <p>La escala de algunas micrografías aún no está confirmada. Sin escala, las medidas se leen en píxeles.</p>
+    </div>
+    <div class="aviso">
+      <strong>Sin muestra enlazada de extremo a extremo</strong>
+      <p>Ninguna cifra de este sitio sale de una micrografía, una nanoforma y un ensayo de la misma muestra.</p>
+    </div>
+  </section>
+
+  <section class="seccion" id="siguiente" data-modulo="base">
+    <h2>Siguiente experimento</h2>
+    <p>Lo que sigue no está ejecutado. Sus resultados todavía no existen.</p>
+    <ol class="pasos">
+      <li><strong>Varias composiciones bajo un protocolo común</strong><p>Mismo medio de exposición, suero y control óptico para todas. Así el efecto de la composición se separa del efecto del protocolo.</p></li>
+      <li><strong>La misma nanoforma en varios medios</strong><p>Un solo tamaño y recubrimiento, medidos en el mismo medio de exposición, comparado entre medios.</p></li>
+      <li><strong>Artículos reservados de antemano</strong><p>Se reservan artículos y composiciones antes de entrenar, y la evaluación se hace una sola vez.</p></li>
+      <li><strong>Clasificador 07 frente a 60 paneles humanos</strong><p>Comparar la clasificación con una referencia humana independiente, por modalidad.</p></li>
+      <li><strong>Ajuste fino de micro-SAM</strong><p>Con máscaras revisadas, y con el checkpoint y el modo de inferencia explícitos.</p></li>
+    </ol>
+  </section>
+
+  <p class="apagado">Fuentes: datos/cifras.json, INFORME_CIERRE_NANO2PREDICT y CIFRAS_CLAVE_VERIFICADAS. Las cifras del sitio solo salen de cifras.json.</p>
+
+</main>
+
+<script type="module" src="assets/js/nucleo.js"></script>
+<script type="module" src="assets/js/lecciones.js"></script>
+</body>
+</html>

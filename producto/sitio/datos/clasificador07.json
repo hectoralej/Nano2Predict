@@ -1,0 +1,820 @@
+{
+  "fuente": [
+    "metricas_exp3.csv",
+    "metricas_exp3_alta_confianza.csv",
+    "INFORME_COMPLETO_CLASIFICADOR.md"
+  ],
+  "brazos": {
+    "a": "NFFA solo (transferencia directa)",
+    "b": "propios (modelo final)",
+    "c": "NFFA + propios",
+    "e": "NFFA-DI + propios (encoder especializado de NFFA)"
+  },
+  "protocolo": "Pliegues 5×3 por artículo; IC 95 % por remuestreo de artículos. F1 macro fuera de pliegue.",
+  "metricas_por_tecnica": [
+    {
+      "tecnica": "SEM",
+      "brazo": "a",
+      "n_paneles": 419,
+      "n_articulos": 156,
+      "f1_macro": 0.3056,
+      "ic95": [
+        0.2397,
+        0.3615
+      ],
+      "exactitud": 0.3771,
+      "clases_incluidas": "Fibres,Films_Coated_Surface,Particles,Powder,Porous_Sponge",
+      "clases_excluidas": "Nanowires(3),Biological(3)"
+    },
+    {
+      "tecnica": "SEM",
+      "brazo": "b",
+      "n_paneles": 419,
+      "n_articulos": 156,
+      "f1_macro": 0.6189,
+      "ic95": [
+        0.5002,
+        0.6864
+      ],
+      "exactitud": 0.6547,
+      "clases_incluidas": "Fibres,Films_Coated_Surface,Particles,Powder,Porous_Sponge",
+      "clases_excluidas": "Nanowires(3),Biological(3)"
+    },
+    {
+      "tecnica": "SEM",
+      "brazo": "c",
+      "n_paneles": 419,
+      "n_articulos": 156,
+      "f1_macro": 0.5801,
+      "ic95": [
+        0.4768,
+        0.663
+      ],
+      "exactitud": 0.6468,
+      "clases_incluidas": "Fibres,Films_Coated_Surface,Particles,Powder,Porous_Sponge",
+      "clases_excluidas": "Nanowires(3),Biological(3)"
+    },
+    {
+      "tecnica": "SEM",
+      "brazo": "e",
+      "n_paneles": 419,
+      "n_articulos": 156,
+      "f1_macro": 0.525,
+      "ic95": [
+        0.4265,
+        0.589
+      ],
+      "exactitud": 0.5704,
+      "clases_incluidas": "Fibres,Films_Coated_Surface,Particles,Powder,Porous_Sponge",
+      "clases_excluidas": "Nanowires(3),Biological(3)"
+    },
+    {
+      "tecnica": "TEM",
+      "brazo": "a",
+      "n_paneles": 519,
+      "n_articulos": 223,
+      "f1_macro": 0.1861,
+      "ic95": [
+        0.1447,
+        0.221
+      ],
+      "exactitud": 0.5395,
+      "clases_incluidas": "Nanowires,Fibres,Particles,Powder,Biological",
+      "clases_excluidas": "Films_Coated_Surface(0),Porous_Sponge(1)"
+    },
+    {
+      "tecnica": "TEM",
+      "brazo": "b",
+      "n_paneles": 519,
+      "n_articulos": 223,
+      "f1_macro": 0.3691,
+      "ic95": [
+        0.2645,
+        0.4291
+      ],
+      "exactitud": 0.8176,
+      "clases_incluidas": "Nanowires,Fibres,Particles,Powder,Biological",
+      "clases_excluidas": "Films_Coated_Surface(0),Porous_Sponge(1)"
+    },
+    {
+      "tecnica": "TEM",
+      "brazo": "c",
+      "n_paneles": 519,
+      "n_articulos": 223,
+      "f1_macro": 0.354,
+      "ic95": [
+        0.2272,
+        0.4619
+      ],
+      "exactitud": 0.8035,
+      "clases_incluidas": "Nanowires,Fibres,Particles,Powder,Biological",
+      "clases_excluidas": "Films_Coated_Surface(0),Porous_Sponge(1)"
+    },
+    {
+      "tecnica": "TEM",
+      "brazo": "e",
+      "n_paneles": 519,
+      "n_articulos": 223,
+      "f1_macro": 0.2575,
+      "ic95": [
+        0.1991,
+        0.3138
+      ],
+      "exactitud": 0.7476,
+      "clases_incluidas": "Nanowires,Fibres,Particles,Powder,Biological",
+      "clases_excluidas": "Films_Coated_Surface(0),Porous_Sponge(1)"
+    },
+    {
+      "tecnica": "HRTEM",
+      "brazo": "a",
+      "n_paneles": 78,
+      "n_articulos": 16,
+      "f1_macro": 0.6055,
+      "ic95": [
+        0.4117,
+        0.75
+      ],
+      "exactitud": 0.4231,
+      "clases_incluidas": "Particles",
+      "clases_excluidas": "Nanowires(0),Fibres(0),Films_Coated_Surface(0),Powder(3),Porous_Sponge(0),Biological(0)"
+    },
+    {
+      "tecnica": "HRTEM",
+      "brazo": "b",
+      "n_paneles": 78,
+      "n_articulos": 16,
+      "f1_macro": 0.7779,
+      "ic95": [
+        0.6167,
+        0.9794
+      ],
+      "exactitud": 0.6368,
+      "clases_incluidas": "Particles",
+      "clases_excluidas": "Nanowires(0),Fibres(0),Films_Coated_Surface(0),Powder(3),Porous_Sponge(0),Biological(0)"
+    },
+    {
+      "tecnica": "HRTEM",
+      "brazo": "c",
+      "n_paneles": 78,
+      "n_articulos": 16,
+      "f1_macro": 0.8232,
+      "ic95": [
+        0.69,
+        0.9884
+      ],
+      "exactitud": 0.7009,
+      "clases_incluidas": "Particles",
+      "clases_excluidas": "Nanowires(0),Fibres(0),Films_Coated_Surface(0),Powder(3),Porous_Sponge(0),Biological(0)"
+    },
+    {
+      "tecnica": "HRTEM",
+      "brazo": "e",
+      "n_paneles": 78,
+      "n_articulos": 16,
+      "f1_macro": 0.8172,
+      "ic95": [
+        0.7256,
+        0.9507
+      ],
+      "exactitud": 0.6923,
+      "clases_incluidas": "Particles",
+      "clases_excluidas": "Nanowires(0),Fibres(0),Films_Coated_Surface(0),Powder(3),Porous_Sponge(0),Biological(0)"
+    },
+    {
+      "tecnica": "cryoTEM",
+      "brazo": "a",
+      "n_paneles": 11,
+      "n_articulos": 3,
+      "f1_macro": 0.3077,
+      "ic95": [
+        0.0,
+        1.0
+      ],
+      "exactitud": 0.1818,
+      "clases_incluidas": "Particles",
+      "clases_excluidas": "Nanowires(0),Fibres(0),Films_Coated_Surface(0),Powder(0),Porous_Sponge(0),Biological(0)"
+    },
+    {
+      "tecnica": "cryoTEM",
+      "brazo": "b",
+      "n_paneles": 11,
+      "n_articulos": 3,
+      "f1_macro": 1.0,
+      "ic95": [
+        1.0,
+        1.0
+      ],
+      "exactitud": 1.0,
+      "clases_incluidas": "Particles",
+      "clases_excluidas": "Nanowires(0),Fibres(0),Films_Coated_Surface(0),Powder(0),Porous_Sponge(0),Biological(0)"
+    },
+    {
+      "tecnica": "cryoTEM",
+      "brazo": "c",
+      "n_paneles": 11,
+      "n_articulos": 3,
+      "f1_macro": 0.9349,
+      "ic95": [
+        0.8727,
+        1.0
+      ],
+      "exactitud": 0.8788,
+      "clases_incluidas": "Particles",
+      "clases_excluidas": "Nanowires(0),Fibres(0),Films_Coated_Surface(0),Powder(0),Porous_Sponge(0),Biological(0)"
+    },
+    {
+      "tecnica": "cryoTEM",
+      "brazo": "e",
+      "n_paneles": 11,
+      "n_articulos": 3,
+      "f1_macro": 1.0,
+      "ic95": [
+        1.0,
+        1.0
+      ],
+      "exactitud": 1.0,
+      "clases_incluidas": "Particles",
+      "clases_excluidas": "Nanowires(0),Fibres(0),Films_Coated_Surface(0),Powder(0),Porous_Sponge(0),Biological(0)"
+    },
+    {
+      "tecnica": "TEM_negstain",
+      "brazo": "a",
+      "n_paneles": 20,
+      "n_articulos": 14,
+      "f1_macro": 0.7742,
+      "ic95": [
+        0.5712,
+        0.9333
+      ],
+      "exactitud": 0.6,
+      "clases_incluidas": "Particles",
+      "clases_excluidas": "Nanowires(2),Fibres(0),Films_Coated_Surface(0),Powder(1),Porous_Sponge(0),Biological(0)"
+    },
+    {
+      "tecnica": "TEM_negstain",
+      "brazo": "b",
+      "n_paneles": 20,
+      "n_articulos": 14,
+      "f1_macro": 0.9174,
+      "ic95": [
+        0.7986,
+        1.0
+      ],
+      "exactitud": 0.85,
+      "clases_incluidas": "Particles",
+      "clases_excluidas": "Nanowires(2),Fibres(0),Films_Coated_Surface(0),Powder(1),Porous_Sponge(0),Biological(0)"
+    },
+    {
+      "tecnica": "TEM_negstain",
+      "brazo": "c",
+      "n_paneles": 20,
+      "n_articulos": 14,
+      "f1_macro": 0.9174,
+      "ic95": [
+        0.8216,
+        1.0
+      ],
+      "exactitud": 0.85,
+      "clases_incluidas": "Particles",
+      "clases_excluidas": "Nanowires(2),Fibres(0),Films_Coated_Surface(0),Powder(1),Porous_Sponge(0),Biological(0)"
+    },
+    {
+      "tecnica": "TEM_negstain",
+      "brazo": "e",
+      "n_paneles": 20,
+      "n_articulos": 14,
+      "f1_macro": 0.8783,
+      "ic95": [
+        0.7,
+        1.0
+      ],
+      "exactitud": 0.7833,
+      "clases_incluidas": "Particles",
+      "clases_excluidas": "Nanowires(2),Fibres(0),Films_Coated_Surface(0),Powder(1),Porous_Sponge(0),Biological(0)"
+    },
+    {
+      "tecnica": "STEM",
+      "brazo": "a",
+      "n_paneles": 11,
+      "n_articulos": 8,
+      "f1_macro": 0.625,
+      "ic95": [
+        0.2996,
+        0.9333
+      ],
+      "exactitud": 0.4545,
+      "clases_incluidas": "Particles",
+      "clases_excluidas": "Nanowires(0),Fibres(0),Films_Coated_Surface(0),Powder(0),Porous_Sponge(0),Biological(0)"
+    },
+    {
+      "tecnica": "STEM",
+      "brazo": "b",
+      "n_paneles": 11,
+      "n_articulos": 8,
+      "f1_macro": 0.9683,
+      "ic95": [
+        0.9231,
+        1.0
+      ],
+      "exactitud": 0.9394,
+      "clases_incluidas": "Particles",
+      "clases_excluidas": "Nanowires(0),Fibres(0),Films_Coated_Surface(0),Powder(0),Porous_Sponge(0),Biological(0)"
+    },
+    {
+      "tecnica": "STEM",
+      "brazo": "c",
+      "n_paneles": 11,
+      "n_articulos": 8,
+      "f1_macro": 0.9667,
+      "ic95": [
+        0.9167,
+        1.0
+      ],
+      "exactitud": 0.9394,
+      "clases_incluidas": "Particles",
+      "clases_excluidas": "Nanowires(0),Fibres(0),Films_Coated_Surface(0),Powder(0),Porous_Sponge(0),Biological(0)"
+    },
+    {
+      "tecnica": "STEM",
+      "brazo": "e",
+      "n_paneles": 11,
+      "n_articulos": 8,
+      "f1_macro": 0.836,
+      "ic95": [
+        0.614,
+        0.9859
+      ],
+      "exactitud": 0.7273,
+      "clases_incluidas": "Particles",
+      "clases_excluidas": "Nanowires(0),Fibres(0),Films_Coated_Surface(0),Powder(0),Porous_Sponge(0),Biological(0)"
+    },
+    {
+      "tecnica": "TODAS",
+      "brazo": "a",
+      "n_paneles": 1058,
+      "n_articulos": 351,
+      "f1_macro": 0.2238,
+      "ic95": [
+        0.1814,
+        0.2593
+      ],
+      "exactitud": 0.4631,
+      "clases_incluidas": "Nanowires,Fibres,Films_Coated_Surface,Particles,Powder,Porous_Sponge,Biological",
+      "clases_excluidas": null
+    },
+    {
+      "tecnica": "TODAS",
+      "brazo": "b",
+      "n_paneles": 1058,
+      "n_articulos": 351,
+      "f1_macro": 0.424,
+      "ic95": [
+        0.3522,
+        0.4772
+      ],
+      "exactitud": 0.7435,
+      "clases_incluidas": "Nanowires,Fibres,Films_Coated_Surface,Particles,Powder,Porous_Sponge,Biological",
+      "clases_excluidas": null
+    },
+    {
+      "tecnica": "TODAS",
+      "brazo": "c",
+      "n_paneles": 1058,
+      "n_articulos": 351,
+      "f1_macro": 0.4006,
+      "ic95": [
+        0.3292,
+        0.4539
+      ],
+      "exactitud": 0.7369,
+      "clases_incluidas": "Nanowires,Fibres,Films_Coated_Surface,Particles,Powder,Porous_Sponge,Biological",
+      "clases_excluidas": null
+    },
+    {
+      "tecnica": "TODAS",
+      "brazo": "e",
+      "n_paneles": 1058,
+      "n_articulos": 351,
+      "f1_macro": 0.3353,
+      "ic95": [
+        0.2798,
+        0.373
+      ],
+      "exactitud": 0.6764,
+      "clases_incluidas": "Nanowires,Fibres,Films_Coated_Surface,Particles,Powder,Porous_Sponge,Biological",
+      "clases_excluidas": null
+    }
+  ],
+  "subconjunto_alta_confianza": [
+    {
+      "tecnica": "SEM",
+      "brazo": "a",
+      "n_paneles": 62,
+      "n_articulos": 39,
+      "f1_macro": 0.4393,
+      "ic95": [
+        0.2941,
+        0.567
+      ],
+      "exactitud": 0.4032,
+      "clases_incluidas": "Films_Coated_Surface,Particles,Powder,Porous_Sponge",
+      "clases_excluidas": "Nanowires(0),Fibres(4),Biological(0)"
+    },
+    {
+      "tecnica": "SEM",
+      "brazo": "b",
+      "n_paneles": 62,
+      "n_articulos": 39,
+      "f1_macro": 0.575,
+      "ic95": [
+        0.4087,
+        0.7434
+      ],
+      "exactitud": 0.6935,
+      "clases_incluidas": "Films_Coated_Surface,Particles,Powder,Porous_Sponge",
+      "clases_excluidas": "Nanowires(0),Fibres(4),Biological(0)"
+    },
+    {
+      "tecnica": "SEM",
+      "brazo": "c",
+      "n_paneles": 62,
+      "n_articulos": 39,
+      "f1_macro": 0.5698,
+      "ic95": [
+        0.3844,
+        0.7195
+      ],
+      "exactitud": 0.6774,
+      "clases_incluidas": "Films_Coated_Surface,Particles,Powder,Porous_Sponge",
+      "clases_excluidas": "Nanowires(0),Fibres(4),Biological(0)"
+    },
+    {
+      "tecnica": "SEM",
+      "brazo": "e",
+      "n_paneles": 62,
+      "n_articulos": 39,
+      "f1_macro": 0.5359,
+      "ic95": [
+        0.3787,
+        0.6537
+      ],
+      "exactitud": 0.5753,
+      "clases_incluidas": "Films_Coated_Surface,Particles,Powder,Porous_Sponge",
+      "clases_excluidas": "Nanowires(0),Fibres(4),Biological(0)"
+    },
+    {
+      "tecnica": "TEM",
+      "brazo": "a",
+      "n_paneles": 60,
+      "n_articulos": 44,
+      "f1_macro": 0.8043,
+      "ic95": [
+        0.7,
+        0.887
+      ],
+      "exactitud": 0.6333,
+      "clases_incluidas": "Particles",
+      "clases_excluidas": "Nanowires(2),Fibres(3),Films_Coated_Surface(0),Powder(2),Porous_Sponge(0),Biological(0)"
+    },
+    {
+      "tecnica": "TEM",
+      "brazo": "b",
+      "n_paneles": 60,
+      "n_articulos": 44,
+      "f1_macro": 0.9095,
+      "ic95": [
+        0.8535,
+        0.9576
+      ],
+      "exactitud": 0.8333,
+      "clases_incluidas": "Particles",
+      "clases_excluidas": "Nanowires(2),Fibres(3),Films_Coated_Surface(0),Powder(2),Porous_Sponge(0),Biological(0)"
+    },
+    {
+      "tecnica": "TEM",
+      "brazo": "c",
+      "n_paneles": 60,
+      "n_articulos": 44,
+      "f1_macro": 0.9006,
+      "ic95": [
+        0.829,
+        0.9564
+      ],
+      "exactitud": 0.8056,
+      "clases_incluidas": "Particles",
+      "clases_excluidas": "Nanowires(2),Fibres(3),Films_Coated_Surface(0),Powder(2),Porous_Sponge(0),Biological(0)"
+    },
+    {
+      "tecnica": "TEM",
+      "brazo": "e",
+      "n_paneles": 60,
+      "n_articulos": 44,
+      "f1_macro": 0.8648,
+      "ic95": [
+        0.7924,
+        0.9229
+      ],
+      "exactitud": 0.7389,
+      "clases_incluidas": "Particles",
+      "clases_excluidas": "Nanowires(2),Fibres(3),Films_Coated_Surface(0),Powder(2),Porous_Sponge(0),Biological(0)"
+    },
+    {
+      "tecnica": "HRTEM",
+      "brazo": "a",
+      "n_paneles": 10,
+      "n_articulos": 7,
+      "f1_macro": 0.6667,
+      "ic95": [
+        0.2,
+        0.9091
+      ],
+      "exactitud": 0.5,
+      "clases_incluidas": "Particles",
+      "clases_excluidas": "Nanowires(0),Fibres(0),Films_Coated_Surface(0),Powder(0),Porous_Sponge(0),Biological(0)"
+    },
+    {
+      "tecnica": "HRTEM",
+      "brazo": "b",
+      "n_paneles": 10,
+      "n_articulos": 7,
+      "f1_macro": 1.0,
+      "ic95": [
+        1.0,
+        1.0
+      ],
+      "exactitud": 1.0,
+      "clases_incluidas": "Particles",
+      "clases_excluidas": "Nanowires(0),Fibres(0),Films_Coated_Surface(0),Powder(0),Porous_Sponge(0),Biological(0)"
+    },
+    {
+      "tecnica": "HRTEM",
+      "brazo": "c",
+      "n_paneles": 10,
+      "n_articulos": 7,
+      "f1_macro": 0.9474,
+      "ic95": [
+        0.8421,
+        1.0
+      ],
+      "exactitud": 0.9,
+      "clases_incluidas": "Particles",
+      "clases_excluidas": "Nanowires(0),Fibres(0),Films_Coated_Surface(0),Powder(0),Porous_Sponge(0),Biological(0)"
+    },
+    {
+      "tecnica": "HRTEM",
+      "brazo": "e",
+      "n_paneles": 10,
+      "n_articulos": 7,
+      "f1_macro": 0.8866,
+      "ic95": [
+        0.7047,
+        0.9667
+      ],
+      "exactitud": 0.8,
+      "clases_incluidas": "Particles",
+      "clases_excluidas": "Nanowires(0),Fibres(0),Films_Coated_Surface(0),Powder(0),Porous_Sponge(0),Biological(0)"
+    },
+    {
+      "tecnica": "TEM_negstain",
+      "brazo": "a",
+      "n_paneles": 7,
+      "n_articulos": 5,
+      "f1_macro": 0.9231,
+      "ic95": [
+        0.7692,
+        1.0
+      ],
+      "exactitud": 0.8571,
+      "clases_incluidas": "Particles",
+      "clases_excluidas": "Nanowires(0),Fibres(0),Films_Coated_Surface(0),Powder(0),Porous_Sponge(0),Biological(0)"
+    },
+    {
+      "tecnica": "TEM_negstain",
+      "brazo": "b",
+      "n_paneles": 7,
+      "n_articulos": 5,
+      "f1_macro": 1.0,
+      "ic95": [
+        1.0,
+        1.0
+      ],
+      "exactitud": 1.0,
+      "clases_incluidas": "Particles",
+      "clases_excluidas": "Nanowires(0),Fibres(0),Films_Coated_Surface(0),Powder(0),Porous_Sponge(0),Biological(0)"
+    },
+    {
+      "tecnica": "TEM_negstain",
+      "brazo": "c",
+      "n_paneles": 7,
+      "n_articulos": 5,
+      "f1_macro": 1.0,
+      "ic95": [
+        1.0,
+        1.0
+      ],
+      "exactitud": 1.0,
+      "clases_incluidas": "Particles",
+      "clases_excluidas": "Nanowires(0),Fibres(0),Films_Coated_Surface(0),Powder(0),Porous_Sponge(0),Biological(0)"
+    },
+    {
+      "tecnica": "TEM_negstain",
+      "brazo": "e",
+      "n_paneles": 7,
+      "n_articulos": 5,
+      "f1_macro": 1.0,
+      "ic95": [
+        1.0,
+        1.0
+      ],
+      "exactitud": 1.0,
+      "clases_incluidas": "Particles",
+      "clases_excluidas": "Nanowires(0),Fibres(0),Films_Coated_Surface(0),Powder(0),Porous_Sponge(0),Biological(0)"
+    },
+    {
+      "tecnica": "TODAS",
+      "brazo": "a",
+      "n_paneles": 141,
+      "n_articulos": 86,
+      "f1_macro": 0.331,
+      "ic95": [
+        0.2409,
+        0.3953
+      ],
+      "exactitud": 0.539,
+      "clases_incluidas": "Fibres,Films_Coated_Surface,Particles,Powder,Porous_Sponge",
+      "clases_excluidas": "Nanowires(2),Biological(0)"
+    },
+    {
+      "tecnica": "TODAS",
+      "brazo": "b",
+      "n_paneles": 141,
+      "n_articulos": 86,
+      "f1_macro": 0.6288,
+      "ic95": [
+        0.4313,
+        0.7584
+      ],
+      "exactitud": 0.7943,
+      "clases_incluidas": "Fibres,Films_Coated_Surface,Particles,Powder,Porous_Sponge",
+      "clases_excluidas": "Nanowires(2),Biological(0)"
+    },
+    {
+      "tecnica": "TODAS",
+      "brazo": "c",
+      "n_paneles": 141,
+      "n_articulos": 86,
+      "f1_macro": 0.562,
+      "ic95": [
+        0.3703,
+        0.6839
+      ],
+      "exactitud": 0.7683,
+      "clases_incluidas": "Fibres,Films_Coated_Surface,Particles,Powder,Porous_Sponge",
+      "clases_excluidas": "Nanowires(2),Biological(0)"
+    },
+    {
+      "tecnica": "TODAS",
+      "brazo": "e",
+      "n_paneles": 141,
+      "n_articulos": 86,
+      "f1_macro": 0.5605,
+      "ic95": [
+        0.4151,
+        0.6386
+      ],
+      "exactitud": 0.6879,
+      "clases_incluidas": "Fibres,Films_Coated_Surface,Particles,Powder,Porous_Sponge",
+      "clases_excluidas": "Nanowires(2),Biological(0)"
+    }
+  ],
+  "nffa_f1_por_clase_4_1": {
+    "exactitud": 0.948,
+    "f1_macro": 0.937,
+    "n_imagenes": 4227,
+    "f1_por_clase": {
+      "Biological": 0.979,
+      "Particles": 0.961,
+      "Fibres": 0.966,
+      "Patterned_surface": 0.945,
+      "Films_Coated_Surface": 0.762,
+      "Porous_Sponge": 0.973,
+      "MEMS_devices_and_electrodes": 0.944,
+      "Powder": 0.95,
+      "Nanowires": 0.964,
+      "Tips": 0.924
+    }
+  },
+  "f1_por_clase_modelo_final_4_3": [
+    {
+      "clase": "Particles",
+      "TEM": {
+        "f1": 0.91,
+        "n": 439
+      },
+      "SEM": {
+        "f1": 0.72,
+        "n": 197
+      },
+      "Todas": {
+        "f1": 0.85,
+        "n": 750
+      }
+    },
+    {
+      "clase": "Fibres",
+      "TEM": {
+        "f1": 0.53,
+        "n": 13
+      },
+      "SEM": {
+        "f1": 0.89,
+        "n": 23
+      },
+      "Todas": {
+        "f1": 0.76,
+        "n": 36
+      }
+    },
+    {
+      "clase": "Powder",
+      "TEM": {
+        "f1": 0.34,
+        "n": 48
+      },
+      "SEM": {
+        "f1": 0.62,
+        "n": 116
+      },
+      "Todas": {
+        "f1": 0.53,
+        "n": 168
+      }
+    },
+    {
+      "clase": "Porous_Sponge",
+      "TEM": {
+        "f1": null,
+        "n": 1
+      },
+      "SEM": {
+        "f1": 0.57,
+        "n": 54
+      },
+      "Todas": {
+        "f1": 0.5,
+        "n": 55
+      }
+    },
+    {
+      "clase": "Films_Coated_Surface",
+      "TEM": {
+        "f1": null,
+        "n": 0
+      },
+      "SEM": {
+        "f1": 0.29,
+        "n": 23
+      },
+      "Todas": {
+        "f1": 0.23,
+        "n": 23
+      }
+    },
+    {
+      "clase": "Nanowires",
+      "TEM": {
+        "f1": 0.07,
+        "n": 10
+      },
+      "SEM": {
+        "f1": 0.0,
+        "n": 3
+      },
+      "Todas": {
+        "f1": 0.05,
+        "n": 15
+      }
+    },
+    {
+      "clase": "Biological",
+      "TEM": {
+        "f1": 0.0,
+        "n": 8
+      },
+      "SEM": {
+        "f1": 0.11,
+        "n": 3
+      },
+      "Todas": {
+        "f1": 0.04,
+        "n": 11
+      }
+    }
+  ],
+  "contraste_4_2_vs_csv": "ok",
+  "limitaciones": [
+    "85 % de las etiquetas propias tiene una sola lectura de IA; métricas exploratorias.",
+    "Clases minoritarias (Nanowires, Biological) con menos de 15 ejemplos.",
+    "Falta evaluación contra la referencia humana (control de 60 paneles y reserva de 250)."
+  ]
+}

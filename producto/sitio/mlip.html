@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="es-CR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Física · Potenciales interatómicos (MLIP) · Nano2Predict</title>
+  <meta name="description" content="ORB y MACE, potenciales interatómicos preentrenados: energía superficial del Cu, relajación y dinámica de una losa, y su relación con la predicción de toxicidad.">
+  <link rel="stylesheet" href="assets/css/sistema.css">
+</head>
+<body>
+
+<main class="pagina" id="contenido">
+
+  <header class="cabecera-pagina" data-modulo="mlip">
+    <p class="etiqueta-modulo" data-modulo="mlip">Física MLIP</p>
+    <h1>Física · Potenciales interatómicos (MLIP)</h1>
+    <p class="resumen">ORB y MACE son potenciales interatómicos preentrenados. Permiten calcular propiedades de cristales y superficies sin DFT masivo. El cómputo se hizo en Kabré (CeNAT), con GPU L40S.</p>
+  </header>
+
+  <section class="seccion" id="cu111">
+    <h2>Cu(111) como ejemplo</h2>
+    <p>La losa de cobre (111) es el caso de prueba. Se relajó con MACE y luego se hizo una dinámica corta a 300 K en vacío. Los dos videos muestran el resultado.</p>
+
+    <div class="rejilla-2">
+      <figure class="figura">
+        <picture>
+          <source srcset="assets/img/mlip/mlip_cu111_3d_mace-800.webp 800w, assets/img/mlip/mlip_cu111_3d_mace-1600.webp 1600w" type="image/webp">
+          <img src="assets/img/mlip/mlip_cu111_3d_mace.png" width="1800" height="1100" loading="lazy"
+               alt="Render 3D de la losa Cu(111) de 144 átomos con un adátomo, relajada con MACE. Vista oblicua y vista normal al plano.">
+        </picture>
+        <figcaption><strong>Figura 1.</strong> Losa Cu(111) de <span data-cifra="mlip_cu_losa_atomos"></span> átomos con un adátomo, relajada con MACE: vista oblicua y vista normal al plano.
+          <span class="credito">Nano2Predict, 2026. Licencia propia del equipo.</span></figcaption>
+      </figure>
+
+      <div>
+        <figure class="figura">
+          <video controls playsinline preload="metadata" muted aria-describedby="video-relajacion-desc"
+                 style="width:100%;height:auto">
+            <source src="assets/video/mlip_expo_web_01_relajacion_cu111_3d.mp4" type="video/mp4">
+            Tu navegador no reproduce este video. La descripción está abajo.
+          </video>
+          <figcaption><strong>Video 1.</strong> Relajación MACE de Cu(111) con adátomo.
+            <span class="credito">Nano2Predict, 2026.</span></figcaption>
+        </figure>
+        <p class="pequeno" id="video-relajacion-desc">Descripción: video 3D de la relajación MACE de Cu(111) con adátomo.</p>
+
+        <figure class="figura">
+          <video controls playsinline preload="metadata" muted aria-describedby="video-termico-desc"
+                 style="width:100%;height:auto">
+            <source src="assets/video/mlip_expo_web_02_dinamica_cu111_3d.mp4" type="video/mp4">
+            Tu navegador no reproduce este video. La descripción está abajo.
+          </video>
+          <figcaption><strong>Video 2.</strong> Dinámica corta de Cu(111), <span data-cifra="mlip_langevin_ps"></span> ps a <span data-cifra="mlip_langevin_temp_k"></span> K, en vacío.
+            <span class="credito">Nano2Predict, 2026.</span></figcaption>
+        </figure>
+        <p class="pequeno" id="video-termico-desc">Descripción: video 3D de la dinámica corta de Cu(111), en vacío. Es una demostración de vibraciones, no una simulación de producción.</p>
+      </div>
+    </div>
+
+    <div id="visor3d"></div>
+  </section>
+
+  <section class="seccion" id="energia-por-cara">
+    <h2>Energía superficial γ por cara</h2>
+    <p>Las energías se calcularon para losas limpias de Cu. Con ambos potenciales, la cara (111) es la de menor energía superficial, seguida de (100) y (110).</p>
+
+    <div class="cifras-fila">
+      <p class="cifra-grande" data-modulo="mlip">
+        <span class="valor"><span data-cifra="mlip_cu111_orb"></span></span>
+        <span class="etiqueta">γ de Cu(111) con ORB</span>
+        <span class="contexto">Losa limpia, corrida 03, Kabré. J/m².</span>
+      </p>
+      <p class="cifra-grande" data-modulo="mlip">
+        <span class="valor"><span data-cifra="mlip_cu111_mace"></span></span>
+        <span class="etiqueta">γ de Cu(111) con MACE</span>
+        <span class="contexto">Losa limpia, corrida 03, Kabré. J/m².</span>
+      </p>
+    </div>
+
+    <figure class="figura">
+      <picture>
+        <source srcset="assets/img/mlip/mlip_energia_por_cara_cu111-800.webp 800w, assets/img/mlip/mlip_energia_por_cara_cu111-1600.webp 1600w" type="image/webp">
+        <img src="assets/img/mlip/mlip_energia_por_cara_cu111.png" width="1900" height="760" loading="lazy"
+             alt="Izquierda: vista lateral de la losa Cu(111) por capas. Derecha: energía superficial de las caras (111), (100) y (110) con ORB y MACE.">
+      </picture>
+      <figcaption><strong>Figura 2.</strong> Energía superficial de caras limpias de Cu: (111) &lt; (100) &lt; (110) con ambos modelos.
+        <span class="credito">Nano2Predict, 2026.</span></figcaption>
+    </figure>
+
+    <h3>Tabla y gráfico de γ</h3>
+    <p class="pequeno">Los valores salen de <code>datos/mlip.json</code>. Las barras sólidas son ORB y las barras con contorno son MACE.</p>
+
+    <div id="gamma-grafico"><div class="cargando" role="status" aria-live="polite">Cargando gráfico</div></div>
+    <div id="gamma-tabla"><div class="cargando" role="status" aria-live="polite">Cargando tabla</div></div>
+    <p id="gamma-orden" class="pequeno" role="status"></p>
+  </section>
+
+  <section class="seccion" id="simulacion">
+    <h2>Detalles de la simulación</h2>
+    <ul>
+      <li>Losa de <span data-cifra="mlip_cu_losa_atomos"></span> átomos de Cu(111), más un adátomo: <span data-cifra="mlip_cu_losa_atomos_adatomo"></span> átomos en total. Las dos capas inferiores quedaron fijas.</li>
+      <li>Fuerzas finales: <span data-cifra="mlip_fuerza_final_a"></span> y <span data-cifra="mlip_fuerza_final_b"></span> eV/Å. El umbral de relajación es <span data-cifra="mlip_umbral_fuerza"></span> eV/Å, y ambas quedaron por debajo.</li>
+      <li>Dinámica de Langevin de <span data-cifra="mlip_langevin_ps"></span> ps a <span data-cifra="mlip_langevin_temp_k"></span> K. La media observada fue de <span data-cifra="mlip_langevin_media_k"></span> K, por debajo de la consigna.</li>
+    </ul>
+
+    <figure class="figura">
+      <picture>
+        <source srcset="assets/img/mlip/mlip_control_termico_cu111-800.webp 800w, assets/img/mlip/mlip_control_termico_cu111-1600.webp 1600w" type="image/webp">
+        <img src="assets/img/mlip/mlip_control_termico_cu111.png" width="1024" height="768" loading="lazy"
+             alt="Temperatura y energía potencial frente al tiempo en la dinámica corta de Cu(111) a 300 K. La temperatura oscila alrededor de la consigna.">
+      </picture>
+      <figcaption><strong>Figura 3.</strong> Control térmico de la dinámica corta. La temperatura oscila alrededor de la consigna. Demostración, no producción.
+        <span class="credito">Nano2Predict, 2026.</span></figcaption>
+    </figure>
+
+    <p>La trayectoria de la dinámica corta se guardó en un archivo extxyz editable en OVITO. Los fotogramas posteriores a los primeros 0,5 ps forman el video térmico.</p>
+  </section>
+
+  <section class="seccion" id="cobertura">
+    <h2>Cobertura sobre las entradas prioritarias de toxicidad</h2>
+    <p>Se calcularon descriptores con MLIP para las entradas prioritarias de toxicidad. La cobertura quedó así:</p>
+
+    <div class="cifras-fila">
+      <p class="cifra-grande" data-modulo="mlip">
+        <span class="valor"><span data-cifra="mlip_prioritarias_gap_volumen"></span></span>
+        <span class="etiqueta">entradas con gap y volumen</span>
+        <span class="contexto">Entradas prioritarias de toxicidad (de <span data-cifra="mlip_prioritarias"></span> en total).</span>
+      </p>
+      <p class="cifra-grande" data-modulo="mlip">
+        <span class="valor"><span data-cifra="mlip_prioritarias_gamma"></span></span>
+        <span class="etiqueta">entradas con γ</span>
+        <span class="contexto">Entradas prioritarias de toxicidad con energía superficial.</span>
+      </p>
+      <p class="cifra-grande" data-modulo="mlip">
+        <span class="valor"><span data-cifra="mlip_prioritarias_wulff"></span></span>
+        <span class="etiqueta">construcciones de Wulff</span>
+        <span class="contexto">Con ambos potenciales.</span>
+      </p>
+    </div>
+
+    <p>En el piloto de caras convergieron <span data-cifra="mlip_convergencia_piloto"></span>. Los gaps calculados fueron <span data-cifra="base_mlip_gaps_calculados"></span> y los estimados <span data-cifra="base_mlip_gaps_estimados"></span>.</p>
+
+    <figure class="figura">
+      <picture>
+        <source srcset="assets/img/mlip/mlip_alignn_vs_hse-800.webp 800w, assets/img/mlip/mlip_alignn_vs_hse-1600.webp 1600w" type="image/webp">
+        <img src="assets/img/mlip/mlip_alignn_vs_hse.png" width="884" height="850" loading="lazy"
+             alt="Dispersión del gap ALIGNN frente al gap HSE06 de referencia, con la línea de identidad. Muchos valores ALIGNN están cerca de cero mientras el HSE06 va de 1 a 4 eV.">
+      </picture>
+      <figcaption><strong>Figura 4.</strong> ALIGNN frente a HSE06 (n = <span data-cifra="tox_alignn_hse_n"></span>, RMSE <span data-cifra="tox_alignn_hse_rmse"></span>). El gap ALIGNN no sirve como descriptor fuerte.
+        <span class="credito">Nano2Predict. Referencia HSE06: Kim et al. 2020.</span></figcaption>
+    </figure>
+  </section>
+
+  <section class="seccion" id="conexion-toxicidad">
+    <h2>Conexión con toxicidad</h2>
+    <p>Estos descriptores no mejoraron la predicción de toxicidad. En Ecotox, el cambio de gap + volumen frente a oxidación fue <span data-cifra="tox_gap_volumen_delta"></span>. Su intervalo incluye 0. Para γ frente a gap + volumen, el cambio fue <span data-cifra="tox_gamma_wulff_delta"></span>, también con intervalo que incluye 0.</p>
+    <p>La estabilidad calculada no es la disolución medida. Pourbaix describe equilibrio termodinámico en agua. La liberación de iones medida en una muestra depende de otras condiciones. Pourbaix no mejoró frente a oxidación: el cambio fue <span data-cifra="tox_pourbaix_oxidacion"></span>.</p>
+    <p><a class="enlace-modulo" href="toxicidad.html">Ver el módulo de toxicidad</a></p>
+  </section>
+
+  <section class="seccion" id="limitaciones">
+    <h2>Limitaciones</h2>
+    <div class="aviso">
+      <strong>Qué no demuestra este módulo</strong>
+      <ul>
+        <li>Au queda <span data-cifra="mlip_au_vs_tran"></span> por debajo de la referencia de Tran. Está fuera de margen.</li>
+        <li>ORB y MACE discrepan en <span data-cifra="mlip_discrepancias_orb_mace"></span>.</li>
+        <li>ALIGNN falla en <span data-cifra="mlip_alignn_falla"></span>.</li>
+        <li>La puerta estructural G1 sigue abierta. No se alcanzó el umbral de coincidencias.</li>
+        <li>Quedaron <span data-cifra="mlip_caras_candidatas_dft"></span> caras candidatas a DFT. Son candidatas: no son cálculos DFT terminados.</li>
+        <li>Las energías son estimaciones de potenciales preentrenados, sin validación experimental en esta página.</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<script type="module" src="assets/js/nucleo.js"></script>
+<script type="module" src="assets/js/mlip.js"></script>
+<script type="module">
+  import { montarVisor3D } from './componentes/visor3d.js';
+  montarVisor3D(document.getElementById('visor3d'), { datos: 'datos/cu111/relajacion.json' })
+    .catch(e => { console.error(e); document.getElementById('visor3d').innerHTML = '<p class="aviso">No se pudo cargar el visor 3D.</p>'; });
+</script>
+</body>
+</html>

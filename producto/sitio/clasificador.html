@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="es-CR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clasificador morfológico 07 · Nano2Predict</title>
+  <meta name="description" content="Clasificador de morfología y dimensionalidad para micrografías TEM y SEM: qué funciona, con qué datos y qué no demuestra todavía.">
+  <link rel="stylesheet" href="assets/css/sistema.css">
+</head>
+<body>
+<!-- nucleo.js inserta la navegación y el pie. -->
+
+<main class="pagina" id="contenido">
+
+  <header class="cabecera-pagina" data-modulo="vision">
+    <p class="etiqueta-modulo" data-modulo="vision">Visión</p>
+    <h1>Clasificador morfológico 07</h1>
+    <p class="resumen">Clasifica la morfología y la dimensionalidad de micrografías TEM y SEM en 7 clases del esquema NFFA-EUROPE. El resultado más sólido está en TEM y SEM con recortes propios, y se mide con artículos que el modelo no vio al entrenar.</p>
+  </header>
+
+  <div class="acciones" data-modulo="vision">
+    <a class="boton" href="#demo">Probar el clasificador</a>
+    <a class="boton secundario" href="metodos.html">Ver el método</a>
+  </div>
+
+  <!-- 2. CÓMO FUNCIONA -->
+  <section class="seccion" id="como">
+    <h2>Cómo funciona</h2>
+    <p>El clasificador tiene dos partes. El encoder de visión no cambia durante el entrenamiento. La única parte que se entrena es una regresión logística.</p>
+    <ol class="pasos" data-modulo="vision">
+      <li>
+        <strong>Encoder congelado</strong>
+        <p>Cada micrografía pasa por DINOv2 ViT-B/14. Los pesos de este modelo no se modifican.</p>
+      </li>
+      <li>
+        <strong>Rasgo de la imagen</strong>
+        <p>Se concatenan el token CLS y la media de los parches. El resultado es un vector de rasgos por imagen.</p>
+      </li>
+      <li>
+        <strong>Regresión logística</strong>
+        <p>Una capa lineal con <span data-cifra="c07_cabeza_parametros"></span> parámetros entrenables. Aprende a asignar una de las 7 clases.</p>
+      </li>
+    </ol>
+    <p>El brazo propio se entrena con <span data-cifra="c07_entreno_paneles"></span> paneles de <span data-cifra="c07_entreno_articulos"></span> artículos, sin usar NFFA.</p>
+    <figure class="figura">
+      <picture>
+        <source srcset="assets/img/vision/vision_arquitectura_clasificador_07-800.webp 800w, assets/img/vision/vision_arquitectura_clasificador_07-1600.webp 1600w" type="image/webp">
+        <img src="assets/img/vision/vision_arquitectura_clasificador_07.png" width="5700" height="2340" loading="lazy"
+             alt="Arquitectura del clasificador morfológico 07: DINOv2 ViT-B/14 congelado y regresión logística.">
+      </picture>
+      <figcaption><strong>Figura 1.</strong> Encoder congelado y cabeza logística sobre el esquema NFFA de 7 clases.
+        <span class="credito">Esquema: Nano2Predict, 2026. Micrografía de ejemplo: <a href="https://doi.org/10.1098/rsos.230796">Huq et al. 2023, Royal Society Open Science</a> (PMC10598446, fig. 3), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; recortada, con rejilla y recuadro.</span></figcaption>
+    </figure>
+  </section>
+
+  <!-- 3. RESULTADO CLAVE -->
+  <section class="seccion" id="resultado">
+    <h2>Resultado clave</h2>
+    <p>Hay tres formas de usar el clasificador. Las tres se miden con F1 macro, pero cada una se lee dentro de su propio conjunto de datos.</p>
+    <ul>
+      <li><strong>Referencia NFFA (etiquetas humanas).</strong> Prueba sobre NFFA-SEM, con <span data-cifra="c07_nffa_imagenes"></span> imágenes. Es otro conjunto de datos, así que no se compara directamente con TEM ni con SEM propios.</li>
+      <li><strong>Transferencia directa (brazo a).</strong> Solo NFFA, sin recortes propios. En TEM: <span data-cifra="tesis_c07_tem"></span>. En SEM: <span data-cifra="tesis_c07_sem"></span>.</li>
+      <li><strong>Cabeza propia (brazo b, modelo final).</strong> Solo recortes propios, sin NFFA. En TEM: <span data-cifra="c07_f1_tem"></span>. En SEM: <span data-cifra="c07_f1_sem"></span>.</li>
+    </ul>
+
+    <div class="cifras-fila">
+      <p class="cifra-grande" data-modulo="vision">
+        <span class="valor"><span data-cifra="c07_nffa_f1"></span></span>
+        <span class="etiqueta">F1 macro en NFFA-SEM</span>
+        <span class="contexto">Referencia con etiquetas humanas; 10 clases.</span>
+      </p>
+      <p class="cifra-grande" data-modulo="vision">
+        <span class="valor"><span data-cifra="c07_f1_tem"></span></span>
+        <span class="etiqueta">F1 macro, brazo b en TEM</span>
+        <span class="contexto">Recortes propios, fuera de pliegue por artículo.</span>
+      </p>
+      <p class="cifra-grande" data-modulo="vision">
+        <span class="valor"><span data-cifra="c07_f1_sem"></span></span>
+        <span class="etiqueta">F1 macro, brazo b en SEM</span>
+        <span class="contexto">Recortes propios, fuera de pliegue por artículo.</span>
+      </p>
+    </div>
+
+    <p>Añadir recortes NFFA a los propios no mejora TEM. La diferencia entre c y b en TEM es <span data-cifra="c07_dif_c_b_tem"></span>. En cambio, la diferencia entre b y a en TEM es <span data-cifra="c07_dif_b_a_tem"></span>.</p>
+
+    <h3>F1 macro por técnica y brazo</h3>
+    <p>La tabla sale de los resultados del clasificador. El brazo b, en negrita, es el modelo final.</p>
+    <div class="tabla-contenedor" id="tabla-brazos">
+      <div class="cargando" role="status" aria-live="polite">Cargando datos</div>
+    </div>
+
+    <div class="rejilla-2">
+      <figure class="figura">
+        <picture>
+          <source srcset="assets/img/vision/vision_f1_macro_tecnica_brazo-800.webp 800w, assets/img/vision/vision_f1_macro_tecnica_brazo-1600.webp 1600w" type="image/webp">
+          <img src="assets/img/vision/vision_f1_macro_tecnica_brazo.png" width="2200" height="800" loading="lazy"
+               alt="F1 macro por técnica y brazo experimental del clasificador 07, con intervalos de confianza.">
+        </picture>
+        <figcaption><strong>Figura 2.</strong> F1 macro fuera de pliegue por técnica y brazo, con IC 95 %.
+          <span class="credito">Nano2Predict, 2026. Figura propia del equipo.</span></figcaption>
+      </figure>
+      <figure class="figura">
+        <picture>
+          <source srcset="assets/img/vision/vision_bosque_diferencias_exp3-800.webp 800w, assets/img/vision/vision_bosque_diferencias_exp3-1600.webp 1600w" type="image/webp">
+          <img src="assets/img/vision/vision_bosque_diferencias_exp3.png" width="1848" height="1327" loading="lazy"
+               alt="Diagrama de bosque con las diferencias entre brazos del Experimento 3 del clasificador 07.">
+        </picture>
+        <figcaption><strong>Figura 3.</strong> Diferencias entre brazos (Experimento 3), con intervalos de confianza.
+          <span class="credito">Nano2Predict, 2026. Figura propia del equipo.</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 4. F1 POR CLASE Y DIAGNÓSTICO -->
+  <section class="seccion" id="clases">
+    <h2>Dónde falla el modelo</h2>
+    <p>El F1 de cada clase depende de cuántos recortes tiene. Las clases con menos de 15 ejemplos casi no se aprenden. La tabla muestra el soporte de cada clase.</p>
+    <div class="tabla-contenedor" id="tabla-clases">
+      <div class="cargando" role="status" aria-live="polite">Cargando datos</div>
+    </div>
+    <p id="nota-clases"></p>
+
+    <figure class="figura">
+      <picture>
+        <source srcset="assets/img/vision/vision_matrices_confusion_modelo_final-800.webp 800w, assets/img/vision/vision_matrices_confusion_modelo_final-1600.webp 1600w" type="image/webp">
+        <img src="assets/img/vision/vision_matrices_confusion_modelo_final.png" width="2500" height="1000" loading="lazy"
+             alt="Dos matrices de confusión del modelo final del clasificador 07, para TEM y SEM, fuera de pliegue.">
+      </picture>
+      <figcaption><strong>Figura 4.</strong> Matrices de confusión del modelo final, TEM y SEM, en las particiones fuera de pliegue.
+        <span class="credito">Nano2Predict, 2026. Figura propia del equipo.</span></figcaption>
+    </figure>
+
+    <h3>Brecha de dominio</h3>
+    <p>En el mapa de rasgos, los recortes propios TEM forman una región separada de las imágenes NFFA-SEM. El modelo ve un dominio distinto, y esa es una de las razones de la diferencia entre TEM y SEM.</p>
+    <figure class="figura">
+      <picture>
+        <source srcset="assets/img/vision/vision_tsne_mapa_rasgos-800.webp 800w, assets/img/vision/vision_tsne_mapa_rasgos-1600.webp 1600w" type="image/webp">
+        <img src="assets/img/vision/vision_tsne_mapa_rasgos.png" width="2235" height="977" loading="lazy"
+             alt="Mapa t-SNE de los rasgos del clasificador, con la brecha entre recortes NFFA y TEM propios.">
+      </picture>
+      <figcaption><strong>Figura 5.</strong> Mapa de rasgos (t-SNE): los recortes propios TEM se separan de los de NFFA.
+        <span class="credito">Nano2Predict, 2026. Figura propia del equipo.</span></figcaption>
+    </figure>
+
+    <h3>Curva de aprendizaje</h3>
+    <p>En TEM, el brazo b sigue subiendo al usar todos los artículos de entrenamiento. Con NFFA y recortes propios juntos, la curva se aplana. Anotar más recortes TEM propios probablemente ayude más que añadir NFFA.</p>
+    <figure class="figura">
+      <picture>
+        <source srcset="assets/img/vision/vision_curva_aprendizaje_tamano_muestra-800.webp 800w, assets/img/vision/vision_curva_aprendizaje_tamano_muestra-1600.webp 1600w" type="image/webp">
+        <img src="assets/img/vision/vision_curva_aprendizaje_tamano_muestra.png" width="1594" height="720" loading="lazy"
+             alt="Curva de aprendizaje del clasificador 07 según el tamaño de la muestra de entrenamiento.">
+      </picture>
+      <figcaption><strong>Figura 6.</strong> Curva de aprendizaje: F1 frente al porcentaje de artículos de entrenamiento.
+        <span class="credito">Nano2Predict, 2026. Figura propia del equipo.</span></figcaption>
+    </figure>
+  </section>
+
+  <!-- 5. EVALUACIÓN EXTERNA (datos internos; ver docs/LICENCIAS_Y_COMPONENTES.md) -->
+  <section class="seccion" id="externa">
+    <h2>Evaluación externa</h2>
+    <p>Evaluación externa con datos internos, no publicada.</p>
+  </section>
+
+  <!-- 6. DEMO -->
+  <section class="seccion" id="demo" data-modulo="vision"><h2>Prueba el clasificador</h2><div id="demo07"></div>
+    <p class="pequeno">El modelo que se descarga es una versión modificada de DINOv2 ViT-B/14 (Meta; pesos LVD-142M, vía timm): exportada a ONNX, unida a una cabeza logística propia y cuantizada a 4 bits. <a href="modelos/clasificador07/LICENSE-DINOv2.txt">Licencia Apache 2.0</a> y <a href="modelos/clasificador07/NOTICE.txt">aviso de modificaciones</a>. Cada imagen de ejemplo es un recorte reducido de un artículo CC BY 4.0; autores y DOI en <a href="creditos.html">Créditos</a>.</p>
+  </section>
+
+  <!-- 7. LIMITACIONES -->
+  <section class="seccion" id="avisos">
+    <h2>Limitaciones</h2>
+    <div class="aviso">
+      <strong>Qué no demuestra este resultado</strong>
+      <ul>
+        <li><span data-cifra="c07_una_lectura_ia"></span> de las etiquetas propias tiene una sola lectura de IA. Las métricas sobre recortes propios son exploratorias por eso.</li>
+        <li>Las métricas son exploratorias hasta compararlas con la referencia humana: 60 paneles de control revisados por personas.</li>
+        <li>Los recortes propios salen de figuras de artículos. La escala y el estilo de la figura pueden diferir de las imágenes NFFA.</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<script type="module" src="assets/js/nucleo.js"></script>
+<script type="module" src="assets/js/clasificador.js"></script>
+</body>
+</html>

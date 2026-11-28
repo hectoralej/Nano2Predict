@@ -1,0 +1,1784 @@
+{
+ "version": 1,
+ "fecha": "2026-11-25",
+ "nota": "Lista blanca: lo que no está aquí (ni coincide con un patrón opcional) no se copia. Una persona debe añadir cada recurso nuevo.",
+ "doi_excluidos": [
+  {
+   "doi": "10.1038/s41598-025-28114-2",
+   "licencia": "CC BY-NC-ND 4.0",
+   "motivo": "Valores por dosis digitalizados de un artículo con cláusula NC y ND; no se redistribuyen.",
+   "evidencia": {
+    "url": "https://api.crossref.org/works/10.1038/s41598-025-28114-2",
+    "fecha": "2026-11-25",
+    "cita": "creativecommons.org/licenses/by-nc-nd/4.0"
+   }
+  }
+ ],
+ "patrones_opcionales": [
+  "predictor.html",
+  "assets/js/predictor*.js",
+  "componentes/predictor_tox.*",
+  "componentes/inferencia_tox.js",
+  "datos/predictor/*.json",
+  "modelos/toxicidad/*.json",
+  "modelos/toxicidad/*.onnx"
+ ],
+ "nunca_copiar": [
+  "datos/fuentes/*",
+  "*.py",
+  "*.md",
+  "*.csv",
+  "*_fp32.onnx",
+  "*_int8.onnx",
+  "*peptid*",
+  "componentes/prueba_*",
+  "modelos/clasificador07/prueba.html",
+  "PLANTILLA.html",
+  "estilo.html"
+ ],
+ "sitio_anterior": {
+  "carpetas": [
+   "web",
+   "presentacion",
+   "imagenes",
+   "imagenes_v02",
+   "modelo",
+   "modelo_onnx",
+   "modelo_tabular"
+  ],
+  "licencias_de_imagen_aceptadas": [
+   "cc by",
+   "cc0"
+  ],
+  "no_copiar": [
+   "*.py",
+   ".gitignore",
+   "presentacion/assets/creditos/kabre.png",
+   "web/GUION_DEMO.md",
+   "web/INFORME_CIERRE.md",
+   "web/PROGRESO.md",
+   "web/LEEME.md",
+   "web/TECNICAS.md",
+   "presentacion/PROGRESO.md",
+   "presentacion/EVALUACION_APP_VS_WEB.md",
+   "presentacion/LEEME.md"
+  ]
+ },
+ "recursos": [
+  {
+   "ruta": "index.html",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "código y texto propios"
+  },
+  {
+   "ruta": "base.html",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "código y texto propios"
+  },
+  {
+   "ruta": "clasificador.html",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "código y texto propios"
+  },
+  {
+   "ruta": "segmentacion.html",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "código y texto propios"
+  },
+  {
+   "ruta": "ficha.html",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "código y texto propios"
+  },
+  {
+   "ruta": "mlip.html",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "código y texto propios"
+  },
+  {
+   "ruta": "toxicidad.html",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "código y texto propios"
+  },
+  {
+   "ruta": "lecciones.html",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "código y texto propios"
+  },
+  {
+   "ruta": "metodos.html",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "código y texto propios"
+  },
+  {
+   "ruta": "creditos.html",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "código y texto propios"
+  },
+  {
+   "ruta": "extras.html",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "código y texto propios"
+  },
+  {
+   "ruta": "assets/css/sistema.css",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "código propio"
+  },
+  {
+   "ruta": "assets/js/base.js",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "código propio"
+  },
+  {
+   "ruta": "assets/js/clasificador.js",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "código propio"
+  },
+  {
+   "ruta": "assets/js/creditos.js",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "código propio"
+  },
+  {
+   "ruta": "assets/js/ficha.js",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "código propio"
+  },
+  {
+   "ruta": "assets/js/lecciones.js",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "código propio"
+  },
+  {
+   "ruta": "assets/js/metodos.js",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "código propio"
+  },
+  {
+   "ruta": "assets/js/mlip.js",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "código propio"
+  },
+  {
+   "ruta": "assets/js/nucleo.js",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "código propio"
+  },
+  {
+   "ruta": "assets/js/segmentacion.js",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "código propio"
+  },
+  {
+   "ruta": "assets/js/toxicidad.js",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "código propio"
+  },
+  {
+   "ruta": "componentes/demo07.js",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "código propio"
+  },
+  {
+   "ruta": "componentes/forest.js",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "código propio"
+  },
+  {
+   "ruta": "componentes/forest.css",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "código propio"
+  },
+  {
+   "ruta": "componentes/visor3d.js",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "código propio"
+  },
+  {
+   "ruta": "componentes/visor3d.css",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "código propio"
+  },
+  {
+   "ruta": "componentes/visor_mascaras.js",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "código propio"
+  },
+  {
+   "ruta": "componentes/visor_mascaras.css",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "código propio"
+  },
+  {
+   "ruta": "datos/base.json",
+   "estado": "permitido",
+   "licencia": "Agregados y metadatos propios",
+   "decision": "publicable",
+   "base": "conteos y resultados del equipo; sin filas de la base"
+  },
+  {
+   "ruta": "datos/cifras.json",
+   "estado": "permitido",
+   "licencia": "Agregados y metadatos propios",
+   "decision": "publicable",
+   "base": "conteos y resultados del equipo; sin filas de la base",
+   "advertencia": "Incluye agregados de cohortes con 20 series CC BY-NC-SA (ecotoxicidad) o un artículo CC BY-NC-ND (MTT externo): decisión humana pendiente."
+  },
+  {
+   "ruta": "datos/clasificador07.json",
+   "estado": "permitido",
+   "licencia": "Agregados y metadatos propios",
+   "decision": "publicable",
+   "base": "conteos y resultados del equipo; sin filas de la base"
+  },
+  {
+   "ruta": "datos/creditos.json",
+   "estado": "permitido",
+   "licencia": "Agregados y metadatos propios",
+   "decision": "publicable",
+   "base": "conteos y resultados del equipo; sin filas de la base"
+  },
+  {
+   "ruta": "datos/mlip.json",
+   "estado": "permitido",
+   "licencia": "Agregados y metadatos propios",
+   "decision": "publicable",
+   "base": "conteos y resultados del equipo; sin filas de la base"
+  },
+  {
+   "ruta": "datos/tox_forest.json",
+   "estado": "permitido",
+   "licencia": "Agregados y metadatos propios",
+   "decision": "publicable",
+   "base": "conteos y resultados del equipo; sin filas de la base",
+   "advertencia": "Incluye agregados de cohortes con 20 series CC BY-NC-SA (ecotoxicidad) o un artículo CC BY-NC-ND (MTT externo): decisión humana pendiente."
+  },
+  {
+   "ruta": "datos/mtt_casos.json",
+   "estado": "permitido",
+   "licencia": "Datos por dosis de artículos CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "el empaquetado retira las filas de los DOI excluidos"
+  },
+  {
+   "ruta": "datos/cu111/relajacion.json",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "simulación propia (MACE)"
+  },
+  {
+   "ruta": "datos/mascaras/casos.json",
+   "estado": "permitido",
+   "licencia": "Metadatos propios; micrografías CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "Europe PMC XML"
+  },
+  {
+   "ruta": "datos/mascaras/nour2023_liposoma_pg/original.png",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte del artículo con máscara propia",
+   "pmcid": "PMC10545585",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10545585/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "licensed under a Creative Commons Attribution 4.0 International License"
+   }
+  },
+  {
+   "ruta": "datos/mascaras/nour2023_liposoma_pg/mapa_ids.json",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte del artículo con máscara propia",
+   "pmcid": "PMC10545585",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10545585/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "licensed under a Creative Commons Attribution 4.0 International License"
+   }
+  },
+  {
+   "ruta": "datos/mascaras/carbone2020_nlc_cryotem/original.png",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte del artículo con máscara propia",
+   "pmcid": "PMC7279150",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7279150/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "ruta": "datos/mascaras/carbone2020_nlc_cryotem/mapa_ids.json",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte del artículo con máscara propia",
+   "pmcid": "PMC7279150",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7279150/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "ruta": "datos/mascaras/vilamova2019_fibra_tem/original.png",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte del artículo con máscara propia",
+   "pmcid": "PMC6820770",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6820770/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "licensed under a Creative Commons Attribution 4.0 International License"
+   }
+  },
+  {
+   "ruta": "datos/mascaras/vilamova2019_fibra_tem/mapa_ids.json",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte del artículo con máscara propia",
+   "pmcid": "PMC6820770",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6820770/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "licensed under a Creative Commons Attribution 4.0 International License"
+   }
+  },
+  {
+   "ruta": "datos/mascaras/acsomega2023_mn3o4_nanohilos/original.png",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte del artículo con máscara propia",
+   "pmcid": "PMC10233837",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10233837/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "ruta": "datos/mascaras/acsomega2023_mn3o4_nanohilos/mapa_ids.json",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte del artículo con máscara propia",
+   "pmcid": "PMC10233837",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10233837/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "ruta": "datos/mascaras/biomedicines2024_au_nanohilo_sem/original.png",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte del artículo con máscara propia",
+   "pmcid": "PMC11274524",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11274524/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "ruta": "datos/mascaras/biomedicines2024_au_nanohilo_sem/mapa_ids.json",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte del artículo con máscara propia",
+   "pmcid": "PMC11274524",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11274524/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "ruta": "datos/mascaras/peerj2017_nanofibras_tem/original.png",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte del artículo con máscara propia",
+   "pmcid": "PMC5738967",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5738967/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "under the terms of the Creative Commons Attribution License"
+   }
+  },
+  {
+   "ruta": "datos/mascaras/peerj2017_nanofibras_tem/mapa_ids.json",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte del artículo con máscara propia",
+   "pmcid": "PMC5738967",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5738967/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "under the terms of the Creative Commons Attribution License"
+   }
+  },
+  {
+   "ruta": "modelos/clasificador07/ejemplos/ejemplos_meta.json",
+   "estado": "permitido",
+   "licencia": "Metadatos",
+   "decision": "publicable",
+   "base": "créditos de los ejemplos"
+  },
+  {
+   "ruta": "modelos/clasificador07/ejemplos/ej01_particles_tem.jpg",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte reducido del artículo",
+   "pmcid": "PMC7023053",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7023053/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "ruta": "modelos/clasificador07/ejemplos/ej02_particles_sem.jpg",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte reducido del artículo",
+   "pmcid": "PMC12842336",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12842336/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "ruta": "modelos/clasificador07/ejemplos/ej03_particles_tem.jpg",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte reducido del artículo",
+   "pmcid": "PMC11279858",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11279858/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "ruta": "modelos/clasificador07/ejemplos/ej04_particles_tem.jpg",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte reducido del artículo",
+   "pmcid": "PMC8401344",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8401344/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "ruta": "modelos/clasificador07/ejemplos/ej05_particles_sem.jpg",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte reducido del artículo",
+   "pmcid": "PMC9441807",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9441807/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "distributed under the terms of the Creative Commons Attribution License (CC BY)",
+    "complemento": "https://www.frontiersin.org/journals/chemistry/articles/10.3389/fchem.2022.972534/full",
+    "nota": "El XML dice CC BY sin versión; la página de la editorial enlaza licenses/by/4.0/."
+   }
+  },
+  {
+   "ruta": "modelos/clasificador07/ejemplos/ej06_powder_sem.jpg",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte reducido del artículo",
+   "pmcid": "PMC11595114",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11595114/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "ruta": "modelos/clasificador07/ejemplos/ej07_powder_sem.jpg",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte reducido del artículo",
+   "pmcid": "PMC11387364",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11387364/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "This is an open access article under the CC BY license"
+   }
+  },
+  {
+   "ruta": "modelos/clasificador07/ejemplos/ej08_powder_sem.jpg",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte reducido del artículo",
+   "pmcid": "PMC11705691",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11705691/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "licensed under a Creative Commons Attribution 4.0 International License"
+   }
+  },
+  {
+   "ruta": "modelos/clasificador07/ejemplos/ej09_fibres_tem.jpg",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte reducido del artículo",
+   "pmcid": "PMC7957607",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7957607/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "ruta": "modelos/clasificador07/ejemplos/ej10_fibres_sem.jpg",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte reducido del artículo",
+   "pmcid": "PMC10454236",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10454236/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "ruta": "modelos/clasificador07/ejemplos/ej11_fibres_tem.jpg",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte reducido del artículo",
+   "pmcid": "PMC7217893",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7217893/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "licensed under a Creative Commons Attribution 4.0 International License"
+   }
+  },
+  {
+   "ruta": "modelos/clasificador07/ejemplos/ej12_fibres_tem.jpg",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte reducido del artículo",
+   "pmcid": "PMC6820770",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6820770/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "licensed under a Creative Commons Attribution 4.0 International License"
+   }
+  },
+  {
+   "ruta": "modelos/clasificador07/ejemplos/ej13_nanowires_tem.jpg",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte reducido del artículo",
+   "pmcid": "PMC8747160",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8747160/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "ruta": "modelos/clasificador07/ejemplos/ej14_nanowires_tem.jpg",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte reducido del artículo",
+   "pmcid": "PMC10233837",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10233837/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "ruta": "modelos/clasificador07/ejemplos/ej15_nanowires_tem.jpg",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte reducido del artículo",
+   "pmcid": "PMC12696789",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12696789/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "ruta": "modelos/clasificador07/ejemplos/ej16_porous_sponge_sem.jpg",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte reducido del artículo",
+   "pmcid": "PMC10674346",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10674346/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "ruta": "modelos/clasificador07/ejemplos/ej17_porous_sponge_sem.jpg",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte reducido del artículo",
+   "pmcid": "PMC9420489",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9420489/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "This is an open access article under the CC BY license"
+   }
+  },
+  {
+   "ruta": "modelos/clasificador07/ejemplos/ej18_porous_sponge_sem.jpg",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte reducido del artículo",
+   "pmcid": "PMC10380883",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10380883/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "ruta": "modelos/clasificador07/ejemplos/ej19_films_coated_surface_sem.jpg",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte reducido del artículo",
+   "pmcid": "PMC10545585",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10545585/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "licensed under a Creative Commons Attribution 4.0 International License"
+   }
+  },
+  {
+   "ruta": "modelos/clasificador07/ejemplos/ej20_films_coated_surface_sem.jpg",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte reducido del artículo",
+   "pmcid": "PMC6165491",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6165491/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "ruta": "modelos/clasificador07/ejemplos/ej21_films_coated_surface_sem.jpg",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte reducido del artículo",
+   "pmcid": "PMC10857429",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10857429/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "ruta": "modelos/clasificador07/ejemplos/ej22_biological_tem.jpg",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte reducido del artículo",
+   "pmcid": "PMC9608470",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9608470/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "ruta": "modelos/clasificador07/ejemplos/ej23_biological_tem.jpg",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte reducido del artículo",
+   "pmcid": "PMC11704303",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11704303/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "licensed under a Creative Commons Attribution 4.0 International License"
+   }
+  },
+  {
+   "ruta": "modelos/clasificador07/ejemplos/ej24_biological_sem.jpg",
+   "estado": "permitido",
+   "licencia": "CC BY 4.0",
+   "decision": "publicable con atribución",
+   "base": "recorte reducido del artículo",
+   "pmcid": "PMC11728425",
+   "evidencia": {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11728425/fullTextXML",
+    "fecha": "2026-11-25",
+    "campo": "front/article-meta/permissions/license",
+    "cita": "creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "ruta": "modelos/clasificador07/clasificador07_web.onnx",
+   "estado": "permitido",
+   "licencia": "Apache-2.0 (derivado de DINOv2 ViT-B/14)",
+   "decision": "publicable con atribución",
+   "base": "va con LICENSE-DINOv2.txt y NOTICE.txt"
+  },
+  {
+   "ruta": "modelos/clasificador07/LICENSE-DINOv2.txt",
+   "estado": "permitido",
+   "licencia": "Texto de licencia y aviso",
+   "decision": "publicable",
+   "base": "obligatorio junto al ONNX"
+  },
+  {
+   "ruta": "modelos/clasificador07/NOTICE.txt",
+   "estado": "permitido",
+   "licencia": "Texto de licencia y aviso",
+   "decision": "publicable",
+   "base": "obligatorio junto al ONNX"
+  },
+  {
+   "ruta": "modelos/clasificador07/precalculado.json",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "salidas y configuración propias"
+  },
+  {
+   "ruta": "modelos/clasificador07/preprocesado.json",
+   "estado": "permitido",
+   "licencia": "Propio del equipo Nano2Predict",
+   "decision": "publicable",
+   "base": "salidas y configuración propias"
+  },
+  {
+   "ruta": "assets/vendor/onnxruntime-web/LICENSE.txt",
+   "estado": "permitido",
+   "licencia": "MIT (Microsoft Corporation)",
+   "decision": "publicable con atribución",
+   "base": "va con LICENSE.txt"
+  },
+  {
+   "ruta": "assets/vendor/onnxruntime-web/ort-wasm-simd-threaded.mjs",
+   "estado": "permitido",
+   "licencia": "MIT (Microsoft Corporation)",
+   "decision": "publicable con atribución",
+   "base": "va con LICENSE.txt"
+  },
+  {
+   "ruta": "assets/vendor/onnxruntime-web/ort-wasm-simd-threaded.wasm",
+   "estado": "permitido",
+   "licencia": "MIT (Microsoft Corporation)",
+   "decision": "publicable con atribución",
+   "base": "va con LICENSE.txt"
+  },
+  {
+   "ruta": "assets/vendor/onnxruntime-web/ort.min.js",
+   "estado": "permitido",
+   "licencia": "MIT (Microsoft Corporation)",
+   "decision": "publicable con atribución",
+   "base": "va con LICENSE.txt"
+  },
+  {
+   "ruta": "assets/vendor/onnxruntime-web/package.json",
+   "estado": "permitido",
+   "licencia": "MIT (Microsoft Corporation)",
+   "decision": "publicable con atribución",
+   "base": "va con LICENSE.txt"
+  },
+  {
+   "ruta": "assets/img/manifiesto_imagenes.json",
+   "estado": "permitido",
+   "licencia": "Metadatos",
+   "decision": "publicable",
+   "base": "créditos de figuras"
+  },
+  {
+   "ruta": "assets/img/base/base_cooc_fig1_matriz_p_b_dado_a-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/base/base_cooc_fig1_matriz_p_b_dado_a-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/base/base_cooc_fig1_matriz_p_b_dado_a.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/base/base_cooc_fig2_divergente_lift_logor-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/base/base_cooc_fig2_divergente_lift_logor-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/base/base_cooc_fig2_divergente_lift_logor.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/base/base_cooc_fig3_red_tecnicas-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/base/base_cooc_fig3_red_tecnicas-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/base/base_cooc_fig3_red_tecnicas.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/base/base_cooc_fig6_fila_em-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/base/base_cooc_fig6_fila_em-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/base/base_cooc_fig6_fila_em.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/base/base_flujo_curacion_figuras_es-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/base/base_flujo_curacion_figuras_es-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/base/base_flujo_curacion_figuras_es.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/base/base_embudo_curacion_fase2-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/base/base_embudo_curacion_fase2-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/base/base_embudo_curacion_fase2.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/base/base_sankey_articulo_recorte-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/base/base_sankey_articulo_recorte-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/base/base_sankey_articulo_recorte.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/base/base_tarjetas_kpi_base-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/base/base_tarjetas_kpi_base-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/base/base_tarjetas_kpi_base.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/base/base_panorama_datos_toxicidad-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/base/base_panorama_datos_toxicidad-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/base/base_panorama_datos_toxicidad.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/vision/vision_arquitectura_clasificador_07-1600.webp",
+   "estado": "permitido",
+   "licencia": "Esquema propio; micrografía CC BY 4.0 de su artículo, modificada (recorte, rejilla y recuadro). https://creativecommons.org/licenses/by/4.0/",
+   "decision": "publicable con atribución",
+   "base": "Nano2Predict; micrografía de ejemplo: Huq et al. 2023, Royal Society Open Science (PMC10598446, fig. 3, doi:10.1098/rsos.230796, CC BY 4.0)"
+  },
+  {
+   "ruta": "assets/img/vision/vision_arquitectura_clasificador_07-800.webp",
+   "estado": "permitido",
+   "licencia": "Esquema propio; micrografía CC BY 4.0 de su artículo, modificada (recorte, rejilla y recuadro). https://creativecommons.org/licenses/by/4.0/",
+   "decision": "publicable con atribución",
+   "base": "Nano2Predict; micrografía de ejemplo: Huq et al. 2023, Royal Society Open Science (PMC10598446, fig. 3, doi:10.1098/rsos.230796, CC BY 4.0)"
+  },
+  {
+   "ruta": "assets/img/vision/vision_arquitectura_clasificador_07.png",
+   "estado": "permitido",
+   "licencia": "Esquema propio; micrografía CC BY 4.0 de su artículo, modificada (recorte, rejilla y recuadro). https://creativecommons.org/licenses/by/4.0/",
+   "decision": "publicable con atribución",
+   "base": "Nano2Predict; micrografía de ejemplo: Huq et al. 2023, Royal Society Open Science (PMC10598446, fig. 3, doi:10.1098/rsos.230796, CC BY 4.0)"
+  },
+  {
+   "ruta": "assets/img/vision/vision_f1_macro_tecnica_brazo-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/vision/vision_f1_macro_tecnica_brazo-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/vision/vision_f1_macro_tecnica_brazo.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/vision/vision_bosque_diferencias_exp3-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/vision/vision_bosque_diferencias_exp3-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/vision/vision_bosque_diferencias_exp3.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/vision/vision_matrices_confusion_modelo_final-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/vision/vision_matrices_confusion_modelo_final-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/vision/vision_matrices_confusion_modelo_final.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/vision/vision_f1_por_clase_modelo_final-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/vision/vision_f1_por_clase_modelo_final-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/vision/vision_f1_por_clase_modelo_final.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/vision/vision_tsne_mapa_rasgos-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/vision/vision_tsne_mapa_rasgos-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/vision/vision_tsne_mapa_rasgos.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/vision/vision_curva_aprendizaje_tamano_muestra-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/vision/vision_curva_aprendizaje_tamano_muestra-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/vision/vision_curva_aprendizaje_tamano_muestra.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/vision/vision_matriz_confusion_exp1_nffa-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia (gráfica); datos NFFA-EUROPE CC BY",
+   "decision": "publicable con atribución",
+   "base": "Nano2Predict (datos NFFA-EUROPE, CC BY)"
+  },
+  {
+   "ruta": "assets/img/vision/vision_matriz_confusion_exp1_nffa-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia (gráfica); datos NFFA-EUROPE CC BY",
+   "decision": "publicable con atribución",
+   "base": "Nano2Predict (datos NFFA-EUROPE, CC BY)"
+  },
+  {
+   "ruta": "assets/img/vision/vision_matriz_confusion_exp1_nffa.png",
+   "estado": "permitido",
+   "licencia": "Propia (gráfica); datos NFFA-EUROPE CC BY",
+   "decision": "publicable con atribución",
+   "base": "Nano2Predict (datos NFFA-EUROPE, CC BY)"
+  },
+  {
+   "ruta": "assets/img/vision/vision_transferencia_vecinos_nffa-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/vision/vision_transferencia_vecinos_nffa-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/vision/vision_transferencia_vecinos_nffa.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/segmentacion/segmentacion_fibras_tem_preflight_sam-1600.webp",
+   "estado": "permitido",
+   "licencia": "Máscaras propias; micrografías CC BY 4.0 de sus artículos, modificadas (recorte y anotación)",
+   "decision": "publicable con atribución",
+   "base": "Nano2Predict; micrografías: Vilamová et al. 2019 (PMC6820770, CC BY 4.0); ACS Omega 2023 (PMC10233837, CC BY 4.0)"
+  },
+  {
+   "ruta": "assets/img/segmentacion/segmentacion_fibras_tem_preflight_sam-800.webp",
+   "estado": "permitido",
+   "licencia": "Máscaras propias; micrografías CC BY 4.0 de sus artículos, modificadas (recorte y anotación)",
+   "decision": "publicable con atribución",
+   "base": "Nano2Predict; micrografías: Vilamová et al. 2019 (PMC6820770, CC BY 4.0); ACS Omega 2023 (PMC10233837, CC BY 4.0)"
+  },
+  {
+   "ruta": "assets/img/segmentacion/segmentacion_fibras_tem_preflight_sam.png",
+   "estado": "permitido",
+   "licencia": "Máscaras propias; micrografías CC BY 4.0 de sus artículos, modificadas (recorte y anotación)",
+   "decision": "publicable con atribución",
+   "base": "Nano2Predict; micrografías: Vilamová et al. 2019 (PMC6820770, CC BY 4.0); ACS Omega 2023 (PMC10233837, CC BY 4.0)"
+  },
+  {
+   "ruta": "assets/img/segmentacion/segmentacion_fibra_tem_sam_id3-1600.webp",
+   "estado": "permitido",
+   "licencia": "Máscaras propias; micrografías CC BY 4.0 de sus artículos, modificadas (recorte y anotación)",
+   "decision": "publicable con atribución",
+   "base": "Nano2Predict; micrografías: Vilamová et al. 2019 (PMC6820770, CC BY 4.0); ACS Omega 2023 (PMC10233837, CC BY 4.0)"
+  },
+  {
+   "ruta": "assets/img/segmentacion/segmentacion_fibra_tem_sam_id3-800.webp",
+   "estado": "permitido",
+   "licencia": "Máscaras propias; micrografías CC BY 4.0 de sus artículos, modificadas (recorte y anotación)",
+   "decision": "publicable con atribución",
+   "base": "Nano2Predict; micrografías: Vilamová et al. 2019 (PMC6820770, CC BY 4.0); ACS Omega 2023 (PMC10233837, CC BY 4.0)"
+  },
+  {
+   "ruta": "assets/img/segmentacion/segmentacion_fibra_tem_sam_id3.png",
+   "estado": "permitido",
+   "licencia": "Máscaras propias; micrografías CC BY 4.0 de sus artículos, modificadas (recorte y anotación)",
+   "decision": "publicable con atribución",
+   "base": "Nano2Predict; micrografías: Vilamová et al. 2019 (PMC6820770, CC BY 4.0); ACS Omega 2023 (PMC10233837, CC BY 4.0)"
+  },
+  {
+   "ruta": "assets/img/mlip/mlip_cu111_3d_mace-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/mlip/mlip_cu111_3d_mace-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/mlip/mlip_cu111_3d_mace.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/mlip/mlip_energia_por_cara_cu111-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/mlip/mlip_energia_por_cara_cu111-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/mlip/mlip_energia_por_cara_cu111.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/mlip/mlip_control_termico_cu111-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/mlip/mlip_control_termico_cu111-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/mlip/mlip_control_termico_cu111.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/mlip/mlip_gamma_orb_mace-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict (referencia DFT: Tran et al. 2016)"
+  },
+  {
+   "ruta": "assets/img/mlip/mlip_gamma_orb_mace-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict (referencia DFT: Tran et al. 2016)"
+  },
+  {
+   "ruta": "assets/img/mlip/mlip_gamma_orb_mace.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict (referencia DFT: Tran et al. 2016)"
+  },
+  {
+   "ruta": "assets/img/mlip/mlip_alignn_vs_hse-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict (referencia HSE06: Kim et al. 2020)"
+  },
+  {
+   "ruta": "assets/img/mlip/mlip_alignn_vs_hse-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict (referencia HSE06: Kim et al. 2020)"
+  },
+  {
+   "ruta": "assets/img/mlip/mlip_alignn_vs_hse.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict (referencia HSE06: Kim et al. 2020)"
+  },
+  {
+   "ruta": "assets/img/tox/tox_mtt_reserva_protocolo.svg",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-ND (reserva MTT de 3 artículos; sin confirmar contenido por fila). Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_cambio_mae_ridge-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-ND (panel MTT, 3 artículos externos) y Ecotox sin confirmar. Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_cambio_mae_ridge-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-ND (panel MTT, 3 artículos externos) y Ecotox sin confirmar. Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_cambio_mae_ridge.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-ND (panel MTT, 3 artículos externos) y Ecotox sin confirmar. Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_generalizacion_materiales_07-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-SA (panel eco_EC50). Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_generalizacion_materiales_07-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-SA (panel eco_EC50). Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_generalizacion_materiales_07.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-SA (panel eco_EC50). Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_ecotox_resultados_06-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-SA (cohorte eco_EC50 con 12 filas). Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_ecotox_resultados_06-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-SA (cohorte eco_EC50 con 12 filas). Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_ecotox_resultados_06.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-SA (cohorte eco_EC50 con 12 filas). Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_kabre_delta_por_material-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-SA (cohorte Ecotox). Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_kabre_delta_por_material-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-SA (cohorte Ecotox). Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_kabre_delta_por_material.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-SA (cohorte Ecotox). Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_kabre_cobertura-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-SA (cohorte Ecotox de 2.104 series). Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_kabre_cobertura-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-SA (cohorte Ecotox de 2.104 series). Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_kabre_cobertura.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-SA (cohorte Ecotox de 2.104 series). Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_pourbaix_contrastes-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-SA (panel Ecotox). Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_pourbaix_contrastes-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-SA (panel Ecotox). Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_pourbaix_contrastes.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-SA (panel Ecotox). Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_d70_censura-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/tox/tox_d70_censura-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/tox/tox_d70_censura.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/tox/tox_d70_curvas_ejemplo-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/tox/tox_d70_curvas_ejemplo-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/tox/tox_d70_curvas_ejemplo.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/tox/tox_tiers_modelos_kappa-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-SA (panel Ecotox). Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_tiers_modelos_kappa-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-SA (panel Ecotox). Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_tiers_modelos_kappa.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-SA (panel Ecotox). Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_lomo_por_material-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-SA (cohorte Ecotox). Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_lomo_por_material-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-SA (cohorte Ecotox). Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_lomo_por_material.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-SA (cohorte Ecotox). Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_contrastes_ion_disuelto-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-SA (panel Ecotox). Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_contrastes_ion_disuelto-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-SA (panel Ecotox). Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_contrastes_ion_disuelto.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-SA (panel Ecotox). Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_cobertura_observaciones-1600.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-SA (columna Ecotox; sin confirmar). Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_cobertura_observaciones-800.webp",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-SA (columna Ecotox; sin confirmar). Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/img/tox/tox_cobertura_observaciones.png",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict",
+   "advertencia": "Gráfica agregada; NC-SA (columna Ecotox; sin confirmar). Decisión humana pendiente."
+  },
+  {
+   "ruta": "assets/video/mlip_expo_web_01_relajacion_cu111_3d.mp4",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/video/mlip_expo_web_02_dinamica_cu111_3d.mp4",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/video/mlip_seminario_relajacion_cu111.mp4",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/video/mlip_seminario_termico_cu111.mp4",
+   "estado": "permitido",
+   "licencia": "Propia del equipo (Nano2Predict)",
+   "decision": "publicable",
+   "base": "Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/general/portada-800.webp",
+   "estado": "permitido",
+   "licencia": "Micrografías CC BY 4.0 de sus artículos, modificadas (recorte, mosaico y máscaras de color). https://creativecommons.org/licenses/by/4.0/",
+   "decision": "publicable con atribución",
+   "base": "Recortes de Nour et al. 2023 (PMC10545585, doi:10.1007/s13346-023-01353-4), Martinez de la Torre et al. 2023 (PMC10233837, doi:10.1021/acsomega.3c00892), Vilamová et al. 2019 (PMC6820770, doi:10.1038/s41598-019-51642-7) y Hudecki et al. 2017 (PMC5738967, doi:10.7717/peerj.4125), CC BY 4.0; superposición de máscaras: Nano2Predict"
+  },
+  {
+   "ruta": "assets/img/general/portada.png",
+   "estado": "permitido",
+   "licencia": "Micrografías CC BY 4.0 de sus artículos, modificadas (recorte, mosaico y máscaras de color). https://creativecommons.org/licenses/by/4.0/",
+   "decision": "publicable con atribución",
+   "base": "Recortes de Nour et al. 2023 (PMC10545585, doi:10.1007/s13346-023-01353-4), Martinez de la Torre et al. 2023 (PMC10233837, doi:10.1021/acsomega.3c00892), Vilamová et al. 2019 (PMC6820770, doi:10.1038/s41598-019-51642-7) y Hudecki et al. 2017 (PMC5738967, doi:10.7717/peerj.4125), CC BY 4.0; superposición de máscaras: Nano2Predict"
+  }
+ ]
+}
