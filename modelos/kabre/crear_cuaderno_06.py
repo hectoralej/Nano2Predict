@@ -37,7 +37,7 @@ md("""
 | Nuestros recortes (ya subidos para el 04) | `BASE/recortes_v02.zip` o `BASE/subir_a_kabre/` (se busca sola); ya descomprimido: `BASE/recortes/` y `BASE/datos/indice_recortes_entrenamiento.csv` |
 | **Datos de NFFA (se descargan aquí, ≈ 0,5–1 GB)** | `BASE/datos_externos/nffa_sem/<clase>/*.jpg` (teselas de 256 px, sin banda de metadatos) |
 | **Todos los resultados de este cuaderno** | `BASE/resultados/06_nffa_dinov2/` (una carpeta por etapa y por brazo; **no se mezcla con el 03 ni el 04**) |
-| Para enviar a Claude | `BASE/resultados/06_nffa_dinov2/06_para_claude.zip` (solo archivos pequeños, sin pesos) |
+| Para revisión (resumen pequeño) | `BASE/resultados/06_nffa_dinov2/06_para_claude.zip` (solo archivos pequeños, sin pesos) |
 
 **Estructura de resultados**
 ```
@@ -501,7 +501,7 @@ md("## ETAPA 7 · Análisis y paquete de resultados\n\n" + cuadro(
     "Por artículo y con las semillas disponibles: F1 macro, exactitud y exactitud balanceada de cada brazo (promedio ± desviación entre semillas); diferencias B − A y B − C con IC 95 % por bootstrap de artículos (2.000) sobre las probabilidades promediadas entre semillas. Escribe `99_analisis/` y `06_para_claude.zip`.",
     "≈ 1 min. Imprime el veredicto automático según el criterio de la portada.",
     "Hay al menos A y B con 3 semillas (y C si se corrió).",
-    "Faltan semillas: el veredicto lo dice (poca potencia). Envía a Claude `06_para_claude.zip`."))
+    "Faltan semillas: el veredicto lo dice (poca potencia). Envía para revisión `06_para_claude.zip`."))
 cod(r'''
 # ETAPA 7: análisis
 rng_b = np.random.default_rng(20261026); pcs = ["p_" + c for c in clases]
@@ -549,12 +549,12 @@ print("\nVEREDICTO:", veredicto)
 filas_md = ["| " + " | ".join(map(str, r)) + " |" for r in [list(tabla.columns)] + tabla.values.tolist()]
 (SUB["anal"] / "analisis_06.md").write_text("# Análisis 06\n\n" + "\n".join(filas_md) + "\n\n" + "\n".join(f"- {k}: ΔF1 {v['f1']:+.3f} IC95 {v['IC95']['f1']}" for k, v in difs.items()) + f"\n\n**Veredicto:** {veredicto}\n", encoding="utf-8")
 
-# paquete pequeño para enviar a Claude (sin pesos ni puntos de control)
+# paquete pequeño para revisión (sin pesos ni puntos de control)
 zp = SAL / "06_para_claude.zip"
 with zipfile.ZipFile(zp, "w", zipfile.ZIP_DEFLATED) as z:
     for p in sorted(SAL.rglob("*")):
         if p.is_file() and p.suffix in (".csv", ".json", ".md", ".jpg", ".txt") and p.stat().st_size < 30e6: z.write(p, p.relative_to(SAL))
-print(f"\nPara enviar a Claude: {zp} ({zp.stat().st_size/1e6:.1f} MB). Los pesos quedan en:", [str(p.relative_to(BASE)) for p in SAL.rglob('backbone_dinov2.pt')])
+print(f"\nPara revisión (resumen pequeño): {zp} ({zp.stat().st_size/1e6:.1f} MB). Los pesos quedan en:", [str(p.relative_to(BASE)) for p in SAL.rglob('backbone_dinov2.pt')])
 print("tiempo total de sesión: %.0f min" % ((time.time() - T_INICIO) / 60))
 ''')
 

@@ -70,18 +70,18 @@
     "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Transversal"
   },
   "base_corpus_articulos": {
-    "valor": "945",
-    "num": 945.0,
+    "valor": "2.025",
+    "num": 2025.0,
     "unidad": "artículos",
-    "contexto": "Corpus de técnicas inorgánicas (mapa de co-ocurrencia)",
-    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+    "contexto": "Corpus del análisis de co-ocurrencia: artículos de acceso abierto de 7 familias de nanoportadores y nanomateriales (incluida la inorgánica), 2018–2026",
+    "fuente": "data/analysis_meta.json (n_articles)"
   },
   "base_corpus_tecnicas": {
-    "valor": "42",
-    "num": 42.0,
+    "valor": "23",
+    "num": 23.0,
     "unidad": "técnicas",
-    "contexto": "Corpus de técnicas inorgánicas (mapa de co-ocurrencia)",
-    "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base y corpus"
+    "contexto": "Técnicas de caracterización en la matriz de co-ocurrencia",
+    "fuente": "data/analysis_meta.json (techniques_in_matrix)"
   },
   "base_materiales_piloto_v1": {
     "valor": "703",
@@ -948,7 +948,7 @@
     "valor": "2.025",
     "num": 2025.0,
     "unidad": "artículos",
-    "contexto": "Corpus de nanoportadores (base v0.1) en alcance; distinto del corpus inorgánico de 945",
+    "contexto": "Corpus de nanoportadores (base v0.1) en alcance; distinto del corpus de co-ocurrencia de 2.025 artículos",
     "fuente": "CIFRAS_CLAVE_VERIFICADAS.md · Base"
   },
   "base_np_articulos_leidos": {

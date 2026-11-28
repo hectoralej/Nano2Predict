@@ -1,4 +1,4 @@
-﻿"""Imágenes casi duplicadas entre artículos distintos (riesgo de fuga entre particiones) y su efecto en las predicciones fuera de muestra.
+"""Imágenes casi duplicadas entre artículos distintos (riesgo de fuga entre particiones) y su efecto en las predicciones fuera de muestra.
 
 Lee imagenes_calidad.csv (auditar_imagenes.py). Escribe pares_duplicados.csv, resumen_duplicados.json y muestras/pares_*.png (5 pares al azar).
 Uso: python modelos/auditoria_imagenes/duplicados.py [umbral_hamming=6]

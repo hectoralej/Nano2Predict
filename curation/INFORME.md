@@ -1,3 +1,5 @@
+> **Documento histórico.** Describe una fase previa de la curación (piloto). Las cifras vigentes del corpus (1.824 artículos leídos, 181 con mediciones curadas) están en el `README.md` del repositorio.
+
 # Informe de curación de calidad (fase 2) — PROVISIONAL
 
 > **Alcance de estas cifras:** 273 de los 766 candidatos leídos con modelos (100 al azar como piloto y 173 elegidos con un filtro barato por código), 87 artículos en el repositorio. La validación humana (dos revisores del equipo) **no está hecha**: todas las métricas son provisionales.

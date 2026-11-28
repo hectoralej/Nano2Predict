@@ -90,8 +90,8 @@ export function evaluarEndpoint(clave, material, cond, modelo, meta) {
   let fiab = soporte.fiabilidad;
   const necesitaDosis = meta.variables.numericas.includes('log_dosis');
   const necesitaTiempo = meta.variables.numericas.includes('log_tiempo');
-  if (necesitaDosis && !(cond.dosis > 0)) return no(['Escribe una dosis mayor que cero (mg/L) para calcular este endpoint.']);
-  const tiempo = cond.tiempo > 0 ? cond.tiempo : null;
+  if (necesitaDosis && !(Number.isFinite(cond.dosis) && cond.dosis > 0)) return no(['Escribe una dosis mayor que cero (mg/L) para calcular este endpoint.']);
+  const tiempo = Number.isFinite(cond.tiempo) && cond.tiempo > 0 ? cond.tiempo : null;
   if (necesitaTiempo && !tiempo) return no(['Escribe el tiempo de exposición (h) para calcular este endpoint.']);
   if (clave === 'mtt' && tiempo && tiempo !== 24) return no(['El modelo de viabilidad solo cubre 24 h.']);
   if (clave === 'ecotox' && tiempo && tiempo !== 48) return no(['El modelo ecotoxicológico solo cubre 48 h.']);

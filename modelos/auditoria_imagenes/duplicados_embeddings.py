@@ -1,4 +1,4 @@
-﻿"""Casi duplicados entre artículos distintos medidos con los vectores DINOv2 (más fiables que un hash de 8x8).
+"""Casi duplicados entre artículos distintos medidos con los vectores DINOv2 (más fiables que un hash de 8x8).
 
 Entradas: vectores de Kabré (02_embeddings) y producto/imagenes. Salida: pares_similares_dinov2.csv, resumen_duplicados_dinov2.json, muestras/pares_dinov2_top.png
 Uso: python modelos/auditoria_imagenes/duplicados_embeddings.py [carpeta_resultados_kabre] [umbral=0.97]

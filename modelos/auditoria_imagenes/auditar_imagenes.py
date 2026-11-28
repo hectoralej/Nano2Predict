@@ -1,4 +1,4 @@
-﻿"""Auditoría de calidad de las imágenes originales (producto/imagenes, v0.1) por lotes, con checkpoints y reanudación.
+"""Auditoría de calidad de las imágenes originales (producto/imagenes, v0.1) por lotes, con checkpoints y reanudación.
 
 Por imagen: tamaño en píxeles, peso, fracción de píxeles blancos, fracción casi gris (color), contraste, hash perceptual (dHash 64 bits y aHash 64 bits).
 No modifica ninguna imagen ni ningún CSV de curation/. Salida: modelos/auditoria_imagenes/imagenes_calidad.csv y progreso.json.

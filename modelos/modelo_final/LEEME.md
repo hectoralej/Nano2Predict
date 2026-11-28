@@ -1,6 +1,6 @@
 # Modelo del Atlas: tipo de portador (v1.0)
 
-> Este es el modelo del Atlas, un extra del proyecto: 4 clases de portador, F1 macro 0,521 por artículo. El clasificador morfológico principal, con 7 clases del esquema NFFA-EUROPE, está en `producto/sitio/modelos/clasificador07/`. Licencia prevista para lo propio: MIT, conservando el aviso Apache-2.0 de DINOv2, del que deriva.
+> Este es el modelo del Atlas, un extra del proyecto: 4 clases de portador, F1 macro 0,521 por artículo. El clasificador morfológico principal, con 7 clases del esquema NFFA-EUROPE, está en `producto/sitio/modelos/clasificador07/`. Licencia de lo propio: MIT, conservando el aviso Apache-2.0 de DINOv2, del que deriva.
 
 Clasifica un **recorte de micrografía de partículas** en 4 clases de portador (inorgánico, lipídico, nanomaterial, polimérico). **DINOv2 ViT-S/14** (LVD-142M) con ajuste fino completo; **ensamble de 3 semillas** entrenado con los 4.670 recortes. Cuaderno: `modelos/kabre/05_modelo_final_onnx.ipynb` (se genera con `crear_cuaderno_05.py`). Sin preentrenamiento NFFA (no mejoró, ver `modelos/comparacion/ANALISIS_06_NFFA.md`).
 
@@ -11,7 +11,7 @@ Clasifica un **recorte de micrografía de partículas** en 4 clases de portador 
 | `03_verificacion/` | 20 entradas ya preprocesadas (PNG), `verificacion_onnx.csv` (salida esperada de PyTorch, ONNX fp32 e int8) y `resumen_verificacion.json` |
 | `01_entrenamiento/` | Métricas de entrenamiento por semilla y diagnóstico del nodo de Kabré |
 | `SHA256_onnx.txt` | Huellas de los ONNX, para comprobar la descarga |
-| **Los archivos `.onnx` NO están en Git** | Van como *asset* de la release **`modelo-v1.0`** del repositorio histórico `nanotech-technique-cooccurrence` (67 MB el ensamble, 22 MB la semilla sola) |
+| **Los archivos `.onnx` NO están en Git** | No se publican en este repositorio; quedaron en el repositorio de trabajo del curso, que es privado (67 MB el ensamble, 22 MB la semilla sola) |
 
 Para usarlos: descarga `ensamble3_int8.onnx` de la release, compara su SHA-256 con `SHA256_onnx.txt` y cópialo a `producto/modelo_onnx/02_onnx/` (carpeta que usa la demo del Atlas; no se versiona).
 

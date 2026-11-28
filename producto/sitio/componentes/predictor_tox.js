@@ -177,7 +177,8 @@ export async function montarPredictor(raiz) {
   try {
     const leer = async (f) => { const res = await fetch(new URL(f, import.meta.url)); if (!res.ok) throw new Error(`${f}: ${res.status}`); return res.json(); };
     const [datos, metricas] = await Promise.all([leer('../datos/predictor/materiales.json'), leer('../datos/predictor/metricas.json')]);
-    const catalogo = datos.materiales;
+    // «SIN_COMPOSICION» es una etiqueta interna sin predicción: no se ofrece al usuario.
+    const catalogo = datos.materiales.filter((m) => m.composicion !== 'SIN_COMPOSICION');
     const modelos = {};
     const cargarModelo = async (k) => (modelos[k] ||= await leer(`../datos/predictor/${k}.json`));
 

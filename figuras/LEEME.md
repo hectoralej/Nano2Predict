@@ -1,4 +1,4 @@
-﻿# Figuras
+# Figuras
 
 Figuras del proyecto Nano2Predict.
 

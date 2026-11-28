@@ -1,4 +1,4 @@
-﻿# Auditoría de las imágenes originales (v0.1) · 23 de octubre
+# Auditoría de las imágenes originales (v0.1) · 23 de octubre
 
 Esta auditoría vive en `modelos/auditoria_imagenes/` y no modifica las imágenes ni la segmentación de paneles. Se hizo por 5 lotes de 430 imágenes con checkpoint (`progreso.json`).
 

@@ -1,4 +1,4 @@
-﻿# Consultas por familia (Europe PMC). Cada frase se busca en TITLE o ABSTRACT.
+# Consultas por familia (Europe PMC). Cada frase se busca en TITLE o ABSTRACT.
 # Sintaxis verificada el 2026-10-09 con consultas de prueba (TITLE:, ABSTRACT:, OPEN_ACCESS:y,
 # PUB_TYPE:"review", FIRST_PDATE:[a TO b]).
 #

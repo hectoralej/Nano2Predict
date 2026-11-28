@@ -206,18 +206,64 @@ def copiar_anterior(man, anterior, raiz):
 
 
 # ------------------------------------------------------------------ revisiones
+RE_PREFIJO_ID = re.compile(r"^(?:https?://(?:dx\.)?doi\.org/|doi:|tit:)", re.I)
+
+
+def normalizar_id(x):
+    """Minúsculas, sin prefijos de DOI (URL, «doi:», «tit:») ni barras iniciales ni puntuación final."""
+    x = str(x).strip().lower()
+    for _ in range(3):
+        x = RE_PREFIJO_ID.sub("", x).lstrip("/")
+    return x.rstrip(".,;:)")
+
+
+def ids_nc_desde_filas(filas):
+    """Identificadores (normalizados) que solo aparecen en filas con cláusula NC."""
+    solo_nc, resto = set(), set()
+    claves = ("id_fila", "serie_id", "grupo_publicacion", "grupo_publicacion_v2")
+    for r in filas:
+        destino = solo_nc if re.search(r"NC|-NC", r.get("licencia_original", "")) else resto
+        destino.update(normalizar_id(r[k]) for k in claves if r.get(k))
+    return {x for x in solo_nc - resto if len(x) >= 8}
+
+
 def identificadores_nc():
     """Identificadores que solo aparecen en filas con cláusula NC de la base (si la copia local existe)."""
     if not CSV_BASE.is_file():
         return None
     csv.field_size_limit(10 ** 9)
-    solo_nc, resto = set(), set()
-    claves = ("id_fila", "serie_id", "grupo_publicacion", "grupo_publicacion_v2")
     with open(CSV_BASE, encoding="utf-8-sig", newline="") as f:
-        for r in csv.DictReader(f):
-            destino = solo_nc if re.search(r"\bNC\b|-NC", r["licencia_original"]) else resto
-            destino.update(r[k] for k in claves if r.get(k))
-    return {x.lower() for x in solo_nc - resto if len(x) >= 8}
+        return ids_nc_desde_filas(csv.DictReader(f))
+
+
+# Identificador completo: letras, dígitos y separadores propios de id/DOI/URL.
+FICHA = re.compile(r"(?:https?://|doi:|tit:)?[A-Za-z0-9_./()\-:]{8,}", re.I)
+
+
+def contiene_doi(texto_min, doi):
+    """True si `doi` (ya normalizado) aparece en `texto_min` (minúsculas) sin ser parte de un id más largo."""
+    i = texto_min.find(doi)
+    while i != -1:
+        j = i + len(doi)
+        antes = texto_min[i - 1] if i else " "
+        despues = texto_min[j] if j < len(texto_min) else " "
+        if not antes.isalnum() and not despues.isalnum():
+            return True
+        i = texto_min.find(doi, i + 1)
+    return False
+
+
+def ids_nc_en_texto(t, nc):
+    """Identificadores NC presentes en `t`: por token normalizado y, para DOI (10.xxxx/...), por subcadena."""
+    comunes = {normalizar_id(m) for m in FICHA.findall(t)} & nc
+    tl = t.lower()
+    comunes |= {d for d in nc if d.startswith("10.") and "/" in d and contiene_doi(tl, d)}
+    return comunes
+
+
+def doi_excluido_en(texto, excluidos):
+    tl = texto.lower()
+    return next((d for d in excluidos if d and contiene_doi(tl, d)), None)
 
 
 def valores_json(v, clave=""):
@@ -235,8 +281,7 @@ def valores_json(v, clave=""):
 def revisar_contenido(raiz, excluidos, peptidos):
     fallos = []
     nc = identificadores_nc()
-    # Identificador completo: letras, dígitos y separadores propios de id/DOI.
-    ficha = re.compile(r"(?:doi:|tit:)?[A-Za-z0-9_./()\-]{8,}")
+    excluidos = {normalizar_id(d) for d in excluidos}
     for p in archivos(raiz):
         rel = p.relative_to(raiz).as_posix()
         nuevo = rel.startswith("sitio/")
@@ -254,14 +299,18 @@ def revisar_contenido(raiz, excluidos, peptidos):
         if "EN_B36" in t:
             fallos.append(f"fuente NC (EN_B36) en {rel}")
         if nc:
-            comunes = {m.lower().rstrip(".") for m in ficha.findall(t)} & nc
+            comunes = ids_nc_en_texto(t, nc)
             if comunes:
                 fallos.append(f"identificadores de filas NC en {rel}: {sorted(comunes)[:3]}")
+        if rel == "sitio/datos/publicacion_recursos.json":
+            continue
         if nuevo and p.suffix == ".json":
             for clave, valor in valores_json(json.loads(t)):
-                if clave != "nota" and any(d in valor.lower() for d in excluidos) and rel != "sitio/datos/publicacion_recursos.json":
+                if clave != "nota" and doi_excluido_en(valor, excluidos):
                     fallos.append(f"DOI excluido en {rel} (campo {clave})")
                     break
+        elif doi_excluido_en(t, excluidos):
+            fallos.append(f"DOI excluido en {rel}: {doi_excluido_en(t, excluidos)}")
     return fallos, nc is not None
 
 

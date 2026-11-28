@@ -38,7 +38,7 @@ md("""
 | Recortes (ya subidos para el 04/06) | `BASE/recortes/` y `BASE/datos/indice_recortes_entrenamiento.csv` (si falta, se descomprime `recortes_v02.zip`) |
 | **Todo lo que produce este cuaderno** | `BASE/resultados/05_modelo_final/` |
 | Para la web | `BASE/resultados/05_modelo_final/05_para_web.zip` (ONNX int8 + JSON + entradas de prueba, ≈ 90 MB) |
-| Para enviar a Claude | `BASE/resultados/05_modelo_final/05_para_claude.zip` (sin pesos ni ONNX, pocos MB) |
+| Para revisión (resumen pequeño) | `BASE/resultados/05_modelo_final/05_para_claude.zip` (sin pesos ni ONNX, pocos MB) |
 
 **Estructura de resultados**
 ```

@@ -1,4 +1,4 @@
-﻿"""Compara dos juegos de cajas (mismo formato que cajas.json) por IoU, emparejando cada caja de referencia con la mejor caja libre del otro juego.
+"""Compara dos juegos de cajas (mismo formato que cajas.json) por IoU, emparejando cada caja de referencia con la mejor caja libre del otro juego.
 Solo se comparan las cajas de nivel superior (sin `padre`). Se informan: IoU medio, % con IoU ≥ 0,7 y ≥ 0,5, cajas sin pareja y % de tipo igual (medido, no fijo).
 Si hay menos cajas que en la referencia, las sobrantes de la referencia cuentan como no encontradas (IoU 0).
 Uso: python modelos/flujo_figuras/segmentacion/comparar_cajas.py referencia.json otro.json [--solo-comunes]

@@ -99,6 +99,7 @@ def main() -> None:
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;600&display=swap">
 <style>{CSS}</style>
 <main class="wrap">
+<p style="background:#fff7e0;color:#3a2a00;border:1px solid #e6cf8a;padding:8px 12px;border-radius:6px">Documento histórico: describe una fase previa de la curación (piloto). Las cifras vigentes están en el README del repositorio.</p>
 <header><div class="kicker">Fase 2 · corpus de nanoportadores · resultados provisionales</div>
 <h1>El repositorio curado pasó de 26 a 63 artículos con micrografía, DLS y zeta confiables</h1>
 <p class="lede">Se leyeron 75 artículos más con un filtro por código y agentes Haiku y Sonnet. Cada dato lleva una cita literal que el código encontró en el texto. Falta la revisión humana, así que las cifras son provisionales.</p></header>
@@ -143,8 +144,8 @@ def main() -> None:
 <ol class="n">
 <li><div><b>Revisión humana</b> de <code>hoja_revision_humana.csv</code> (60 artículos) y de los 3 que excluí a mano. Certifica los umbrales (puerta ≥ 0,95; kappa ≥ 0,80; licencia 100 %).<div class="who">Bryan y Carlos</div></div></li>
 <li><div><b>Resolver los 20 conflictos de licencia</b> antes de redistribuir figuras de esos artículos.<div class="who">Bryan y Carlos</div></div></li>
-<li><div><b>Búsqueda dirigida de los vacíos:</b> inorgánicas (2 artículos) y SAXS (7 mediciones en 3 artículos). Con los artículos ya descargados no se pueden llenar.<div class="who">Decisión tuya: ¿la inicio?</div></div></li>
-<li><div><b>Seguir ampliando</b> con los 591 candidatos sin leer, con el mismo método. El costo por artículo bajó a la mitad respecto al piloto.<div class="who">Decisión tuya: ¿hasta cuántos?</div></div></li>
+<li><div><b>Búsqueda dirigida de los vacíos:</b> inorgánicas (2 artículos) y SAXS (7 mediciones en 3 artículos). Con los artículos ya descargados no se pueden llenar.<div class="who">Por decidir (equipo)</div></div></li>
+<li><div><b>Seguir ampliando</b> con los 591 candidatos sin leer, con el mismo método. El costo por artículo bajó a la mitad respecto al piloto.<div class="who">Por decidir (equipo)</div></div></li>
 </ol></section>
 
 <p class="note">Archivos en <code>curation/</code>: <code>INFORME.md</code>, <code>articles_curated_nuevo.csv</code> (renombrar a <code>articles_curated.csv</code> al cerrar Excel), <code>measurements.csv</code>, <code>near_miss.csv</code>, <code>Repositorio_articulos.docx</code>, <code>manual_review.csv</code>.</p>

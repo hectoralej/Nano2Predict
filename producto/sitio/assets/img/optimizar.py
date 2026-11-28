@@ -115,11 +115,6 @@ IMAGENES = [
      "Fracción de recortes propios cuya clase coincide con la mayoría de sus cinco vecinos NFFA, por clase y técnica.",
      "Transferencia por vecinos NFFA: solo Particles en TEM conserva la clase con un 92 %.",
      PROPIO, LIC_PROPIO),
-    ("vision", "matriz_confusion_peptidos", "B", "figuras/clasificador_07/matrices_confusion/exp4_confusion_peptidos.png",
-     "Matriz de confusión del Experimento 4 sobre 32 péptidos, con referencia de clase Nanowires.",
-     "Experimento 4: predicción del clasificador sobre 32 péptidos del laboratorio del Prof. Zamora (uso interno).",
-     PROPIO + " (péptidos: datos internos del laboratorio, uso interno)",
-     "Propia (gráfica); datos internos del laboratorio, no publicar las micrografías"),
 
     # segmentacion (fibras TEM con SAM; referencias provisionales)
     ("segmentacion", "fibras_tem_preflight_sam", "B", "figuras/segmentacion_fibras/Comparacion_TEM_preflight.png",

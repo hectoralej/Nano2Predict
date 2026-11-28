@@ -50,9 +50,9 @@ modelos/imagenes_v02/historial_*/
 modelos/imagenes_v02/_pruebas_temporales/
 modelos/imagenes_v02/muestras/
 
-# web del Atlas: runtime, miniaturas y modelo se reconstruyen localmente (ver producto/web/LEEME.md)
-producto/web/vendor/
-producto/web/img/
+# Atlas anterior (exploratorio): runtime, miniaturas y modelo se reconstruyen localmente (ver producto/exploratorio/atlas_anterior/LEEME.md)
+producto/exploratorio/atlas_anterior/vendor/
+producto/exploratorio/atlas_anterior/img/
 producto/modelo_onnx/
 
 # entornos, secretos y basura del sistema (agregado en la revision final)

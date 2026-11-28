@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import sys
 
 import numpy as np
 import pandas as pd
@@ -58,9 +59,15 @@ def build() -> str:
     relmap = rel.set_index("technique")["reliability"].to_dict()
     techs = meta["techniques_in_matrix"]
     core = technique_names("core")
-    first_q = pd.read_json(ROOT / "logs" / "queries.jsonl", lines=True)
-    ts = pd.to_datetime(first_q["ts"], utc=True)
-    d0, d1 = ts.min().date(), ts.max().date()
+    qlog = ROOT / "logs" / "queries.jsonl"
+    if qlog.is_file():
+        first_q = pd.read_json(qlog, lines=True)
+        ts = pd.to_datetime(first_q["ts"], utc=True)
+        d0, d1 = ts.min().date(), ts.max().date()
+        fechas_q = f"{d0} a {d1}"
+    else:
+        print("AVISO: sin logs/queries.jsonl: se omite la sección de consultas; corre antes `make ids`.", file=sys.stderr)
+        fechas_q = "no disponible (sin logs/queries.jsonl)"
     n_main = len(df)
 
     def P(st, a, b):
@@ -78,7 +85,7 @@ def build() -> str:
     w = L.append
     w("# Co-ocurrencia de técnicas de caracterización en artículos de nanoportadores")
     w("")
-    w(f"> Informe generado por `python -m src.report` desde `data/`. Fecha de las consultas a Europe PMC: {d0} a {d1}. "
+    w(f"> Informe generado por `python -m src.report` desde `data/`. Fecha de las consultas a Europe PMC: {fechas_q}. "
       f"Definición principal de «técnica reportada»: `{head}` (ver Enmienda 1 en `PREREGISTRATION.md`). "
       "Etiquetas: **[medido]** = salida de una consulta/cálculo registrado; **[literatura]** = tomado del brief con su fuente; **[inferido]** = proyección o interpretación.")
     w("")

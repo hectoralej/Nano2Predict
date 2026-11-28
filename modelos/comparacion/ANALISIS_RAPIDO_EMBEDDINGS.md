@@ -1,4 +1,4 @@
-﻿# Análisis rápido de los vectores de imagen (23 oct, local)
+# Análisis rápido de los vectores de imagen (23 oct, local)
 
 Vectores: ResNet50 (2048) y DINOv2 ViT-S/14 (384) de 2.100 figuras (1.641 artículos), calculados en Kabré (cuaderno 02). Clase de portador en 4 categorías; validación por artículo. Scripts: `analisis_rapido_embeddings.py` y `analisis_rapido_estabilidad.py` (los vectores `.npy`, 20 MB, están en el clúster Kabré, fuera de Git).
 

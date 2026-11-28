@@ -1,4 +1,4 @@
-﻿"""Depuración ligera de curation/ext_descriptores.csv (sin tocar el original).
+"""Depuración ligera de curation/ext_descriptores.csv (sin tocar el original).
 
 Añade columnas derivadas (via, tabla_n, metodo_tamano, tamano_es_radio, meV, medio_norm, fuera_rango, duplicado, usable_modelo_prelim) y escribe
 modelos/descriptores_v02/descriptores_v02_base.csv con las MISMAS filas y columnas originales en el mismo orden.

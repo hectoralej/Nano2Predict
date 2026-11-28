@@ -58,7 +58,7 @@ Una capa intermedia, la **base de materiales** (694 entradas material × polimor
 | **Ficha de muestra** | Une la clase morfológica, la segmentación y una predicción guardada, con su procedencia | `producto/sitio/ficha.html` |
 | **Física y descriptores** | Superficies de Cu con ORB y MACE; visor 3D y videos | `producto/sitio/mlip.html` |
 | **Análisis inicial** | Co-ocurrencia de técnicas de caracterización | `src/`, `data/`, `figures/`, `README_ANALISIS_ORIGINAL.md` |
-| **Atlas anterior** | Explorador de artículos, figuras y paneles. Aquí está el código; las miniaturas e imágenes no se copiaron | `producto/web/` |
+| **Atlas anterior (exploratorio, secundario)** | Explorador anterior de artículos, figuras y paneles. Funcionan la portada, figuras, construcción y modelos; la galería va sin miniaturas y la demo anterior sin su modelo | `producto/exploratorio/atlas_anterior/` |
 
 ## Verlo en tu computadora
 
@@ -68,7 +68,9 @@ python -m http.server 8000 --bind 127.0.0.1 --directory producto
 
 Abre <http://localhost:8000/sitio/index.html>. No abras los HTML con doble clic: las páginas cargan datos por HTTP.
 
-El Atlas anterior y sus miniaturas no se copiaron a este repositorio. El sitio enlaza a su versión publicada: <https://hectoralej.github.io/nanotech-technique-cooccurrence/web/index.html>.
+**En línea:** <https://hectoralej.github.io/Nano2Predict/> (GitHub Pages; la raíz redirige al sitio, `producto/sitio/index.html`).
+
+El Atlas anterior se conserva como sección exploratoria en `producto/exploratorio/atlas_anterior/` (<http://localhost:8000/exploratorio/atlas_anterior/index.html>). Ya no es el foco del proyecto: sus miniaturas y el modelo de su demo no se copiaron.
 
 ## Resultados y límites
 
@@ -127,10 +129,10 @@ Con Quantum ESPRESSO en Kabré, ninguna fracción HSE evaluada pasó la prueba c
 - **Predictor.** Se ajustó con filas de depósitos CC BY 4.0. Las 241 publicaciones usadas están en [`docs/ATRIBUCION_ENTRENAMIENTO.csv`](docs/ATRIBUCION_ENTRENAMIENTO.csv), con el artículo (si se pudo identificar), el depósito de datos y la licencia de ambos. En 22 de las 241, el artículo original tiene cláusula no comercial; los datos vienen del depósito CC BY y no se redistribuye texto ni figuras de esos artículos.
 - **Corpus curado de nanoportadores** (`curation/measurements.csv`, 2.588 mediciones). Cada fila trae ahora la licencia de su artículo, consultada en Europe PMC: 181 artículos, 127 CC BY y 54 con cláusula NC. Las 742 mediciones de los artículos NC conservan valores y condiciones; la cita textual se retiró en todas. Las filas se pueden filtrar por `licencia_clase`.
 - **Imágenes.** Las micrografías de artículos que se redistribuyen proceden de artículos CC BY o CC0 según los inventarios del proyecto. Los créditos están en `producto/sitio/creditos.html` y `producto/sitio/datos/creditos.json`.
-- **No todo el repositorio procede de CC BY.** El análisis inicial de co-ocurrencia y su repositorio curado incluyen además artículos NC y ND. Algunas cifras y figuras históricas se calcularon con filas que incluyen artículos NC; esas filas no se redistribuyen.
+- **No todo el repositorio procede de CC BY.** El análisis inicial de co-ocurrencia y su repositorio curado incluyen además artículos NC y ND. Algunas cifras y figuras históricas se calcularon con filas que incluyen artículos NC. De esos artículos, `data/articles.csv` y `data/articles_all.csv` redistribuyen solo metadatos bibliográficos (identificadores, título, revista, licencia) y las banderas de técnicas detectadas; no se redistribuye su texto: las citas textuales de `data/evidence.csv` y `curation/measurements.csv` se retiraron. La licencia de `data/` está en [`LICENSE-DATA.md`](LICENSE-DATA.md).
 - **Lectura humana.** El libro [`docs/ATRIBUCION_Y_LICENCIAS.xlsx`](docs/ATRIBUCION_Y_LICENCIAS.xlsx) reúne la atribución del predictor, las 74 fuentes de toxicidad, los 181 artículos del corpus curado y las mediciones con su licencia.
 - Los datos de péptidos del laboratorio del Prof. Zamora son internos: no están en este repositorio y no se difunden sin su permiso escrito.
 
 ## Procedencia de este repositorio
 
-Se compiló a partir de [`nanotech-technique-cooccurrence`](https://github.com/hectoralej/nanotech-technique-cooccurrence), que conserva el historial completo del curso. Aquí el historial empieza de cero. Quedaron fuera los intermedios de trabajo, las notas internas, las direcciones de correo de terceros y las rutas locales.
+Se compiló a partir del repositorio de trabajo del curso (`nanotech-technique-cooccurrence`, privado), que conserva el historial completo. Aquí el historial empieza de cero. Quedaron fuera los intermedios de trabajo, las notas internas, las direcciones de correo de terceros y las rutas locales.

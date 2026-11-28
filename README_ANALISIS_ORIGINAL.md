@@ -9,7 +9,7 @@ construida con datos medidos de Europe PMC. Proyecto del curso de Quimioinformá
 **Empiece por `REPORT.md`** (método, resultados, hipótesis H1–H10, implicaciones para el esquema de la base y limitaciones).
 `PREREGISTRATION.md` tiene las hipótesis fechadas antes del análisis y sus enmiendas.
 
-> **Pendiente para el equipo:** la validación del detector usa una anotación **provisional de un solo anotador (Claude)**.
+> **Limitación:** la validación del detector usa una anotación **provisional de un solo anotador (Claude)**.
 > Falta la doble anotación humana: ver `GOLD_GUIDELINES.md` y `data/gold_set_human_template.csv`.
 
 ## Estructura
