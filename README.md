@@ -1,5 +1,7 @@
 # Nano2Predict
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24640600.svg)](https://doi.org/10.5281/zenodo.24640600)
+
 **Unir lo que solemos mirar por separado: hasta dónde generalizan los modelos de nanotoxicidad, hasta dónde generalizan los modelos de visión de micrografías, y cómo se pueden enlazar.**
 
 *A project that tests where nanotoxicity models and microscopy-vision models stop generalizing, and how the two can be linked through provenance keys, material–phase links and a per-sample record.*
@@ -9,6 +11,8 @@
 Curso de Quimioinformática, Universidad Nacional, Costa Rica. Héctor Rojas, Carlos Abarca y Bryan Rodríguez. Investigador principal: Prof. William Zamora. Cómputo en el clúster Kabré (CeNAT).
 
 **Sitio:** <https://hectoralej.github.io/Nano2Predict/> · predictor de toxicidad y clasificador de micrografías que corren en el navegador.
+
+**Datos y modelos en Zenodo:** [doi:10.5281/zenodo.24640600](https://doi.org/10.5281/zenodo.24640600) · base de toxicidad CC BY / CC0 (28.126 filas), corpus de visión, descriptores de Kabré, clasificador ONNX, ensamble de toxicidad y figuras.
 
 <p align="center">
   <img src="producto/sitio/assets/img/general/portada.png" alt="Micrografías TEM con las instancias que separa el segmentador SAM, cada una en un color." width="720">
@@ -180,6 +184,14 @@ Con Quantum ESPRESSO en Kabré, ninguna fracción HSE evaluada pasó la prueba c
 - **No todo el repositorio procede de CC BY.** El análisis inicial de co-ocurrencia y su repositorio curado incluyen además artículos NC y ND. Algunas cifras y figuras históricas se calcularon con filas que incluyen artículos NC. De esos artículos, `data/articles.csv` y `data/articles_all.csv` redistribuyen solo metadatos bibliográficos (identificadores, título, revista, licencia) y las banderas de técnicas detectadas; no se redistribuye su texto: las citas textuales de `data/evidence.csv` y `curation/measurements.csv` se retiraron. La licencia de `data/` está en [`LICENSE-DATA.md`](LICENSE-DATA.md).
 - **Lectura humana.** El libro [`docs/ATRIBUCION_Y_LICENCIAS.xlsx`](docs/ATRIBUCION_Y_LICENCIAS.xlsx) reúne la atribución del predictor, las 74 fuentes de toxicidad, los 181 artículos del corpus curado y las mediciones con su licencia.
 - Los datos de péptidos del laboratorio del Prof. Zamora son internos: no están en este repositorio y no se difunden sin su permiso escrito.
+
+## Cómo citar
+
+Si usa los datos o los modelos, cite el registro de Zenodo:
+
+> Rojas Valdes, H. A., Rodriguez Zamora, B., & Abarca Ureña, J. C. (2026). *Nano2Predict: datos, modelos y figuras* (v1.0) [Data set]. Zenodo. <https://doi.org/10.5281/zenodo.24640600>
+
+Si reutiliza una imagen o una fila de terceros, cite también su fuente original, que figura en los índices y archivos de atribución.
 
 ## Procedencia de este repositorio
 
